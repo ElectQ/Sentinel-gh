@@ -1,0 +1,4376 @@
+{
+  "schema_version": 1,
+  "source_id": "github_followee_feed",
+  "collect_date": "2026-12-09",
+  "collect_window": {
+    "start": "2026-12-08T18:01:57+00:00",
+    "end": "2026-12-09T05:24:36+00:00",
+    "hours": 11
+  },
+  "producer": {
+    "name": "sentinel-gh",
+    "version": "0.1.0",
+    "run_id": "48235608218",
+    "commit": "04eeaa9"
+  },
+  "stats": {
+    "total": 59,
+    "by_kind": {
+      "follow": 19,
+      "network_hot": 11,
+      "fork": 8,
+      "release": 11,
+      "star": 10
+    },
+    "failed_lists": [],
+    "followee_count": 185,
+    "push_events_excluded": 18
+  },
+  "items": [
+    {
+      "id": "follow:zero2504:xpn:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "xpn",
+      "target_url": "https://github.com/xpn",
+      "text": "zero2504 followed xpn",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:xpn:2026-12-09:followed",
+      "url": "https://github.com/xpn",
+      "content": "zero2504 followed xpn",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/xpn"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "xpn",
+          "url": "https://github.com/xpn"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "xpn",
+        "name": "Adam Chester",
+        "bio": "|| RedTeamer and Infosec Researcher ||\r\n",
+        "followers": 2260,
+        "public_repos": 42,
+        "html_url": "https://github.com/xpn",
+        "languages": [
+          "C++",
+          "Python",
+          "C",
+          "C#",
+          "PowerShell"
+        ],
+        "top_repos": [
+          {
+            "name": "xpn/RandomTSScripts",
+            "description": "Collection of random RedTeam scripts.",
+            "language": "C++",
+            "stars": 214,
+            "pushed_at": "2024-03-08T23:36:55Z"
+          },
+          {
+            "name": "xpn/OktaPostExToolkit",
+            "description": "",
+            "language": "Python",
+            "stars": 204,
+            "pushed_at": "2024-11-21T19:09:25Z"
+          },
+          {
+            "name": "xpn/ssh-inject",
+            "description": "A ptrace POC by hooking SSH to reveal provided passwords",
+            "language": "C",
+            "stars": 191,
+            "pushed_at": "2017-04-18T22:12:01Z"
+          },
+          {
+            "name": "xpn/NautilusProject",
+            "description": "A collection of weird ways to execute unmanaged code in .NET",
+            "language": "C#",
+            "stars": 172,
+            "pushed_at": "2021-05-04T19:38:10Z"
+          },
+          {
+            "name": "xpn/sccmwtf",
+            "description": "",
+            "language": "Python",
+            "stars": 169,
+            "pushed_at": "2025-02-08T16:18:12Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:x86matthew:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "x86matthew",
+      "target_url": "https://github.com/x86matthew",
+      "text": "zero2504 followed x86matthew",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:x86matthew:2026-12-09:followed",
+      "url": "https://github.com/x86matthew",
+      "content": "zero2504 followed x86matthew",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/x86matthew"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "x86matthew",
+          "url": "https://github.com/x86matthew"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "x86matthew",
+        "name": "",
+        "bio": "",
+        "followers": 305,
+        "public_repos": 8,
+        "html_url": "https://github.com/x86matthew",
+        "languages": [
+          "C++"
+        ],
+        "top_repos": [
+          {
+            "name": "x86matthew/WinVisor",
+            "description": "WinVisor - A hypervisor-based emulator for Windows x64 user-mode executables using Windows Hypervisor Platform API",
+            "language": "C++",
+            "stars": 674,
+            "pushed_at": "2025-01-23T19:42:41Z"
+          },
+          {
+            "name": "x86matthew/Playable3DMaze",
+            "description": "A playable version of Microsoft's old 3DMaze screensaver from Windows 9x",
+            "language": "C++",
+            "stars": 215,
+            "pushed_at": "2025-02-17T14:52:05Z"
+          },
+          {
+            "name": "x86matthew/DOSVisor",
+            "description": "x86 Real-Mode MS-DOS Emulator using Windows Hypervisor Platform",
+            "language": "C++",
+            "stars": 153,
+            "pushed_at": "2024-07-01T10:59:03Z"
+          },
+          {
+            "name": "x86matthew/NES-Emulator",
+            "description": "NES emulator written in C/C++ using pure WinAPI",
+            "language": "C++",
+            "stars": 128,
+            "pushed_at": "2025-02-05T00:14:43Z"
+          },
+          {
+            "name": "x86matthew/WoWMIPS",
+            "description": "Windows NT MIPS emulator for x86",
+            "language": "C++",
+            "stars": 90,
+            "pushed_at": "2024-02-24T05:34:32Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:paranoidninja:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "paranoidninja",
+      "target_url": "https://github.com/paranoidninja",
+      "text": "zero2504 followed paranoidninja",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:paranoidninja:2026-12-09:followed",
+      "url": "https://github.com/paranoidninja",
+      "content": "zero2504 followed paranoidninja",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/paranoidninja"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "paranoidninja",
+          "url": "https://github.com/paranoidninja"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "paranoidninja",
+        "name": "Paranoid Ninja",
+        "bio": "Brute Ratel Author | Dark Vortex Founder | Ex-Detection Engineering @CrowdStrike | Ex-Red Team/IR @Mandiant | Ex-Researcher/Threat Hunter @niiconsulting",
+        "followers": 1829,
+        "public_repos": 28,
+        "html_url": "https://github.com/paranoidninja",
+        "languages": [
+          "C",
+          "C++",
+          "Shell",
+          "Python",
+          "CSS"
+        ],
+        "top_repos": [
+          {
+            "name": "paranoidninja/CarbonCopy",
+            "description": "A tool which creates a spoofed certificate of any online website and signs an Executable for AV Evasion. Works for both Windows and Linux",
+            "language": "Python",
+            "stars": 1431,
+            "pushed_at": "2020-10-03T03:23:20Z"
+          },
+          {
+            "name": "paranoidninja/Pandoras-Box",
+            "description": "This repo contains my custom scripts for Penetration Testing and Red Team Assessments. I will keep on updating this repo as and when I get time.",
+            "language": "C++",
+            "stars": 359,
+            "pushed_at": "2018-11-14T04:49:00Z"
+          },
+          {
+            "name": "paranoidninja/Brute-Ratel-C4-Community-Kit",
+            "description": "This repository contains scripts, configurations and deprecated payload loaders for Brute Ratel C4 (https://bruteratel.com/)",
+            "language": "C",
+            "stars": 307,
+            "pushed_at": "2024-08-05T03:23:38Z"
+          },
+          {
+            "name": "paranoidninja/Process-Instrumentation-Syscall-Hook",
+            "description": "A simple program to hook the current process to identify the manual syscall executions on windows",
+            "language": "C",
+            "stars": 263,
+            "pushed_at": "2022-11-18T05:32:38Z"
+          },
+          {
+            "name": "paranoidninja/O365-Doppelganger",
+            "description": "A quick handy script to harvest credentials off of a user during a Red Team and get execution of a file from the user",
+            "language": "CSS",
+            "stars": 251,
+            "pushed_at": "2022-03-07T21:05:06Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:mrexodia:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "mrexodia",
+      "target_url": "https://github.com/mrexodia",
+      "text": "zero2504 followed mrexodia",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:mrexodia:2026-12-09:followed",
+      "url": "https://github.com/mrexodia",
+      "content": "zero2504 followed mrexodia",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/mrexodia"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "mrexodia",
+          "url": "https://github.com/mrexodia"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "mrexodia",
+        "name": "Duncan Ogilvie",
+        "bio": "Reverse engineer, creator of @x64dbg and 100+ other projects. Love binary analysis and Windows internals. Dreaming about doing open source full time...",
+        "followers": 4072,
+        "public_repos": 708,
+        "html_url": "https://github.com/mrexodia",
+        "languages": [
+          "Python",
+          "C++",
+          "Go",
+          "HTML",
+          "TypeScript"
+        ],
+        "top_repos": [
+          {
+            "name": "mrexodia/ida-pro-mcp",
+            "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
+            "language": "Python",
+            "stars": 13725,
+            "pushed_at": "2026-12-02T01:21:22Z"
+          },
+          {
+            "name": "mrexodia/TitanHide",
+            "description": "Hiding kernel-driver for x86/x64.",
+            "language": "C",
+            "stars": 2987,
+            "pushed_at": "2026-12-08T03:36:15Z"
+          },
+          {
+            "name": "mrexodia/perfect-dll-proxy",
+            "description": "Perfect DLL Proxying using forwards with absolute paths.",
+            "language": "Python",
+            "stars": 381,
+            "pushed_at": "2025-11-03T21:44:01Z"
+          },
+          {
+            "name": "mrexodia/phnt-single-header",
+            "description": "Single header version of System Informer's phnt library.",
+            "language": "CMake",
+            "stars": 252,
+            "pushed_at": "2026-03-27T13:49:41Z"
+          },
+          {
+            "name": "mrexodia/AppInitHook",
+            "description": "Global user-mode hooking framework, based on AppInit_DLLs. The goal is to allow you to rapidly develop hooks to inject in an arbitrary process.",
+            "language": "C",
+            "stars": 190,
+            "pushed_at": "2026-07-25T13:59:32Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:m417z:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "m417z",
+      "target_url": "https://github.com/m417z",
+      "text": "zero2504 followed m417z",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:m417z:2026-12-09:followed",
+      "url": "https://github.com/m417z",
+      "content": "zero2504 followed m417z",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/m417z"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "m417z",
+          "url": "https://github.com/m417z"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "m417z",
+        "name": "Michael Maltsev",
+        "bio": "",
+        "followers": 1750,
+        "public_repos": 94,
+        "html_url": "https://github.com/m417z",
+        "languages": [
+          "C++",
+          "C",
+          "Python",
+          "JavaScript",
+          "CSS"
+        ],
+        "top_repos": [
+          {
+            "name": "m417z/7-Taskbar-Tweaker",
+            "description": "A Windows taskbar customization tool for Windows 7, Windows 8, and Windows 10",
+            "language": "C",
+            "stars": 1352,
+            "pushed_at": "2025-12-24T22:18:10Z"
+          },
+          {
+            "name": "m417z/Textify",
+            "description": "A tool for Windows to copy text from dialogs and controls which don't allow it otherwise",
+            "language": "C++",
+            "stars": 1126,
+            "pushed_at": "2026-04-13T17:17:58Z"
+          },
+          {
+            "name": "m417z/winbindex",
+            "description": "An index of Windows binaries, including download links for executables such as exe, dll and sys files",
+            "language": "Python",
+            "stars": 937,
+            "pushed_at": "2026-12-09T04:47:19Z"
+          },
+          {
+            "name": "m417z/UWPSpy",
+            "description": "An inspection tool for UWP and WinUI 3 applications. Seamlessly view and manipulate UI elements and their properties in real time.",
+            "language": "C++",
+            "stars": 647,
+            "pushed_at": "2026-06-05T12:16:16Z"
+          },
+          {
+            "name": "m417z/ntdoc",
+            "description": "Native API online documentation, based on the System Informer (formerly Process Hacker) phnt headers",
+            "language": "Python",
+            "stars": 494,
+            "pushed_at": "2026-12-08T13:46:42Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:kyleavery:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "kyleavery",
+      "target_url": "https://github.com/kyleavery",
+      "text": "zero2504 followed kyleavery",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:kyleavery:2026-12-09:followed",
+      "url": "https://github.com/kyleavery",
+      "content": "zero2504 followed kyleavery",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/kyleavery"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "kyleavery",
+          "url": "https://github.com/kyleavery"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "kyleavery",
+        "name": "Kyle Avery",
+        "bio": "",
+        "followers": 541,
+        "public_repos": 20,
+        "html_url": "https://github.com/kyleavery",
+        "languages": [
+          "C",
+          "Go",
+          "Assembly",
+          "HCL",
+          "Python"
+        ],
+        "top_repos": [
+          {
+            "name": "kyleavery/AceLdr",
+            "description": "Cobalt Strike UDRL for memory scanner evasion.",
+            "language": "C",
+            "stars": 1039,
+            "pushed_at": "2024-06-04T16:45:42Z"
+          },
+          {
+            "name": "kyleavery/inject-assembly",
+            "description": "Inject .NET assemblies into an existing process",
+            "language": "C",
+            "stars": 509,
+            "pushed_at": "2022-01-19T19:15:11Z"
+          },
+          {
+            "name": "kyleavery/pendulum",
+            "description": "Linux Sleep Obfuscation",
+            "language": "C",
+            "stars": 129,
+            "pushed_at": "2024-01-07T20:33:01Z"
+          },
+          {
+            "name": "kyleavery/scarecrow_wrapper",
+            "description": "",
+            "language": "Go",
+            "stars": 40,
+            "pushed_at": "2021-07-29T17:31:32Z"
+          },
+          {
+            "name": "kyleavery/ThirdEye",
+            "description": "Weaponizing CLRvoyance for Post-Ex .NET Execution",
+            "language": "Assembly",
+            "stars": 38,
+            "pushed_at": "2021-07-15T04:38:56Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:jxy-s:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "jxy-s",
+      "target_url": "https://github.com/jxy-s",
+      "text": "zero2504 followed jxy-s",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:jxy-s:2026-12-09:followed",
+      "url": "https://github.com/jxy-s",
+      "content": "zero2504 followed jxy-s",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/jxy-s"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "jxy-s",
+          "url": "https://github.com/jxy-s"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "jxy-s",
+        "name": "Johnny Shaw",
+        "bio": "",
+        "followers": 408,
+        "public_repos": 36,
+        "html_url": "https://github.com/jxy-s",
+        "languages": [
+          "C++",
+          "C",
+          "Starlark",
+          "Rust"
+        ],
+        "top_repos": [
+          {
+            "name": "jxy-s/herpaderping",
+            "description": "Process Herpaderping proof of concept, tool, and technical deep dive. Process Herpaderping bypasses security products by obscuring the intentions of a process.",
+            "language": "C++",
+            "stars": 1220,
+            "pushed_at": "2023-07-05T17:04:57Z"
+          },
+          {
+            "name": "jxy-s/stlkrn",
+            "description": "C++ STL in the Windows Kernel with C++ Exception Support",
+            "language": "C++",
+            "stars": 443,
+            "pushed_at": "2023-08-16T15:38:59Z"
+          },
+          {
+            "name": "jxy-s/vfdynf",
+            "description": "Application Verifier Dynamic Fault Injection",
+            "language": "C",
+            "stars": 42,
+            "pushed_at": "2026-08-18T13:52:54Z"
+          },
+          {
+            "name": "jxy-s/hyprv",
+            "description": "A modern Hyper-V Manager & Remote Desktop client for Windows.",
+            "language": "C++",
+            "stars": 8,
+            "pushed_at": "2026-06-10T04:35:59Z"
+          },
+          {
+            "name": "jxy-s/bazel_win_xcomp",
+            "description": "Bazel Windows Cross-Compile",
+            "language": "Starlark",
+            "stars": 5,
+            "pushed_at": "2024-04-27T22:59:28Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:gtworek:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "gtworek",
+      "target_url": "https://github.com/gtworek",
+      "text": "zero2504 followed gtworek",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:gtworek:2026-12-09:followed",
+      "url": "https://github.com/gtworek",
+      "content": "zero2504 followed gtworek",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/gtworek"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "gtworek",
+          "url": "https://github.com/gtworek"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "gtworek",
+        "name": "Grzegorz Tworek",
+        "bio": "https://linkedin.com/in/grzegorztworek",
+        "followers": 1662,
+        "public_repos": 27,
+        "html_url": "https://github.com/gtworek",
+        "languages": [
+          "C"
+        ],
+        "top_repos": [
+          {
+            "name": "gtworek/PSBits",
+            "description": "Simple (relatively) things allowing you to dig a bit deeper than usual.",
+            "language": "C",
+            "stars": 3529,
+            "pushed_at": "2026-08-13T05:42:23Z"
+          },
+          {
+            "name": "gtworek/Priv2Admin",
+            "description": "Exploitation paths allowing you to (mis)use the Windows Privileges to elevate your rights within the OS.",
+            "language": null,
+            "stars": 2536,
+            "pushed_at": "2023-02-24T13:31:23Z"
+          },
+          {
+            "name": "gtworek/VolatileDataCollector",
+            "description": "",
+            "language": "C",
+            "stars": 219,
+            "pushed_at": "2026-07-08T20:51:02Z"
+          },
+          {
+            "name": "gtworek/gtworek",
+            "description": "Profile info",
+            "language": null,
+            "stars": 14,
+            "pushed_at": "2024-03-12T13:19:48Z"
+          },
+          {
+            "name": "gtworek/PrezentDlaInformatyka",
+            "description": "Powód powstania tego repo jest prosty \"Ej, ale może zrób coś, żeby kobietom informatyków podpowiedzieć, co im kupić.\"",
+            "language": null,
+            "stars": 14,
+            "pushed_at": "2023-12-14T21:07:12Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:ethereal-vx:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "ethereal-vx",
+      "target_url": "https://github.com/ethereal-vx",
+      "text": "zero2504 followed ethereal-vx",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:ethereal-vx:2026-12-09:followed",
+      "url": "https://github.com/ethereal-vx",
+      "content": "zero2504 followed ethereal-vx",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/ethereal-vx"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "ethereal-vx",
+          "url": "https://github.com/ethereal-vx"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "ethereal-vx",
+        "name": "",
+        "bio": "malware uwu",
+        "followers": 259,
+        "public_repos": 4,
+        "html_url": "https://github.com/ethereal-vx",
+        "languages": [
+          "C"
+        ],
+        "top_repos": [
+          {
+            "name": "ethereal-vx/Antivirus-Artifacts",
+            "description": "Anti-virus artifacts. Listing APIs hooked by: Avira, BitDefender, F-Secure, MalwareBytes, Norton, TrendMicro, and WebRoot.",
+            "language": null,
+            "stars": 761,
+            "pushed_at": "2021-11-16T15:45:23Z"
+          },
+          {
+            "name": "ethereal-vx/Persistence",
+            "description": "Recreating and reviewing the Windows persistence methods",
+            "language": "C",
+            "stars": 40,
+            "pushed_at": "2021-11-18T15:55:09Z"
+          },
+          {
+            "name": "ethereal-vx/FLAMES",
+            "description": "Chrome Password Decryptor",
+            "language": "C",
+            "stars": 24,
+            "pushed_at": "2021-11-16T15:42:32Z"
+          },
+          {
+            "name": "ethereal-vx/Windows-System-Programming-Experiments",
+            "description": "Experiments with WINAPI.",
+            "language": "C",
+            "stars": 9,
+            "pushed_at": "2025-12-09T11:32:32Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:connormcgarr:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "connormcgarr",
+      "target_url": "https://github.com/connormcgarr",
+      "text": "zero2504 followed connormcgarr",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:connormcgarr:2026-12-09:followed",
+      "url": "https://github.com/connormcgarr",
+      "content": "zero2504 followed connormcgarr",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/connormcgarr"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "connormcgarr",
+          "url": "https://github.com/connormcgarr"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "connormcgarr",
+        "name": "Connor McGarr",
+        "bio": "",
+        "followers": 1204,
+        "public_repos": 20,
+        "html_url": "https://github.com/connormcgarr",
+        "languages": [
+          "C++",
+          "Python",
+          "C",
+          "Assembly",
+          "C#"
+        ],
+        "top_repos": [
+          {
+            "name": "connormcgarr/Exploit-Development",
+            "description": "",
+            "language": "Python",
+            "stars": 319,
+            "pushed_at": "2022-04-08T08:57:59Z"
+          },
+          {
+            "name": "connormcgarr/Kernel-Exploits",
+            "description": "Kernel Exploits",
+            "language": "C",
+            "stars": 256,
+            "pushed_at": "2021-07-18T16:44:12Z"
+          },
+          {
+            "name": "connormcgarr/LittleCorporal",
+            "description": "LittleCorporal: A C# Automated Maldoc Generator",
+            "language": "C#",
+            "stars": 226,
+            "pushed_at": "2021-07-30T20:36:09Z"
+          },
+          {
+            "name": "connormcgarr/cThreadHijack",
+            "description": "Beacon Object File (BOF) for remote process injection via thread hijacking",
+            "language": "C",
+            "stars": 225,
+            "pushed_at": "2021-01-13T13:46:50Z"
+          },
+          {
+            "name": "connormcgarr/tgtdelegation",
+            "description": "tgtdelegation is a Beacon Object File (BOF) to obtain a usable TGT via the \"TGT delegation trick\"",
+            "language": "Python",
+            "stars": 181,
+            "pushed_at": "2021-11-26T16:45:05Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:cocomelonc:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "cocomelonc",
+      "target_url": "https://github.com/cocomelonc",
+      "text": "zero2504 followed cocomelonc",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:cocomelonc:2026-12-09:followed",
+      "url": "https://github.com/cocomelonc",
+      "content": "zero2504 followed cocomelonc",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/cocomelonc"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "cocomelonc",
+          "url": "https://github.com/cocomelonc"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "cocomelonc",
+        "name": "",
+        "bio": "",
+        "followers": 1795,
+        "public_repos": 137,
+        "html_url": "https://github.com/cocomelonc",
+        "languages": [
+          "C++",
+          "C",
+          "Python",
+          "Java",
+          "Assembly"
+        ],
+        "top_repos": [
+          {
+            "name": "cocomelonc/meow",
+            "description": "Cybersecurity research results. Simple C/C++ and Python implementations",
+            "language": "C",
+            "stars": 352,
+            "pushed_at": "2026-12-09T02:06:32Z"
+          },
+          {
+            "name": "cocomelonc/peekaboo",
+            "description": "It bridges my research with a functional tool. I want to provide a safe, open-source framework for hackers to test evasion and for defenders to improve detection through hands-on learning.",
+            "language": "Python",
+            "stars": 341,
+            "pushed_at": "2026-08-07T09:08:22Z"
+          },
+          {
+            "name": "cocomelonc/bsprishtina-2024-maldev-workshop",
+            "description": "BSides Prishtina 2024 Malware Development and Persistence workshop",
+            "language": "C",
+            "stars": 157,
+            "pushed_at": "2026-06-11T10:57:18Z"
+          },
+          {
+            "name": "cocomelonc/mdmz_book",
+            "description": "The result of research  and investigation of malware development tricks, techniques, evasion, cryptography and linux malware",
+            "language": "TeX",
+            "stars": 129,
+            "pushed_at": "2025-11-12T12:28:30Z"
+          },
+          {
+            "name": "cocomelonc/cocomelonc.github.io",
+            "description": "Cybersecurity blog. Red Team, pentest, malware analysis and dev",
+            "language": "JavaScript",
+            "stars": 113,
+            "pushed_at": "2026-12-08T11:36:20Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:Whitecat18:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "Whitecat18",
+      "target_url": "https://github.com/Whitecat18",
+      "text": "zero2504 followed Whitecat18",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:Whitecat18:2026-12-09:followed",
+      "url": "https://github.com/Whitecat18",
+      "content": "zero2504 followed Whitecat18",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/Whitecat18"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "Whitecat18",
+          "url": "https://github.com/Whitecat18"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "Whitecat18",
+        "name": "Smukx ♠",
+        "bio": "Offensive code writer. 20 y/o.",
+        "followers": 1443,
+        "public_repos": 17,
+        "html_url": "https://github.com/Whitecat18",
+        "languages": [
+          "Rust",
+          "PowerShell",
+          "Batchfile",
+          "C",
+          "Python"
+        ],
+        "top_repos": [
+          {
+            "name": "Whitecat18/Powershell-Scripts-for-Hackers-and-Pentesters",
+            "description": "An List of my Powershell scripts, commands and Blogs for windows Red Teaming. ",
+            "language": "PowerShell",
+            "stars": 499,
+            "pushed_at": "2026-03-29T09:22:17Z"
+          },
+          {
+            "name": "Whitecat18/LazyDLLSideload",
+            "description": "Generate DLL proxy/sideload projects. Automatically parses PE export tables and generates ready-to-compile project for red team engagements.",
+            "language": "Rust",
+            "stars": 176,
+            "pushed_at": "2026-09-13T18:48:00Z"
+          },
+          {
+            "name": "Whitecat18/Windows-Activator",
+            "description": "Activate your windows machines in one step. ",
+            "language": "Batchfile",
+            "stars": 119,
+            "pushed_at": "2024-01-18T15:34:05Z"
+          },
+          {
+            "name": "Whitecat18/Vxug-Scraper",
+            "description": "",
+            "language": "Rust",
+            "stars": 70,
+            "pushed_at": "2026-11-30T11:05:59Z"
+          },
+          {
+            "name": "Whitecat18/earlycascade-injection",
+            "description": "Early cascade injection PoC based on Outflanks blog post written in Rust",
+            "language": "Rust",
+            "stars": 68,
+            "pushed_at": "2025-12-26T19:45:38Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:OtterHacker:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "OtterHacker",
+      "target_url": "https://github.com/OtterHacker",
+      "text": "zero2504 followed OtterHacker",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:OtterHacker:2026-12-09:followed",
+      "url": "https://github.com/OtterHacker",
+      "content": "zero2504 followed OtterHacker",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/OtterHacker"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "OtterHacker",
+          "url": "https://github.com/OtterHacker"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "OtterHacker",
+        "name": "OtterHacker",
+        "bio": "",
+        "followers": 289,
+        "public_repos": 18,
+        "html_url": "https://github.com/OtterHacker",
+        "languages": [
+          "C",
+          "Python",
+          "HCL",
+          "PowerShell",
+          "Smarty"
+        ],
+        "top_repos": [
+          {
+            "name": "OtterHacker/Conferences",
+            "description": "",
+            "language": "C",
+            "stars": 334,
+            "pushed_at": "2025-09-21T19:46:54Z"
+          },
+          {
+            "name": "OtterHacker/M365Pwned",
+            "description": "Two WinForms GUI tools for enumerating, searching, and exfiltrating data from M365 environments using application-level OAuth tokens",
+            "language": "PowerShell",
+            "stars": 281,
+            "pushed_at": "2026-03-04T15:16:35Z"
+          },
+          {
+            "name": "OtterHacker/SetProcessInjection",
+            "description": "",
+            "language": "C",
+            "stars": 153,
+            "pushed_at": "2023-10-02T09:23:42Z"
+          },
+          {
+            "name": "OtterHacker/Hooker",
+            "description": "",
+            "language": "C",
+            "stars": 109,
+            "pushed_at": "2024-10-29T13:56:10Z"
+          },
+          {
+            "name": "OtterHacker/OktaGinx",
+            "description": "",
+            "language": null,
+            "stars": 61,
+            "pushed_at": "2025-06-02T10:33:15Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:NtRaiseHardError:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "NtRaiseHardError",
+      "target_url": "https://github.com/NtRaiseHardError",
+      "text": "zero2504 followed NtRaiseHardError",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:NtRaiseHardError:2026-12-09:followed",
+      "url": "https://github.com/NtRaiseHardError",
+      "content": "zero2504 followed NtRaiseHardError",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/NtRaiseHardError"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "NtRaiseHardError",
+          "url": "https://github.com/NtRaiseHardError"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "NtRaiseHardError",
+        "name": "dtm",
+        "bio": "Self-taught Windows wannabe reverse engineer",
+        "followers": 647,
+        "public_repos": 33,
+        "html_url": "https://github.com/NtRaiseHardError",
+        "languages": [
+          "C++",
+          "C",
+          "Python"
+        ],
+        "top_repos": [
+          {
+            "name": "NtRaiseHardError/Antimalware-Research",
+            "description": "Research on Anti-malware and other related security solutions",
+            "language": "C++",
+            "stars": 266,
+            "pushed_at": "2020-07-25T11:58:48Z"
+          },
+          {
+            "name": "NtRaiseHardError/NINA",
+            "description": "NINA: No Injection, No Allocation x64 Process Injection Technique",
+            "language": "C",
+            "stars": 225,
+            "pushed_at": "2020-06-09T00:59:52Z"
+          },
+          {
+            "name": "NtRaiseHardError/Kaiser",
+            "description": "Fileless persistence, attacks and anti-forensic capabilties.",
+            "language": "C",
+            "stars": 91,
+            "pushed_at": "2018-12-06T08:36:07Z"
+          },
+          {
+            "name": "NtRaiseHardError/AntiHook",
+            "description": "PoC designed to evade userland-hooking anti-virus.",
+            "language": "C",
+            "stars": 89,
+            "pushed_at": "2019-05-15T23:34:27Z"
+          },
+          {
+            "name": "NtRaiseHardError/Anti-Delete",
+            "description": "Protects deletion of files with a specified extension using a kernel-mode driver.",
+            "language": "C",
+            "stars": 76,
+            "pushed_at": "2018-07-16T15:17:53Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:DebugPrivilege:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "DebugPrivilege",
+      "target_url": "https://github.com/DebugPrivilege",
+      "text": "zero2504 followed DebugPrivilege",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:DebugPrivilege:2026-12-09:followed",
+      "url": "https://github.com/DebugPrivilege",
+      "content": "zero2504 followed DebugPrivilege",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/DebugPrivilege"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "DebugPrivilege",
+          "url": "https://github.com/DebugPrivilege"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "DebugPrivilege",
+        "name": "DebugPrivilege",
+        "bio": "Security Person with interest in troubleshooting problems on Windows.",
+        "followers": 393,
+        "public_repos": 3,
+        "html_url": "https://github.com/DebugPrivilege",
+        "languages": [
+          "PowerShell"
+        ],
+        "top_repos": [
+          {
+            "name": "DebugPrivilege/InsightEngineering",
+            "description": "Hardcore Debugging",
+            "language": null,
+            "stars": 946,
+            "pushed_at": "2026-04-09T08:20:56Z"
+          },
+          {
+            "name": "DebugPrivilege/WindowsAP1",
+            "description": "Code samples that serve as references for Windows API functions",
+            "language": null,
+            "stars": 79,
+            "pushed_at": "2024-05-28T06:36:51Z"
+          },
+          {
+            "name": "DebugPrivilege/OpenProject",
+            "description": "A practical resource on using open-source tools for Incident Response. This repo shares workflows, tool setups, and steps for responding quickly to security incidents. ",
+            "language": "PowerShell",
+            "stars": 39,
+            "pushed_at": "2024-11-04T16:43:22Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:zero2504:0xRick:2026-12-09:followed",
+      "who": "zero2504",
+      "who_url": "https://github.com/zero2504",
+      "action": "follow",
+      "target": "0xRick",
+      "target_url": "https://github.com/0xRick",
+      "text": "zero2504 followed 0xRick",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:zero2504:0xRick:2026-12-09:followed",
+      "url": "https://github.com/0xRick",
+      "content": "zero2504 followed 0xRick",
+      "author": "zero2504",
+      "author_name": "zero2504",
+      "author_url": "https://github.com/zero2504",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zero2504",
+        "https://github.com/0xRick"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zero2504",
+          "url": "https://github.com/zero2504"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "0xRick",
+          "url": "https://github.com/0xRick"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "0xRick",
+        "name": "Ahmed Hesham",
+        "bio": "Offensive Security Engineer.",
+        "followers": 1022,
+        "public_repos": 6,
+        "html_url": "https://github.com/0xRick",
+        "languages": [
+          "Python",
+          "HTML",
+          "C++"
+        ],
+        "top_repos": [
+          {
+            "name": "0xRick/0xRick.github.io",
+            "description": "Infosec blog",
+            "language": "HTML",
+            "stars": 146,
+            "pushed_at": "2022-11-03T12:53:45Z"
+          },
+          {
+            "name": "0xRick/c2",
+            "description": "A basic c2 / agent.",
+            "language": "Python",
+            "stars": 119,
+            "pushed_at": "2020-04-16T14:18:31Z"
+          },
+          {
+            "name": "0xRick/CTF-scripts",
+            "description": "",
+            "language": "Python",
+            "stars": 66,
+            "pushed_at": "2020-01-04T14:48:59Z"
+          },
+          {
+            "name": "0xRick/PE-Parser",
+            "description": "https://0xrick.github.io/win-internals/pe8/",
+            "language": "C++",
+            "stars": 56,
+            "pushed_at": "2021-10-29T13:02:50Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:BambiZombie:zgsfsec:2026-12-09:followed",
+      "who": "BambiZombie",
+      "who_url": "https://github.com/BambiZombie",
+      "action": "follow",
+      "target": "zgsfsec",
+      "target_url": "https://github.com/zgsfsec",
+      "text": "BambiZombie followed zgsfsec",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:BambiZombie:zgsfsec:2026-12-09:followed",
+      "url": "https://github.com/zgsfsec",
+      "content": "BambiZombie followed zgsfsec",
+      "author": "BambiZombie",
+      "author_name": "BambiZombie",
+      "author_url": "https://github.com/BambiZombie",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/BambiZombie",
+        "https://github.com/zgsfsec"
+      ],
+      "refs": {
+        "actor": {
+          "login": "BambiZombie",
+          "url": "https://github.com/BambiZombie"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "zgsfsec",
+          "url": "https://github.com/zgsfsec"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "zgsfsec",
+        "name": "知攻善防实验室",
+        "bio": "",
+        "followers": 261,
+        "public_repos": 62,
+        "html_url": "https://github.com/zgsfsec",
+        "languages": [
+          "Python",
+          "HTML",
+          "Go",
+          "JavaScript",
+          "TypeScript"
+        ],
+        "top_repos": [
+          {
+            "name": "zgsfsec/Full-Chain-Sentinel-System",
+            "description": "全链哨兵，是集Web 渗透、安卓 App 安全测试、iOS APP安全测试、攻防批量打点、自动化应急响应、开源漏洞监测、网络安全检查为一体的网络安全 Agent，用于安全服务交付自动化辅助，禁止用于非法用途。",
+            "language": "TypeScript",
+            "stars": 1278,
+            "pushed_at": "2026-12-06T14:41:11Z"
+          },
+          {
+            "name": "zgsfsec/DeepSeekSelfTool",
+            "description": "首个由DeepSeek独立开发的AI网络安全工具箱",
+            "language": "Python",
+            "stars": 669,
+            "pushed_at": "2025-03-06T00:54:09Z"
+          },
+          {
+            "name": "zgsfsec/BlueTeamTools",
+            "description": "蓝队工具箱",
+            "language": "Python",
+            "stars": 566,
+            "pushed_at": "2025-06-22T05:53:07Z"
+          },
+          {
+            "name": "zgsfsec/HuntBack",
+            "description": "针对护网行动中红队溯源工具",
+            "language": "Python",
+            "stars": 206,
+            "pushed_at": "2025-01-28T07:30:54Z"
+          },
+          {
+            "name": "zgsfsec/Attack_login",
+            "description": "适用于红队攻防演练获得目标账户批量登录，报告编写",
+            "language": "Go",
+            "stars": 103,
+            "pushed_at": "2025-11-18T02:24:40Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:BambiZombie:poteto:2026-12-09:followed",
+      "who": "BambiZombie",
+      "who_url": "https://github.com/BambiZombie",
+      "action": "follow",
+      "target": "poteto",
+      "target_url": "https://github.com/poteto",
+      "text": "BambiZombie followed poteto",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:BambiZombie:poteto:2026-12-09:followed",
+      "url": "https://github.com/poteto",
+      "content": "BambiZombie followed poteto",
+      "author": "BambiZombie",
+      "author_name": "BambiZombie",
+      "author_url": "https://github.com/BambiZombie",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/BambiZombie",
+        "https://github.com/poteto"
+      ],
+      "refs": {
+        "actor": {
+          "login": "BambiZombie",
+          "url": "https://github.com/BambiZombie"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "poteto",
+          "url": "https://github.com/poteto"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "poteto",
+        "name": "lauren",
+        "bio": "▼・ᴥ・▼ Software Engineer @xai-org & @react compiler core team",
+        "followers": 23102,
+        "public_repos": 85,
+        "html_url": "https://github.com/poteto",
+        "languages": [
+          "JavaScript",
+          "TypeScript",
+          "Elixir",
+          "Rust",
+          "Go"
+        ],
+        "top_repos": [
+          {
+            "name": "poteto/hiring-without-whiteboards",
+            "description": "⭐️  Companies that don't have a broken hiring process",
+            "language": "JavaScript",
+            "stars": 53993,
+            "pushed_at": "2026-11-30T15:57:12Z"
+          },
+          {
+            "name": "poteto/how",
+            "description": "skill for explaining architecture",
+            "language": null,
+            "stars": 1077,
+            "pushed_at": "2026-04-14T22:14:28Z"
+          },
+          {
+            "name": "poteto/noodle",
+            "description": "Orchestrate agents using skills",
+            "language": "Go",
+            "stars": 883,
+            "pushed_at": "2026-03-19T07:46:39Z"
+          },
+          {
+            "name": "poteto/elixirconf-2016",
+            "description": "ElixirConf 2016 summary",
+            "language": null,
+            "stars": 567,
+            "pushed_at": "2017-04-05T20:58:33Z"
+          },
+          {
+            "name": "poteto/brainmaxxing",
+            "description": "stupid simple persistent memory and skill improvement",
+            "language": "Python",
+            "stars": 468,
+            "pushed_at": "2026-02-27T19:47:29Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow:BambiZombie:huangyf2013320506:2026-12-09:followed",
+      "who": "BambiZombie",
+      "who_url": "https://github.com/BambiZombie",
+      "action": "follow",
+      "target": "huangyf2013320506",
+      "target_url": "https://github.com/huangyf2013320506",
+      "text": "BambiZombie followed huangyf2013320506",
+      "at": "2026-12-09T05:24:36+00:00",
+      "external_id": "follow:BambiZombie:huangyf2013320506:2026-12-09:followed",
+      "url": "https://github.com/huangyf2013320506",
+      "content": "BambiZombie followed huangyf2013320506",
+      "author": "BambiZombie",
+      "author_name": "BambiZombie",
+      "author_url": "https://github.com/BambiZombie",
+      "published_at": "2026-12-09T05:24:36+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:follow"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/BambiZombie",
+        "https://github.com/huangyf2013320506"
+      ],
+      "refs": {
+        "actor": {
+          "login": "BambiZombie",
+          "url": "https://github.com/BambiZombie"
+        },
+        "repo": null,
+        "target_user": {
+          "login": "huangyf2013320506",
+          "url": "https://github.com/huangyf2013320506"
+        },
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "follow",
+        "time_precision": "daily_window",
+        "is_follow": true,
+        "is_repo_event": false,
+        "is_aggregate": false
+      },
+      "persona": {
+        "login": "huangyf2013320506",
+        "name": "",
+        "bio": "",
+        "followers": 565,
+        "public_repos": 3,
+        "html_url": "https://github.com/huangyf2013320506",
+        "languages": [
+          "Java",
+          "Vue"
+        ],
+        "top_repos": [
+          {
+            "name": "huangyf2013320506/bilibili_repository",
+            "description": "放b站视频的一些文档和代码 @堂吉诃德拉曼查的英豪",
+            "language": null,
+            "stars": 1036,
+            "pushed_at": "2026-06-27T17:15:08Z"
+          },
+          {
+            "name": "huangyf2013320506/magic_conch_backend",
+            "description": "",
+            "language": "Java",
+            "stars": 174,
+            "pushed_at": "2025-02-25T21:15:17Z"
+          },
+          {
+            "name": "huangyf2013320506/magic_conch_frontend",
+            "description": "",
+            "language": "Vue",
+            "stars": 142,
+            "pushed_at": "2025-02-25T15:24:23Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "network:deepseek-ai/deepseek-harness:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/deepseek-harness",
+      "target_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "text": "deepseek-ai/deepseek-harness — 圈外 100 人参与（fork×34, star×70）",
+      "at": "2026-12-09T05:24:21+00:00",
+      "external_id": "network:deepseek-ai/deepseek-harness:2026-12-09",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "content": "deepseek-ai/deepseek-harness — 圈外 100 人参与（fork×34, star×70）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T05:24:21+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/deepseek-harness"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 100,
+        "outer_actors": [
+          "11TvT11",
+          "1cherr2",
+          "483898188",
+          "AGoodWolf",
+          "AmBeta",
+          "Ch1hayaAn0n111",
+          "DmShAl",
+          "Edeyan",
+          "Enlhep",
+          "GuanBaoxin",
+          "H1d3rOne",
+          "JBhrayn",
+          "JianYongDeng",
+          "KeCcoX",
+          "LR7799LZ",
+          "Langdex",
+          "Lifeisastory",
+          "MAXdian",
+          "Metamorphart",
+          "Mona82boti"
+        ],
+        "outer_actors_truncated": true,
+        "by_kind": {
+          "fork": 34,
+          "star": 70
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:22779922015",
+      "who": "gmh5225",
+      "who_url": "https://github.com/gmh5225",
+      "action": "fork",
+      "target": "gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX",
+      "target_url": "https://github.com/gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX",
+      "text": "gmh5225 forked sethforprivacy/GLM-5.3-Flash-M5-Ultra-oMLX → gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX",
+      "at": "2026-12-09T05:16:33+00:00",
+      "external_id": "event:22779922015",
+      "url": "https://github.com/gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX",
+      "content": "gmh5225 forked sethforprivacy/GLM-5.3-Flash-M5-Ultra-oMLX → gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX",
+      "author": "gmh5225",
+      "author_name": "gmh5225",
+      "author_url": "https://github.com/gmh5225",
+      "published_at": "2026-12-09T05:16:33+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gmh5225",
+        "https://github.com/sethforprivacy/GLM-5.3-Flash-M5-Ultra-oMLX",
+        "https://github.com/gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gmh5225",
+          "url": "https://github.com/gmh5225"
+        },
+        "repo": {
+          "full_name": "sethforprivacy/GLM-5.3-Flash-M5-Ultra-oMLX",
+          "url": "https://github.com/sethforprivacy/GLM-5.3-Flash-M5-Ultra-oMLX"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX",
+          "url": "https://github.com/gmh5225/GLM-5.3-Flash-M5-Ultra-oMLX"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepEP:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepEP",
+      "target_url": "https://github.com/deepseek-ai/DeepEP",
+      "text": "deepseek-ai/DeepEP — 圈外 2 人参与（issue×1, star×1）",
+      "at": "2026-12-09T05:09:39+00:00",
+      "external_id": "network:deepseek-ai/DeepEP:2026-12-09",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "content": "deepseek-ai/DeepEP — 圈外 2 人参与（issue×1, star×1）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T05:09:39+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepEP"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepEP",
+          "url": "https://github.com/deepseek-ai/DeepEP"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "MARD1NO",
+          "huyi327"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "issue": 1,
+          "star": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/chat-demo:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/chat-demo",
+      "target_url": "https://github.com/deepseek-ai/chat-demo",
+      "text": "deepseek-ai/chat-demo — 圈外 5 人参与（fork×1, star×4）",
+      "at": "2026-12-09T05:07:27+00:00",
+      "external_id": "network:deepseek-ai/chat-demo:2026-12-09",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "content": "deepseek-ai/chat-demo — 圈外 5 人参与（fork×1, star×4）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T05:07:27+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/chat-demo"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/chat-demo",
+          "url": "https://github.com/deepseek-ai/chat-demo"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 5,
+        "outer_actors": [
+          "LiSheng5",
+          "arturocarrillodev",
+          "liyaming321",
+          "nomangod",
+          "winfirm"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 4,
+          "fork": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepInfer:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepInfer",
+      "target_url": "https://github.com/deepseek-ai/DeepInfer",
+      "text": "deepseek-ai/DeepInfer — 圈外 6 人参与（fork×2, issue×2, star×3）",
+      "at": "2026-12-09T04:57:28+00:00",
+      "external_id": "network:deepseek-ai/DeepInfer:2026-12-09",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "content": "deepseek-ai/DeepInfer — 圈外 6 人参与（fork×2, issue×2, star×3）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:57:28+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepInfer"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepInfer",
+          "url": "https://github.com/deepseek-ai/DeepInfer"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 6,
+        "outer_actors": [
+          "ZTCNO0NE",
+          "fourierr",
+          "hbamboo",
+          "junwen403",
+          "xiaowd",
+          "zchendg"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 2,
+          "issue": 2,
+          "star": 3
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepSeek-V3",
+      "target_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "text": "deepseek-ai/DeepSeek-V3 — 圈外 6 人参与（issue×5, star×3）",
+      "at": "2026-12-09T04:56:17+00:00",
+      "external_id": "network:deepseek-ai/DeepSeek-V3:2026-12-09",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "content": "deepseek-ai/DeepSeek-V3 — 圈外 6 人参与（issue×5, star×3）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:56:17+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepSeek-V3"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 6,
+        "outer_actors": [
+          "Cenester-Hunter",
+          "HappinessEV",
+          "baeviii",
+          "icophy",
+          "lugang81",
+          "wuduozhi"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "issue": 5,
+          "star": 3
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepGEMM:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepGEMM",
+      "target_url": "https://github.com/deepseek-ai/DeepGEMM",
+      "text": "deepseek-ai/DeepGEMM — 圈外 3 人参与（star×3）",
+      "at": "2026-12-09T04:54:52+00:00",
+      "external_id": "network:deepseek-ai/DeepGEMM:2026-12-09",
+      "url": "https://github.com/deepseek-ai/DeepGEMM",
+      "content": "deepseek-ai/DeepGEMM — 圈外 3 人参与（star×3）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:54:52+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepGEMM"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepGEMM",
+          "url": "https://github.com/deepseek-ai/DeepGEMM"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "cxx-12333",
+          "np4397261",
+          "peng307777"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 3
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:Vector35/yasm:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "Vector35/yasm",
+      "target_url": "https://github.com/Vector35/yasm",
+      "text": "Vector35/yasm — 圈外 2 人参与（pr×3）",
+      "at": "2026-12-09T04:47:56+00:00",
+      "external_id": "network:Vector35/yasm:2026-12-09",
+      "url": "https://github.com/Vector35/yasm",
+      "content": "Vector35/yasm — 圈外 2 人参与（pr×3）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:47:56+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Vector35/yasm"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "Vector35/yasm",
+          "url": "https://github.com/Vector35/yasm"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "bdash",
+          "fuzyll"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "pr": 3
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:Vector35/scc:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "Vector35/scc",
+      "target_url": "https://github.com/Vector35/scc",
+      "text": "Vector35/scc — 圈外 3 人参与（issue×2, pr×4）",
+      "at": "2026-12-09T04:46:16+00:00",
+      "external_id": "network:Vector35/scc:2026-12-09",
+      "url": "https://github.com/Vector35/scc",
+      "content": "Vector35/scc — 圈外 3 人参与（issue×2, pr×4）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:46:16+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Vector35/scc"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "Vector35/scc",
+          "url": "https://github.com/Vector35/scc"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "CLAassistant",
+          "bdash",
+          "fuzyll"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "pr": 4,
+          "issue": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/dsh-superagent-prototype:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/dsh-superagent-prototype",
+      "target_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "text": "deepseek-ai/dsh-superagent-prototype — 圈外 13 人参与（fork×3, star×10）",
+      "at": "2026-12-09T04:46:14+00:00",
+      "external_id": "network:deepseek-ai/dsh-superagent-prototype:2026-12-09",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "content": "deepseek-ai/dsh-superagent-prototype — 圈外 13 人参与（fork×3, star×10）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:46:14+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/dsh-superagent-prototype"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/dsh-superagent-prototype",
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 13,
+        "outer_actors": [
+          "111yxh",
+          "483898188",
+          "AnastasiaJS",
+          "Matthew-Laplace",
+          "chuanleiguo",
+          "codechisa03",
+          "cstillick",
+          "elexstra",
+          "ern911",
+          "hong-hao-cloud",
+          "moonaiai",
+          "nkokkoyit",
+          "zkcloud"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 3,
+          "star": 10
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:22777230266",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.43",
+      "at": "2026-12-09T04:40:22+00:00",
+      "external_id": "event:22777230266",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.43",
+      "content": "yetone released yetone/alma-releases android-v7.43",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-09T04:40:22+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.43"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-VL2:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepSeek-VL2",
+      "target_url": "https://github.com/deepseek-ai/DeepSeek-VL2",
+      "text": "deepseek-ai/DeepSeek-VL2 — 圈外 2 人参与（fork×1, star×1）",
+      "at": "2026-12-09T04:30:13+00:00",
+      "external_id": "network:deepseek-ai/DeepSeek-VL2:2026-12-09",
+      "url": "https://github.com/deepseek-ai/DeepSeek-VL2",
+      "content": "deepseek-ai/DeepSeek-VL2 — 圈外 2 人参与（fork×1, star×1）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T04:30:13+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepSeek-VL2"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepSeek-VL2",
+          "url": "https://github.com/deepseek-ai/DeepSeek-VL2"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "connectors-testing-pplx",
+          "songyida555"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 1,
+          "star": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:22773985682",
+      "who": "yj94",
+      "who_url": "https://github.com/yj94",
+      "action": "star",
+      "target": "x86rc/vmp-lazy-unpack",
+      "target_url": "https://github.com/x86rc/vmp-lazy-unpack",
+      "text": "yj94 starred x86rc/vmp-lazy-unpack",
+      "at": "2026-12-09T03:56:19+00:00",
+      "external_id": "event:22773985682",
+      "url": "https://github.com/x86rc/vmp-lazy-unpack",
+      "content": "yj94 starred x86rc/vmp-lazy-unpack",
+      "author": "yj94",
+      "author_name": "yj94",
+      "author_url": "https://github.com/yj94",
+      "published_at": "2026-12-09T03:56:19+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yj94",
+        "https://github.com/x86rc/vmp-lazy-unpack"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yj94",
+          "url": "https://github.com/yj94"
+        },
+        "repo": {
+          "full_name": "x86rc/vmp-lazy-unpack",
+          "url": "https://github.com/x86rc/vmp-lazy-unpack"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22772128416",
+      "who": "Lakr233",
+      "who_url": "https://github.com/Lakr233",
+      "action": "release",
+      "target": "Lakr233/ColorfulX",
+      "target_url": "https://github.com/Lakr233/ColorfulX",
+      "text": "Lakr233 released Lakr233/ColorfulX 6.3.0",
+      "at": "2026-12-09T03:31:53+00:00",
+      "external_id": "event:22772128416",
+      "url": "https://github.com/Lakr233/ColorfulX/releases/tag/6.3.0",
+      "content": "Lakr233 released Lakr233/ColorfulX 6.3.0",
+      "author": "Lakr233",
+      "author_name": "Lakr233",
+      "author_url": "https://github.com/Lakr233",
+      "published_at": "2026-12-09T03:31:53+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Lakr233",
+        "https://github.com/Lakr233/ColorfulX",
+        "https://github.com/Lakr233/ColorfulX/releases/tag/6.3.0"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Lakr233",
+          "url": "https://github.com/Lakr233"
+        },
+        "repo": {
+          "full_name": "Lakr233/ColorfulX",
+          "url": "https://github.com/Lakr233/ColorfulX"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22771013582",
+      "who": "SaladDay",
+      "who_url": "https://github.com/SaladDay",
+      "action": "fork",
+      "target": "SaladDay/cc-haha",
+      "target_url": "https://github.com/SaladDay/cc-haha",
+      "text": "SaladDay forked NanmiCoder/cc-haha → SaladDay/cc-haha",
+      "at": "2026-12-09T03:17:28+00:00",
+      "external_id": "event:22771013582",
+      "url": "https://github.com/SaladDay/cc-haha",
+      "content": "SaladDay forked NanmiCoder/cc-haha → SaladDay/cc-haha",
+      "author": "SaladDay",
+      "author_name": "SaladDay",
+      "author_url": "https://github.com/SaladDay",
+      "published_at": "2026-12-09T03:17:28+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/SaladDay",
+        "https://github.com/NanmiCoder/cc-haha",
+        "https://github.com/SaladDay/cc-haha"
+      ],
+      "refs": {
+        "actor": {
+          "login": "SaladDay",
+          "url": "https://github.com/SaladDay"
+        },
+        "repo": {
+          "full_name": "NanmiCoder/cc-haha",
+          "url": "https://github.com/NanmiCoder/cc-haha"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "SaladDay/cc-haha",
+          "url": "https://github.com/SaladDay/cc-haha"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22770795037",
+      "who": "veo",
+      "who_url": "https://github.com/veo",
+      "action": "star",
+      "target": "yhy0/ChYing",
+      "target_url": "https://github.com/yhy0/ChYing",
+      "text": "veo starred yhy0/ChYing",
+      "at": "2026-12-09T03:14:50+00:00",
+      "external_id": "event:22770795037",
+      "url": "https://github.com/yhy0/ChYing",
+      "content": "veo starred yhy0/ChYing",
+      "author": "veo",
+      "author_name": "veo",
+      "author_url": "https://github.com/veo",
+      "published_at": "2026-12-09T03:14:50+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/veo",
+        "https://github.com/yhy0/ChYing"
+      ],
+      "refs": {
+        "actor": {
+          "login": "veo",
+          "url": "https://github.com/veo"
+        },
+        "repo": {
+          "full_name": "yhy0/ChYing",
+          "url": "https://github.com/yhy0/ChYing"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22769092203",
+      "who": "SaladDay",
+      "who_url": "https://github.com/SaladDay",
+      "action": "fork",
+      "target": "SaladDay/remotion",
+      "target_url": "https://github.com/SaladDay/remotion",
+      "text": "SaladDay forked remotion-dev/remotion → SaladDay/remotion",
+      "at": "2026-12-09T02:53:14+00:00",
+      "external_id": "event:22769092203",
+      "url": "https://github.com/SaladDay/remotion",
+      "content": "SaladDay forked remotion-dev/remotion → SaladDay/remotion",
+      "author": "SaladDay",
+      "author_name": "SaladDay",
+      "author_url": "https://github.com/SaladDay",
+      "published_at": "2026-12-09T02:53:14+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/SaladDay",
+        "https://github.com/remotion-dev/remotion",
+        "https://github.com/SaladDay/remotion"
+      ],
+      "refs": {
+        "actor": {
+          "login": "SaladDay",
+          "url": "https://github.com/SaladDay"
+        },
+        "repo": {
+          "full_name": "remotion-dev/remotion",
+          "url": "https://github.com/remotion-dev/remotion"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "SaladDay/remotion",
+          "url": "https://github.com/SaladDay/remotion"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22768946146",
+      "who": "SaladDay",
+      "who_url": "https://github.com/SaladDay",
+      "action": "fork",
+      "target": "SaladDay/compound-engineering-plugin",
+      "target_url": "https://github.com/SaladDay/compound-engineering-plugin",
+      "text": "SaladDay forked EveryInc/compound-engineering-plugin → SaladDay/compound-engineering-plugin",
+      "at": "2026-12-09T02:51:25+00:00",
+      "external_id": "event:22768946146",
+      "url": "https://github.com/SaladDay/compound-engineering-plugin",
+      "content": "SaladDay forked EveryInc/compound-engineering-plugin → SaladDay/compound-engineering-plugin",
+      "author": "SaladDay",
+      "author_name": "SaladDay",
+      "author_url": "https://github.com/SaladDay",
+      "published_at": "2026-12-09T02:51:25+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/SaladDay",
+        "https://github.com/EveryInc/compound-engineering-plugin",
+        "https://github.com/SaladDay/compound-engineering-plugin"
+      ],
+      "refs": {
+        "actor": {
+          "login": "SaladDay",
+          "url": "https://github.com/SaladDay"
+        },
+        "repo": {
+          "full_name": "EveryInc/compound-engineering-plugin",
+          "url": "https://github.com/EveryInc/compound-engineering-plugin"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "SaladDay/compound-engineering-plugin",
+          "url": "https://github.com/SaladDay/compound-engineering-plugin"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22765949446",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.42",
+      "at": "2026-12-09T02:14:16+00:00",
+      "external_id": "event:22765949446",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.42",
+      "content": "yetone released yetone/alma-releases android-v7.42",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-09T02:14:16+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.42"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22765915144",
+      "who": "ZephrFish",
+      "who_url": "https://github.com/ZephrFish",
+      "action": "star",
+      "target": "RunSybil/derailed",
+      "target_url": "https://github.com/RunSybil/derailed",
+      "text": "ZephrFish starred RunSybil/derailed",
+      "at": "2026-12-09T02:13:49+00:00",
+      "external_id": "event:22765915144",
+      "url": "https://github.com/RunSybil/derailed",
+      "content": "ZephrFish starred RunSybil/derailed",
+      "author": "ZephrFish",
+      "author_name": "ZephrFish",
+      "author_url": "https://github.com/ZephrFish",
+      "published_at": "2026-12-09T02:13:49+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/ZephrFish",
+        "https://github.com/RunSybil/derailed"
+      ],
+      "refs": {
+        "actor": {
+          "login": "ZephrFish",
+          "url": "https://github.com/ZephrFish"
+        },
+        "repo": {
+          "full_name": "RunSybil/derailed",
+          "url": "https://github.com/RunSybil/derailed"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22764626345",
+      "who": "zodiacon",
+      "who_url": "https://github.com/zodiacon",
+      "action": "release",
+      "target": "zodiacon/KernelBrowser",
+      "target_url": "https://github.com/zodiacon/KernelBrowser",
+      "text": "zodiacon released zodiacon/KernelBrowser v0.3",
+      "at": "2026-12-09T01:58:07+00:00",
+      "external_id": "event:22764626345",
+      "url": "https://github.com/zodiacon/KernelBrowser/releases/tag/v0.3",
+      "content": "zodiacon released zodiacon/KernelBrowser v0.3",
+      "author": "zodiacon",
+      "author_name": "zodiacon",
+      "author_url": "https://github.com/zodiacon",
+      "published_at": "2026-12-09T01:58:07+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zodiacon",
+        "https://github.com/zodiacon/KernelBrowser",
+        "https://github.com/zodiacon/KernelBrowser/releases/tag/v0.3"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zodiacon",
+          "url": "https://github.com/zodiacon"
+        },
+        "repo": {
+          "full_name": "zodiacon/KernelBrowser",
+          "url": "https://github.com/zodiacon/KernelBrowser"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "network:BishopFox/icsScanner:2026-12-09",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "BishopFox/icsScanner",
+      "target_url": "https://github.com/BishopFox/icsScanner",
+      "text": "BishopFox/icsScanner — 圈外 2 人参与（pr×2）",
+      "at": "2026-12-09T01:39:33+00:00",
+      "external_id": "network:BishopFox/icsScanner:2026-12-09",
+      "url": "https://github.com/BishopFox/icsScanner",
+      "content": "BishopFox/icsScanner — 圈外 2 人参与（pr×2）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-09T01:39:33+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/BishopFox/icsScanner"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "BishopFox/icsScanner",
+          "url": "https://github.com/BishopFox/icsScanner"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "ShadMalloy",
+          "TheNaterz"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "pr": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:22760611364",
+      "who": "h3zh1",
+      "who_url": "https://github.com/h3zh1",
+      "action": "star",
+      "target": "sai2fast/zword",
+      "target_url": "https://github.com/sai2fast/zword",
+      "text": "h3zh1 starred sai2fast/zword",
+      "at": "2026-12-09T01:11:23+00:00",
+      "external_id": "event:22760611364",
+      "url": "https://github.com/sai2fast/zword",
+      "content": "h3zh1 starred sai2fast/zword",
+      "author": "h3zh1",
+      "author_name": "h3zh1",
+      "author_url": "https://github.com/h3zh1",
+      "published_at": "2026-12-09T01:11:23+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/h3zh1",
+        "https://github.com/sai2fast/zword"
+      ],
+      "refs": {
+        "actor": {
+          "login": "h3zh1",
+          "url": "https://github.com/h3zh1"
+        },
+        "repo": {
+          "full_name": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22759114236",
+      "who": "odzhan",
+      "who_url": "https://github.com/odzhan",
+      "action": "star",
+      "target": "bikeshedders/littlemonty-suite",
+      "target_url": "https://github.com/bikeshedders/littlemonty-suite",
+      "text": "odzhan starred bikeshedders/littlemonty-suite",
+      "at": "2026-12-09T00:54:01+00:00",
+      "external_id": "event:22759114236",
+      "url": "https://github.com/bikeshedders/littlemonty-suite",
+      "content": "odzhan starred bikeshedders/littlemonty-suite",
+      "author": "odzhan",
+      "author_name": "odzhan",
+      "author_url": "https://github.com/odzhan",
+      "published_at": "2026-12-09T00:54:01+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/odzhan",
+        "https://github.com/bikeshedders/littlemonty-suite"
+      ],
+      "refs": {
+        "actor": {
+          "login": "odzhan",
+          "url": "https://github.com/odzhan"
+        },
+        "repo": {
+          "full_name": "bikeshedders/littlemonty-suite",
+          "url": "https://github.com/bikeshedders/littlemonty-suite"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22750837496",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.41",
+      "at": "2026-12-08T23:21:16+00:00",
+      "external_id": "event:22750837496",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.41",
+      "content": "yetone released yetone/alma-releases android-v7.41",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-08T23:21:16+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.41"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22738775735",
+      "who": "monneyboi",
+      "who_url": "https://github.com/monneyboi",
+      "action": "star",
+      "target": "bookedos/bookedos-go7",
+      "target_url": "https://github.com/bookedos/bookedos-go7",
+      "text": "monneyboi starred bookedos/bookedos-go7",
+      "at": "2026-12-08T21:20:43+00:00",
+      "external_id": "event:22738775735",
+      "url": "https://github.com/bookedos/bookedos-go7",
+      "content": "monneyboi starred bookedos/bookedos-go7",
+      "author": "monneyboi",
+      "author_name": "monneyboi",
+      "author_url": "https://github.com/monneyboi",
+      "published_at": "2026-12-08T21:20:43+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/monneyboi",
+        "https://github.com/bookedos/bookedos-go7"
+      ],
+      "refs": {
+        "actor": {
+          "login": "monneyboi",
+          "url": "https://github.com/monneyboi"
+        },
+        "repo": {
+          "full_name": "bookedos/bookedos-go7",
+          "url": "https://github.com/bookedos/bookedos-go7"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22737807450",
+      "who": "bartblaze",
+      "who_url": "https://github.com/bartblaze",
+      "action": "fork",
+      "target": "bartblaze/sflock",
+      "target_url": "https://github.com/bartblaze/sflock",
+      "text": "bartblaze forked CAPESandbox/sflock → bartblaze/sflock",
+      "at": "2026-12-08T21:11:42+00:00",
+      "external_id": "event:22737807450",
+      "url": "https://github.com/bartblaze/sflock",
+      "content": "bartblaze forked CAPESandbox/sflock → bartblaze/sflock",
+      "author": "bartblaze",
+      "author_name": "bartblaze",
+      "author_url": "https://github.com/bartblaze",
+      "published_at": "2026-12-08T21:11:42+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/bartblaze",
+        "https://github.com/CAPESandbox/sflock",
+        "https://github.com/bartblaze/sflock"
+      ],
+      "refs": {
+        "actor": {
+          "login": "bartblaze",
+          "url": "https://github.com/bartblaze"
+        },
+        "repo": {
+          "full_name": "CAPESandbox/sflock",
+          "url": "https://github.com/CAPESandbox/sflock"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "bartblaze/sflock",
+          "url": "https://github.com/bartblaze/sflock"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22736531289",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.40",
+      "at": "2026-12-08T20:59:50+00:00",
+      "external_id": "event:22736531289",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.40",
+      "content": "yetone released yetone/alma-releases android-v7.40",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-08T20:59:50+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.40"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22735935520",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.39",
+      "at": "2026-12-08T20:54:22+00:00",
+      "external_id": "event:22735935520",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.39",
+      "content": "yetone released yetone/alma-releases android-v7.39",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-08T20:54:22+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.39"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22732693752",
+      "who": "zodiacon",
+      "who_url": "https://github.com/zodiacon",
+      "action": "release",
+      "target": "zodiacon/KernelBrowser",
+      "target_url": "https://github.com/zodiacon/KernelBrowser",
+      "text": "zodiacon released zodiacon/KernelBrowser v0.2",
+      "at": "2026-12-08T20:24:16+00:00",
+      "external_id": "event:22732693752",
+      "url": "https://github.com/zodiacon/KernelBrowser/releases/tag/v0.2",
+      "content": "zodiacon released zodiacon/KernelBrowser v0.2",
+      "author": "zodiacon",
+      "author_name": "zodiacon",
+      "author_url": "https://github.com/zodiacon",
+      "published_at": "2026-12-08T20:24:16+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/zodiacon",
+        "https://github.com/zodiacon/KernelBrowser",
+        "https://github.com/zodiacon/KernelBrowser/releases/tag/v0.2"
+      ],
+      "refs": {
+        "actor": {
+          "login": "zodiacon",
+          "url": "https://github.com/zodiacon"
+        },
+        "repo": {
+          "full_name": "zodiacon/KernelBrowser",
+          "url": "https://github.com/zodiacon/KernelBrowser"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22730967360",
+      "who": "ryan-weil",
+      "who_url": "https://github.com/ryan-weil",
+      "action": "fork",
+      "target": "ryan-weil/sdk-api",
+      "target_url": "https://github.com/ryan-weil/sdk-api",
+      "text": "ryan-weil forked MicrosoftDocs/sdk-api → ryan-weil/sdk-api",
+      "at": "2026-12-08T20:08:22+00:00",
+      "external_id": "event:22730967360",
+      "url": "https://github.com/ryan-weil/sdk-api",
+      "content": "ryan-weil forked MicrosoftDocs/sdk-api → ryan-weil/sdk-api",
+      "author": "ryan-weil",
+      "author_name": "ryan-weil",
+      "author_url": "https://github.com/ryan-weil",
+      "published_at": "2026-12-08T20:08:22+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/ryan-weil",
+        "https://github.com/MicrosoftDocs/sdk-api",
+        "https://github.com/ryan-weil/sdk-api"
+      ],
+      "refs": {
+        "actor": {
+          "login": "ryan-weil",
+          "url": "https://github.com/ryan-weil"
+        },
+        "repo": {
+          "full_name": "MicrosoftDocs/sdk-api",
+          "url": "https://github.com/MicrosoftDocs/sdk-api"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "ryan-weil/sdk-api",
+          "url": "https://github.com/ryan-weil/sdk-api"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22728242105",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.38",
+      "at": "2026-12-08T19:43:22+00:00",
+      "external_id": "event:22728242105",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.38",
+      "content": "yetone released yetone/alma-releases android-v7.38",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-08T19:43:22+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.38"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22726493674",
+      "who": "ryan-weil",
+      "who_url": "https://github.com/ryan-weil",
+      "action": "fork",
+      "target": "ryan-weil/msagljs",
+      "target_url": "https://github.com/ryan-weil/msagljs",
+      "text": "ryan-weil forked microsoft/msagljs → ryan-weil/msagljs",
+      "at": "2026-12-08T19:27:09+00:00",
+      "external_id": "event:22726493674",
+      "url": "https://github.com/ryan-weil/msagljs",
+      "content": "ryan-weil forked microsoft/msagljs → ryan-weil/msagljs",
+      "author": "ryan-weil",
+      "author_name": "ryan-weil",
+      "author_url": "https://github.com/ryan-weil",
+      "published_at": "2026-12-08T19:27:09+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/ryan-weil",
+        "https://github.com/microsoft/msagljs",
+        "https://github.com/ryan-weil/msagljs"
+      ],
+      "refs": {
+        "actor": {
+          "login": "ryan-weil",
+          "url": "https://github.com/ryan-weil"
+        },
+        "repo": {
+          "full_name": "microsoft/msagljs",
+          "url": "https://github.com/microsoft/msagljs"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "ryan-weil/msagljs",
+          "url": "https://github.com/ryan-weil/msagljs"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22725445139",
+      "who": "ryan-weil",
+      "who_url": "https://github.com/ryan-weil",
+      "action": "fork",
+      "target": "ryan-weil/SavageWindRecomp",
+      "target_url": "https://github.com/ryan-weil/SavageWindRecomp",
+      "text": "ryan-weil forked Revivedx/SavageWindRecomp → ryan-weil/SavageWindRecomp",
+      "at": "2026-12-08T19:17:44+00:00",
+      "external_id": "event:22725445139",
+      "url": "https://github.com/ryan-weil/SavageWindRecomp",
+      "content": "ryan-weil forked Revivedx/SavageWindRecomp → ryan-weil/SavageWindRecomp",
+      "author": "ryan-weil",
+      "author_name": "ryan-weil",
+      "author_url": "https://github.com/ryan-weil",
+      "published_at": "2026-12-08T19:17:44+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/ryan-weil",
+        "https://github.com/Revivedx/SavageWindRecomp",
+        "https://github.com/ryan-weil/SavageWindRecomp"
+      ],
+      "refs": {
+        "actor": {
+          "login": "ryan-weil",
+          "url": "https://github.com/ryan-weil"
+        },
+        "repo": {
+          "full_name": "Revivedx/SavageWindRecomp",
+          "url": "https://github.com/Revivedx/SavageWindRecomp"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "ryan-weil/SavageWindRecomp",
+          "url": "https://github.com/ryan-weil/SavageWindRecomp"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22723248712",
+      "who": "helviojunior",
+      "who_url": "https://github.com/helviojunior",
+      "action": "release",
+      "target": "helviojunior/enumdns",
+      "target_url": "https://github.com/helviojunior/enumdns",
+      "text": "helviojunior released helviojunior/enumdns v0.1.37",
+      "at": "2026-12-08T18:57:40+00:00",
+      "external_id": "event:22723248712",
+      "url": "https://github.com/helviojunior/enumdns/releases/tag/v0.1.37",
+      "content": "helviojunior released helviojunior/enumdns v0.1.37",
+      "author": "helviojunior",
+      "author_name": "helviojunior",
+      "author_url": "https://github.com/helviojunior",
+      "published_at": "2026-12-08T18:57:40+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/helviojunior",
+        "https://github.com/helviojunior/enumdns",
+        "https://github.com/helviojunior/enumdns/releases/tag/v0.1.37"
+      ],
+      "refs": {
+        "actor": {
+          "login": "helviojunior",
+          "url": "https://github.com/helviojunior"
+        },
+        "repo": {
+          "full_name": "helviojunior/enumdns",
+          "url": "https://github.com/helviojunior/enumdns"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22722071982",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v7.37",
+      "at": "2026-12-08T18:47:01+00:00",
+      "external_id": "event:22722071982",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v7.37",
+      "content": "yetone released yetone/alma-releases android-v7.37",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-08T18:47:01+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v7.37"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22718048701",
+      "who": "0xTriboulet",
+      "who_url": "https://github.com/0xTriboulet",
+      "action": "star",
+      "target": "google/anneal",
+      "target_url": "https://github.com/google/anneal",
+      "text": "0xTriboulet starred google/anneal",
+      "at": "2026-12-08T18:10:23+00:00",
+      "external_id": "event:22718048701",
+      "url": "https://github.com/google/anneal",
+      "content": "0xTriboulet starred google/anneal",
+      "author": "0xTriboulet",
+      "author_name": "0xTriboulet",
+      "author_url": "https://github.com/0xTriboulet",
+      "published_at": "2026-12-08T18:10:23+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/0xTriboulet",
+        "https://github.com/google/anneal"
+      ],
+      "refs": {
+        "actor": {
+          "login": "0xTriboulet",
+          "url": "https://github.com/0xTriboulet"
+        },
+        "repo": {
+          "full_name": "google/anneal",
+          "url": "https://github.com/google/anneal"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22717879247",
+      "who": "bartblaze",
+      "who_url": "https://github.com/bartblaze",
+      "action": "star",
+      "target": "rizinorg/rz-ghidra",
+      "target_url": "https://github.com/rizinorg/rz-ghidra",
+      "text": "bartblaze starred rizinorg/rz-ghidra",
+      "at": "2026-12-08T18:08:50+00:00",
+      "external_id": "event:22717879247",
+      "url": "https://github.com/rizinorg/rz-ghidra",
+      "content": "bartblaze starred rizinorg/rz-ghidra",
+      "author": "bartblaze",
+      "author_name": "bartblaze",
+      "author_url": "https://github.com/bartblaze",
+      "published_at": "2026-12-08T18:08:50+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/bartblaze",
+        "https://github.com/rizinorg/rz-ghidra"
+      ],
+      "refs": {
+        "actor": {
+          "login": "bartblaze",
+          "url": "https://github.com/bartblaze"
+        },
+        "repo": {
+          "full_name": "rizinorg/rz-ghidra",
+          "url": "https://github.com/rizinorg/rz-ghidra"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22717712756",
+      "who": "mrfearless",
+      "who_url": "https://github.com/mrfearless",
+      "action": "star",
+      "target": "MediaBrowser/Emby",
+      "target_url": "https://github.com/MediaBrowser/Emby",
+      "text": "mrfearless starred MediaBrowser/Emby",
+      "at": "2026-12-08T18:07:20+00:00",
+      "external_id": "event:22717712756",
+      "url": "https://github.com/MediaBrowser/Emby",
+      "content": "mrfearless starred MediaBrowser/Emby",
+      "author": "mrfearless",
+      "author_name": "mrfearless",
+      "author_url": "https://github.com/mrfearless",
+      "published_at": "2026-12-08T18:07:20+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/mrfearless",
+        "https://github.com/MediaBrowser/Emby"
+      ],
+      "refs": {
+        "actor": {
+          "login": "mrfearless",
+          "url": "https://github.com/mrfearless"
+        },
+        "repo": {
+          "full_name": "MediaBrowser/Emby",
+          "url": "https://github.com/MediaBrowser/Emby"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:22717113682",
+      "who": "bartblaze",
+      "who_url": "https://github.com/bartblaze",
+      "action": "star",
+      "target": "rizinorg/rizin",
+      "target_url": "https://github.com/rizinorg/rizin",
+      "text": "bartblaze starred rizinorg/rizin",
+      "at": "2026-12-08T18:01:57+00:00",
+      "external_id": "event:22717113682",
+      "url": "https://github.com/rizinorg/rizin",
+      "content": "bartblaze starred rizinorg/rizin",
+      "author": "bartblaze",
+      "author_name": "bartblaze",
+      "author_url": "https://github.com/bartblaze",
+      "published_at": "2026-12-08T18:01:57+00:00",
+      "collected_at": "2026-12-09T05:25:40.630527+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/bartblaze",
+        "https://github.com/rizinorg/rizin"
+      ],
+      "refs": {
+        "actor": {
+          "login": "bartblaze",
+          "url": "https://github.com/bartblaze"
+        },
+        "repo": {
+          "full_name": "rizinorg/rizin",
+          "url": "https://github.com/rizinorg/rizin"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    }
+  ]
+}

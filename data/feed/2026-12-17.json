@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T01:45:26+00:00",
+  "generated_at": "2026-12-18T00:20:17+00:00",
   "followee_count": 185,
-  "item_count": 27,
+  "item_count": 59,
   "kinds_included": [
     "star",
     "fork",
@@ -13,8 +13,186 @@
     "network_hot"
   ],
   "trending_available": true,
-  "trending_source_date": "2026-12-16",
+  "trending_source_date": "2026-12-17",
   "items": [
+    {
+      "id": "network:deepseek-ai/DeepSeek-LLM:2026-12-17",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepSeek-LLM",
+      "repo_url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+      "text": "deepseek-ai/DeepSeek-LLM — 圈外 2 人参与（issue×3）",
+      "created_at": "2026-12-17T15:58:45Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "Taurin50012604480",
+          "fengyinws"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "issue": 3
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-Coder:2026-12-17",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepSeek-Coder",
+      "repo_url": "https://github.com/deepseek-ai/DeepSeek-Coder",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-Coder",
+      "text": "deepseek-ai/DeepSeek-Coder — 圈外 2 人参与（issue×1, star×1）",
+      "created_at": "2026-12-17T15:53:21Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "s9cet33vxeolvwl9",
+          "sastreriadelproducto"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 1,
+          "issue": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/dsh-superagent-prototype:2026-12-17",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "repo_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "text": "deepseek-ai/dsh-superagent-prototype — 圈外 2 人参与（fork×2）",
+      "created_at": "2026-12-17T15:40:07Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "dsh-agent-cd",
+          "pokefeng"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:23851732603",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.69",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-17T15:37:05Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.69",
+      "payload": {
+        "tag": "android-v8.69",
+        "name": "Alma Android 8.69",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.69",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23851040029",
+      "kind": "release",
+      "text": "monneyboi released resolveworks/pathfinder v0.18.0-beta.5",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-17T15:31:39Z",
+      "repo": "resolveworks/pathfinder",
+      "repo_url": "https://github.com/resolveworks/pathfinder",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/resolveworks/pathfinder/releases/tag/v0.18.0-beta.5",
+      "payload": {
+        "tag": "v0.18.0-beta.5",
+        "name": "v0.18.0-beta.5",
+        "url": "https://github.com/resolveworks/pathfinder/releases/tag/v0.18.0-beta.5",
+        "prerelease": true
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23850843828",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.68",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-17T15:30:06Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.68",
+      "payload": {
+        "tag": "android-v8.68",
+        "name": "Alma Android 8.68",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.68",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
     {
       "id": "network:deepseek-ai/deepseek-harness:2026-12-17",
       "kind": "network_hot",
@@ -23,8 +201,8 @@
       "repo": "deepseek-ai/deepseek-harness",
       "repo_url": "https://github.com/deepseek-ai/deepseek-harness",
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "text": "deepseek-ai/deepseek-harness — 圈外 87 人参与（fork×12, star×78）",
-      "created_at": "2026-12-17T01:42:58Z",
+      "text": "deepseek-ai/deepseek-harness — 圈外 96 人参与（fork×21, star×78）",
+      "created_at": "2026-12-17T15:23:33Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -32,7 +210,7 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 87,
+        "outer_count": 96,
         "outer_actors": [
           "0PValencia",
           "18TierCoder",
@@ -51,14 +229,14 @@
           "Jasper486-Yuk1",
           "Joseph-2026",
           "Kanisama030",
+          "LaoWangGB",
           "LiLiShader",
-          "LiquidLife86",
-          "Little-Cheap"
+          "LiquidLife86"
         ],
         "outer_actors_truncated": true,
         "by_kind": {
           "star": 78,
-          "fork": 12
+          "fork": 21
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -69,15 +247,35 @@
       }
     },
     {
-      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-17",
+      "id": "event:23848117544",
+      "kind": "star",
+      "text": "maxDcb starred BaaRai/ARTEX",
+      "actor": "maxDcb",
+      "actor_url": "https://github.com/maxDcb",
+      "created_at": "2026-12-17T15:08:25Z",
+      "repo": "BaaRai/ARTEX",
+      "repo_url": "https://github.com/BaaRai/ARTEX",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/BaaRai/ARTEX",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": true,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepInfer:2026-12-17",
       "kind": "network_hot",
       "actor": null,
       "actor_url": null,
-      "repo": "deepseek-ai/DeepSeek-V3",
-      "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "html_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "text": "deepseek-ai/DeepSeek-V3 — 圈外 7 人参与（issue×4, star×5）",
-      "created_at": "2026-12-17T01:27:28Z",
+      "repo": "deepseek-ai/DeepInfer",
+      "repo_url": "https://github.com/deepseek-ai/DeepInfer",
+      "html_url": "https://github.com/deepseek-ai/DeepInfer",
+      "text": "deepseek-ai/DeepInfer — 圈外 5 人参与（fork×2, pr×1, star×3）",
+      "created_at": "2026-12-17T14:58:07Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -85,20 +283,265 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 7,
+        "outer_count": 5,
+        "outer_actors": [
+          "PauloHFS",
+          "amazon-yu",
+          "kavin1028",
+          "pablofornell",
+          "sueLan"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 3,
+          "fork": 2,
+          "pr": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-OCR-2:2026-12-17",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepSeek-OCR-2",
+      "repo_url": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
+      "text": "deepseek-ai/DeepSeek-OCR-2 — 圈外 3 人参与（fork×1, star×2）",
+      "created_at": "2026-12-17T14:55:21Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "Cutyno",
+          "briccammbb",
+          "henyeck"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 2,
+          "fork": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:23846336405",
+      "kind": "release",
+      "text": "helviojunior released helviojunior/secmatrix v1.1.0",
+      "actor": "helviojunior",
+      "actor_url": "https://github.com/helviojunior",
+      "created_at": "2026-12-17T14:54:02Z",
+      "repo": "helviojunior/secmatrix",
+      "repo_url": "https://github.com/helviojunior/secmatrix",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/helviojunior/secmatrix/releases/tag/v1.1.0",
+      "payload": {
+        "tag": "v1.1.0",
+        "name": "v1.1.0 — First public release",
+        "url": "https://github.com/helviojunior/secmatrix/releases/tag/v1.1.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23843466433",
+      "kind": "release",
+      "text": "monneyboi released resolveworks/memex v0.32.1",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-17T14:30:50Z",
+      "repo": "resolveworks/memex",
+      "repo_url": "https://github.com/resolveworks/memex",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/resolveworks/memex/releases/tag/v0.32.1",
+      "payload": {
+        "tag": "v0.32.1",
+        "name": "v0.32.1",
+        "url": "https://github.com/resolveworks/memex/releases/tag/v0.32.1",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23841778957",
+      "kind": "release",
+      "text": "monneyboi released resolveworks/memex v0.32.0",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-17T14:17:04Z",
+      "repo": "resolveworks/memex",
+      "repo_url": "https://github.com/resolveworks/memex",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/resolveworks/memex/releases/tag/v0.32.0",
+      "payload": {
+        "tag": "v0.32.0",
+        "name": "v0.32.0",
+        "url": "https://github.com/resolveworks/memex/releases/tag/v0.32.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23839348598",
+      "kind": "star",
+      "text": "Mx-Iris starred Mx-Iris/swift-device-use",
+      "actor": "Mx-Iris",
+      "actor_url": "https://github.com/Mx-Iris",
+      "created_at": "2026-12-17T13:56:59Z",
+      "repo": "Mx-Iris/swift-device-use",
+      "repo_url": "https://github.com/Mx-Iris/swift-device-use",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/Mx-Iris/swift-device-use",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23838519224",
+      "kind": "fork",
+      "text": "SaladDay forked career-ops-hq/career-ops → SaladDay/career-ops",
+      "actor": "SaladDay",
+      "actor_url": "https://github.com/SaladDay",
+      "created_at": "2026-12-17T13:49:59Z",
+      "repo": "career-ops-hq/career-ops",
+      "repo_url": "https://github.com/career-ops-hq/career-ops",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/SaladDay/career-ops",
+      "payload": {
+        "forkee": "SaladDay/career-ops",
+        "forkee_url": "https://github.com/SaladDay/career-ops"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23837004859",
+      "kind": "fork",
+      "text": "SaladDay forked DietrichGebert/ponytail → SaladDay/ponytail",
+      "actor": "SaladDay",
+      "actor_url": "https://github.com/SaladDay",
+      "created_at": "2026-12-17T13:37:01Z",
+      "repo": "DietrichGebert/ponytail",
+      "repo_url": "https://github.com/DietrichGebert/ponytail",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/SaladDay/ponytail",
+      "payload": {
+        "forkee": "SaladDay/ponytail",
+        "forkee_url": "https://github.com/SaladDay/ponytail"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23831942959",
+      "kind": "release",
+      "text": "monneyboi released resolveworks/memex v0.31.2",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-17T12:52:54Z",
+      "repo": "resolveworks/memex",
+      "repo_url": "https://github.com/resolveworks/memex",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/resolveworks/memex/releases/tag/v0.31.2",
+      "payload": {
+        "tag": "v0.31.2",
+        "name": "v0.31.2",
+        "url": "https://github.com/resolveworks/memex/releases/tag/v0.31.2",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-17",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "text": "deepseek-ai/DeepSeek-V3 — 圈外 9 人参与（fork×1, issue×5, pr×1, star×5）",
+      "created_at": "2026-12-17T12:44:00Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 9,
         "outer_actors": [
           "AhmadElsayed-ML",
           "Cenester-Hunter",
           "MauricioM2410",
           "UBIQUITOUSLY-G",
+          "arun-khatua",
+          "mmojie",
           "phoenixyilzheng-gif",
           "varunpentest",
           "vianaarthur-cell"
         ],
         "outer_actors_truncated": false,
         "by_kind": {
-          "issue": 4,
-          "star": 5
+          "issue": 5,
+          "star": 5,
+          "fork": 1,
+          "pr": 1
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -116,8 +559,8 @@
       "repo": "deepseek-ai/chat-demo",
       "repo_url": "https://github.com/deepseek-ai/chat-demo",
       "html_url": "https://github.com/deepseek-ai/chat-demo",
-      "text": "deepseek-ai/chat-demo — 圈外 4 人参与（fork×2, star×4）",
-      "created_at": "2026-12-17T01:21:25Z",
+      "text": "deepseek-ai/chat-demo — 圈外 5 人参与（fork×3, star×4）",
+      "created_at": "2026-12-17T12:39:19Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -125,8 +568,9 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 4,
+        "outer_count": 5,
         "outer_actors": [
+          "FridayKoi",
           "JuLongZhiLu",
           "WHITE0019801",
           "evil2much",
@@ -135,7 +579,7 @@
         "outer_actors_truncated": false,
         "by_kind": {
           "star": 4,
-          "fork": 2
+          "fork": 3
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -143,6 +587,410 @@
         "trending": false,
         "languages": [],
         "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:23824113440",
+      "kind": "release",
+      "text": "monneyboi released resolveworks/memex v0.31.1",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-17T11:40:18Z",
+      "repo": "resolveworks/memex",
+      "repo_url": "https://github.com/resolveworks/memex",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/resolveworks/memex/releases/tag/v0.31.1",
+      "payload": {
+        "tag": "v0.31.1",
+        "name": "v0.31.1",
+        "url": "https://github.com/resolveworks/memex/releases/tag/v0.31.1",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23823181618",
+      "kind": "release",
+      "text": "monneyboi released resolveworks/pathfinder v0.18.0-beta.4",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-17T11:31:29Z",
+      "repo": "resolveworks/pathfinder",
+      "repo_url": "https://github.com/resolveworks/pathfinder",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/resolveworks/pathfinder/releases/tag/v0.18.0-beta.4",
+      "payload": {
+        "tag": "v0.18.0-beta.4",
+        "name": "v0.18.0-beta.4",
+        "url": "https://github.com/resolveworks/pathfinder/releases/tag/v0.18.0-beta.4",
+        "prerelease": true
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23822068086",
+      "kind": "release",
+      "text": "Lakr233 released Lakr233/ListViewKit 4.12.2",
+      "actor": "Lakr233",
+      "actor_url": "https://github.com/Lakr233",
+      "created_at": "2026-12-17T11:20:48Z",
+      "repo": "Lakr233/ListViewKit",
+      "repo_url": "https://github.com/Lakr233/ListViewKit",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/Lakr233/ListViewKit/releases/tag/4.12.2",
+      "payload": {
+        "tag": "4.12.2",
+        "name": "4.12.2",
+        "url": "https://github.com/Lakr233/ListViewKit/releases/tag/4.12.2",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23819972759",
+      "kind": "release",
+      "text": "Mx-Iris released Mx-Iris/swift-device-use 0.11.0",
+      "actor": "Mx-Iris",
+      "actor_url": "https://github.com/Mx-Iris",
+      "created_at": "2026-12-17T11:01:19Z",
+      "repo": "Mx-Iris/swift-device-use",
+      "repo_url": "https://github.com/Mx-Iris/swift-device-use",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/Mx-Iris/swift-device-use/releases/tag/0.11.0",
+      "payload": {
+        "tag": "0.11.0",
+        "name": "device-use 0.11.0",
+        "url": "https://github.com/Mx-Iris/swift-device-use/releases/tag/0.11.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23816834140",
+      "kind": "fork",
+      "text": "lsr00ter forked zgsfsec/Full-Chain-Sentinel-System → lsr00ter/Full-Chain-Sentinel-System",
+      "actor": "lsr00ter",
+      "actor_url": "https://github.com/lsr00ter",
+      "created_at": "2026-12-17T10:31:47Z",
+      "repo": "zgsfsec/Full-Chain-Sentinel-System",
+      "repo_url": "https://github.com/zgsfsec/Full-Chain-Sentinel-System",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/lsr00ter/Full-Chain-Sentinel-System",
+      "payload": {
+        "forkee": "lsr00ter/Full-Chain-Sentinel-System",
+        "forkee_url": "https://github.com/lsr00ter/Full-Chain-Sentinel-System"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23799194990",
+      "kind": "release",
+      "text": "Mx-Iris released AppKitSupportProgram/AppKitPlus-Release 0.28.1",
+      "actor": "Mx-Iris",
+      "actor_url": "https://github.com/Mx-Iris",
+      "created_at": "2026-12-17T07:42:26Z",
+      "repo": "AppKitSupportProgram/AppKitPlus-Release",
+      "repo_url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release/releases/tag/0.28.1",
+      "payload": {
+        "tag": "0.28.1",
+        "name": "0.28.1",
+        "url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release/releases/tag/0.28.1",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23795752433",
+      "kind": "star",
+      "text": "Mx-Iris starred cristipufu/strata-files",
+      "actor": "Mx-Iris",
+      "actor_url": "https://github.com/Mx-Iris",
+      "created_at": "2026-12-17T07:04:39Z",
+      "repo": "cristipufu/strata-files",
+      "repo_url": "https://github.com/cristipufu/strata-files",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/cristipufu/strata-files",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23794080656",
+      "kind": "star",
+      "text": "badboycxcc starred AgusNicco/DirtyWrap",
+      "actor": "badboycxcc",
+      "actor_url": "https://github.com/badboycxcc",
+      "created_at": "2026-12-17T06:45:15Z",
+      "repo": "AgusNicco/DirtyWrap",
+      "repo_url": "https://github.com/AgusNicco/DirtyWrap",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/AgusNicco/DirtyWrap",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23791577837",
+      "kind": "star",
+      "text": "odzhan starred lis05/blaris",
+      "actor": "odzhan",
+      "actor_url": "https://github.com/odzhan",
+      "created_at": "2026-12-17T06:15:54Z",
+      "repo": "lis05/blaris",
+      "repo_url": "https://github.com/lis05/blaris",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/lis05/blaris",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23780487215",
+      "kind": "star",
+      "text": "phith0n starred syncthing/syncthing-macos",
+      "actor": "phith0n",
+      "actor_url": "https://github.com/phith0n",
+      "created_at": "2026-12-17T04:01:00Z",
+      "repo": "syncthing/syncthing-macos",
+      "repo_url": "https://github.com/syncthing/syncthing-macos",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/syncthing/syncthing-macos",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23780086115",
+      "kind": "fork",
+      "text": "Mx-Iris forked Lakr233/MarkdownView → MxIris-Library-Forks/MarkdownView",
+      "actor": "Mx-Iris",
+      "actor_url": "https://github.com/Mx-Iris",
+      "created_at": "2026-12-17T03:56:00Z",
+      "repo": "Lakr233/MarkdownView",
+      "repo_url": "https://github.com/Lakr233/MarkdownView",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/MxIris-Library-Forks/MarkdownView",
+      "payload": {
+        "forkee": "MxIris-Library-Forks/MarkdownView",
+        "forkee_url": "https://github.com/MxIris-Library-Forks/MarkdownView"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23778860543",
+      "kind": "star",
+      "text": "Neo-Maoku starred Element2023H/BYOVD_RESEARCH",
+      "actor": "Neo-Maoku",
+      "actor_url": "https://github.com/Neo-Maoku",
+      "created_at": "2026-12-17T03:41:30Z",
+      "repo": "Element2023H/BYOVD_RESEARCH",
+      "repo_url": "https://github.com/Element2023H/BYOVD_RESEARCH",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/Element2023H/BYOVD_RESEARCH",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23775421845",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.67",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-17T03:01:21Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.67",
+      "payload": {
+        "tag": "android-v8.67",
+        "name": "Alma Android 8.67",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.67",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23775394264",
+      "kind": "fork",
+      "text": "SaladDay forked xtekky/gpt4free → SaladDay/gpt4free",
+      "actor": "SaladDay",
+      "actor_url": "https://github.com/SaladDay",
+      "created_at": "2026-12-17T03:01:00Z",
+      "repo": "xtekky/gpt4free",
+      "repo_url": "https://github.com/xtekky/gpt4free",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/SaladDay/gpt4free",
+      "payload": {
+        "forkee": "SaladDay/gpt4free",
+        "forkee_url": "https://github.com/SaladDay/gpt4free"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23773703295",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.66",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-17T02:41:06Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.66",
+      "payload": {
+        "tag": "android-v8.66",
+        "name": "Alma Android 8.66",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.66",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:23773244472",
+      "kind": "star",
+      "text": "TryGOTry starred Minglink/dsh-infinite-gen-n",
+      "actor": "TryGOTry",
+      "actor_url": "https://github.com/TryGOTry",
+      "created_at": "2026-12-17T02:35:42Z",
+      "repo": "Minglink/dsh-infinite-gen-n",
+      "repo_url": "https://github.com/Minglink/dsh-infinite-gen-n",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/Minglink/dsh-infinite-gen-n",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23768847516",
+      "kind": "star",
+      "text": "Cracked5pider starred mapbox/protozero",
+      "actor": "Cracked5pider",
+      "actor_url": "https://github.com/Cracked5pider",
+      "created_at": "2026-12-17T01:46:21Z",
+      "repo": "mapbox/protozero",
+      "repo_url": "https://github.com/mapbox/protozero",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/mapbox/protozero",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:23768775657",
+      "kind": "star",
+      "text": "Cracked5pider starred woven-by-toyota/wolaz-protobuf",
+      "actor": "Cracked5pider",
+      "actor_url": "https://github.com/Cracked5pider",
+      "created_at": "2026-12-17T01:45:33Z",
+      "repo": "woven-by-toyota/wolaz-protobuf",
+      "repo_url": "https://github.com/woven-by-toyota/wolaz-protobuf",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/woven-by-toyota/wolaz-protobuf",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
       }
     },
     {
@@ -193,41 +1041,6 @@
         "trending": false,
         "trending_front_page": false,
         "circle_count": null
-      }
-    },
-    {
-      "id": "network:deepseek-ai/DeepInfer:2026-12-17",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/DeepInfer",
-      "repo_url": "https://github.com/deepseek-ai/DeepInfer",
-      "html_url": "https://github.com/deepseek-ai/DeepInfer",
-      "text": "deepseek-ai/DeepInfer — 圈外 3 人参与（star×3）",
-      "created_at": "2026-12-17T00:45:41Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 3,
-        "outer_actors": [
-          "PauloHFS",
-          "kavin1028",
-          "sueLan"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "star": 3
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
       }
     },
     {
@@ -312,40 +1125,6 @@
         "trending": false,
         "trending_front_page": false,
         "circle_count": null
-      }
-    },
-    {
-      "id": "network:deepseek-ai/DeepSeek-OCR-2:2026-12-17",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/DeepSeek-OCR-2",
-      "repo_url": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
-      "html_url": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
-      "text": "deepseek-ai/DeepSeek-OCR-2 — 圈外 2 人参与（star×2）",
-      "created_at": "2026-12-16T23:33:40Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 2,
-        "outer_actors": [
-          "Cutyno",
-          "henyeck"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "star": 2
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
       }
     },
     {
@@ -766,12 +1545,13 @@
   ],
   "summary": {
     "by_kind": {
-      "network_hot": 6,
-      "release": 19,
-      "star": 2
+      "network_hot": 9,
+      "release": 33,
+      "star": 12,
+      "fork": 5
     },
-    "push_events_excluded": 23,
-    "events_in_window": 195,
+    "push_events_excluded": 129,
+    "events_in_window": 610,
     "follows_in_window": 1
   }
 }

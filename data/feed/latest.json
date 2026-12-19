@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T00:12:36+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T23:48:13+00:00",
   "followee_count": 185,
-  "item_count": 28,
+  "item_count": 29,
   "kinds_included": [
     "star",
     "fork",
@@ -13,63 +13,165 @@
     "network_hot"
   ],
   "trending_available": true,
-  "trending_source_date": "2026-12-18",
+  "trending_source_date": "2026-12-19",
   "items": [
     {
-      "id": "network:deepseek-ai/3FS:2026-12-19",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/3FS",
-      "repo_url": "https://github.com/deepseek-ai/3FS",
-      "html_url": "https://github.com/deepseek-ai/3FS",
-      "text": "deepseek-ai/3FS — 圈外 13 人参与（star×13）",
-      "created_at": "2026-12-19T00:11:28Z",
-      "time_precision": "exact",
+      "id": "follow:yj94:boy-hack:2026-12-19:followed",
+      "kind": "follow",
+      "text": "yj94 followed boy-hack",
+      "actor": "yj94",
+      "actor_url": "https://github.com/yj94",
+      "created_at": "2026-12-19T23:47:35+00:00",
+      "repo": null,
+      "repo_url": null,
+      "target_user": "boy-hack",
+      "target_user_url": "https://github.com/boy-hack",
+      "html_url": "https://github.com/boy-hack",
+      "payload": {
+        "action": "followed"
+      },
+      "time_precision": "daily_window",
       "signals": {
         "trending": false,
         "trending_front_page": false,
         "circle_count": null
       },
-      "network": {
-        "outer_count": 13,
-        "outer_actors": [
-          "Fadil2k",
-          "Wolren",
-          "edwinseptiana2",
-          "gunavanthvarma-dev",
-          "hartca",
-          "hoangitk",
-          "keremulutas",
-          "lucasmartins",
-          "morganwu277",
-          "mrcuix",
-          "tekakutli",
-          "xdroff",
-          "yaoyaotaba"
+      "persona": {
+        "login": "boy-hack",
+        "name": "boyhack",
+        "bio": "",
+        "followers": 3092,
+        "public_repos": 88,
+        "html_url": "https://github.com/boy-hack",
+        "languages": [
+          "Python",
+          "Go",
+          "HTML",
+          "JavaScript",
+          "Java"
         ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "star": 13
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
+        "top_repos": [
+          {
+            "name": "boy-hack/ksubdomain",
+            "description": "Subdomain enumeration tool, asynchronous dns packets, use pcap to scan 1600,000 subdomains in 1 second",
+            "language": "Go",
+            "stars": 1241,
+            "pushed_at": "2026-03-27T01:47:12Z"
+          },
+          {
+            "name": "boy-hack/go-strip",
+            "description": "清除Go编译时自带的信息",
+            "language": null,
+            "stars": 849,
+            "pushed_at": "2022-07-20T05:56:33Z"
+          },
+          {
+            "name": "boy-hack/wooyun-payload",
+            "description": "从wooyun中提取的payload，以及burp插件",
+            "language": "Java",
+            "stars": 838,
+            "pushed_at": "2022-06-17T02:47:21Z"
+          },
+          {
+            "name": "boy-hack/w8fuckcdn",
+            "description": "Get website IP address by scanning the entire net  通过扫描全网绕过CDN获取网站IP地址",
+            "language": "Python",
+            "stars": 780,
+            "pushed_at": "2023-12-20T07:00:57Z"
+          },
+          {
+            "name": "boy-hack/hack-requests",
+            "description": "The hack-requests is an http network library for hackers",
+            "language": "Python",
+            "stars": 473,
+            "pushed_at": "2023-05-08T03:32:38Z"
+          }
+        ]
       }
     },
     {
-      "id": "network:deepseek-ai/deepseek-harness:2026-12-19",
+      "id": "follow:yj94:TwoSevenOneT:2026-12-19:followed",
+      "kind": "follow",
+      "text": "yj94 followed TwoSevenOneT",
+      "actor": "yj94",
+      "actor_url": "https://github.com/yj94",
+      "created_at": "2026-12-19T23:47:35+00:00",
+      "repo": null,
+      "repo_url": null,
+      "target_user": "TwoSevenOneT",
+      "target_user_url": "https://github.com/TwoSevenOneT",
+      "html_url": "https://github.com/TwoSevenOneT",
+      "payload": {
+        "action": "followed"
+      },
+      "time_precision": "daily_window",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "persona": {
+        "login": "TwoSevenOneT",
+        "name": "Two Seven One Three",
+        "bio": "Security Researcher at https://ZeroSalarium.com || Penetration Tester || Red Teamer || Social Engineering Awareness Trainer",
+        "followers": 645,
+        "public_repos": 22,
+        "html_url": "https://github.com/TwoSevenOneT",
+        "languages": [
+          "C++",
+          "C#",
+          "Python",
+          "PowerShell"
+        ],
+        "top_repos": [
+          {
+            "name": "TwoSevenOneT/EDR-Freeze",
+            "description": "EDR-Freeze is a tool that puts a process of EDR, AntiMalware into a coma state.",
+            "language": "C++",
+            "stars": 886,
+            "pushed_at": "2026-05-23T10:21:39Z"
+          },
+          {
+            "name": "TwoSevenOneT/WSASS",
+            "description": "This is the tool to dump the LSASS process on modern Windows 11",
+            "language": "C++",
+            "stars": 684,
+            "pushed_at": "2026-05-23T10:21:24Z"
+          },
+          {
+            "name": "TwoSevenOneT/EDRChoker",
+            "description": "A tool uses the QoS Policy (Pacer.sys) to throttle Endpoint Detection and Response (EDR) agents from connecting to the server.",
+            "language": "C#",
+            "stars": 332,
+            "pushed_at": "2026-06-13T02:55:46Z"
+          },
+          {
+            "name": "TwoSevenOneT/CreateProcessAsPPL",
+            "description": "This is the loader that supports running a program with Protected Process Light (PPL) protection functionality.",
+            "language": "C++",
+            "stars": 315,
+            "pushed_at": "2026-05-23T10:21:48Z"
+          },
+          {
+            "name": "TwoSevenOneT/EDR-Redir",
+            "description": "EDR-Redir : a tool used to redirect the EDR's folder to another location.",
+            "language": "C++",
+            "stars": 249,
+            "pushed_at": "2026-05-23T10:20:59Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "network:deepseek-ai/deepseek-harness:2026-12-20",
       "kind": "network_hot",
       "actor": null,
       "actor_url": null,
       "repo": "deepseek-ai/deepseek-harness",
       "repo_url": "https://github.com/deepseek-ai/deepseek-harness",
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "text": "deepseek-ai/deepseek-harness — 圈外 21 人参与（fork×2, star×20）",
-      "created_at": "2026-12-19T00:02:04Z",
+      "text": "deepseek-ai/deepseek-harness — 圈外 51 人参与（fork×6, star×46）",
+      "created_at": "2026-12-19T23:46:47Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -77,33 +179,33 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 21,
+        "outer_count": 51,
         "outer_actors": [
-          "5h1v4m",
-          "Ju1YMoon",
-          "KSXNode",
-          "Mike103837",
-          "Muharsul05",
-          "PeterKO22",
-          "Question406",
-          "Samipolo",
-          "Thiago-Carollo",
-          "alllano",
-          "butterpurse-dot",
-          "josema172000",
-          "madpwnn",
-          "maurelia",
-          "mn78pmznpt-glitch",
-          "tj2972001",
-          "vector905",
-          "vpetros88",
-          "wahyudr345-ai",
-          "zhoujian0220"
+          "BeraTheGrey",
+          "BohmianTortuga",
+          "FL1213",
+          "GU1LHO",
+          "Gabirieu",
+          "Ganyuilo",
+          "Huasheng-jiang9178",
+          "Hussein7819",
+          "Imshahidzafar",
+          "Kovils",
+          "LStar404",
+          "Lindinaldo12",
+          "OMAR-samII",
+          "R4Y3NN-k",
+          "RayitoMMM",
+          "Spideylord",
+          "Thanhmay2406",
+          "W-Liebknecht",
+          "ahmedsaeed7513-cmyk",
+          "amenndozza"
         ],
         "outer_actors_truncated": true,
         "by_kind": {
-          "star": 20,
-          "fork": 2
+          "star": 46,
+          "fork": 6
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -114,21 +216,77 @@
       }
     },
     {
-      "id": "event:24031524183",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v8.80",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-18T23:20:21Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
+      "id": "event:24111127369",
+      "kind": "star",
+      "text": "mrfearless starred irmol2002-max/fallout3-classic",
+      "actor": "mrfearless",
+      "actor_url": "https://github.com/mrfearless",
+      "created_at": "2026-12-19T23:41:06Z",
+      "repo": "irmol2002-max/fallout3-classic",
+      "repo_url": "https://github.com/irmol2002-max/fallout3-classic",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.80",
+      "html_url": "https://github.com/irmol2002-max/fallout3-classic",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "network:deepseek-ai/3FS:2026-12-20",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/3FS",
+      "repo_url": "https://github.com/deepseek-ai/3FS",
+      "html_url": "https://github.com/deepseek-ai/3FS",
+      "text": "deepseek-ai/3FS — 圈外 3 人参与（fork×1, star×3）",
+      "created_at": "2026-12-19T23:34:22Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "SanjeevPrasanna",
+          "hanchen315",
+          "lzmuhioin"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 3,
+          "fork": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:24109321226",
+      "kind": "release",
+      "text": "monneyboi released opensanctions/pravda v0.14.1",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-19T23:05:52Z",
+      "repo": "opensanctions/pravda",
+      "repo_url": "https://github.com/opensanctions/pravda",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/opensanctions/pravda/releases/tag/v0.14.1",
       "payload": {
-        "tag": "android-v8.80",
-        "name": "Alma Android 8.80",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.80",
+        "tag": "v0.14.1",
+        "name": "v0.14.1",
+        "url": "https://github.com/opensanctions/pravda/releases/tag/v0.14.1",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -139,15 +297,15 @@
       }
     },
     {
-      "id": "network:deepseek-ai/awesome-deepseek-integration:2026-12-19",
+      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-20",
       "kind": "network_hot",
       "actor": null,
       "actor_url": null,
-      "repo": "deepseek-ai/awesome-deepseek-integration",
-      "repo_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-      "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-      "text": "deepseek-ai/awesome-deepseek-integration — 圈外 2 人参与（fork×1, pr×1, star×1）",
-      "created_at": "2026-12-18T23:19:00Z",
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "text": "deepseek-ai/DeepSeek-V3 — 圈外 3 人参与（issue×2, star×2）",
+      "created_at": "2026-12-19T22:39:09Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -155,89 +313,15 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 2,
+        "outer_count": 3,
         "outer_actors": [
-          "1111991rhi-stack",
-          "spacesOS-com"
+          "Cenester-Hunter",
+          "aminblm",
+          "estebah"
         ],
         "outer_actors_truncated": false,
         "by_kind": {
-          "fork": 1,
-          "pr": 1,
-          "star": 1
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
-      "id": "event:24031134130",
-      "kind": "star",
-      "text": "Cracked5pider starred jonathanmuller/NoModem",
-      "actor": "Cracked5pider",
-      "actor_url": "https://github.com/Cracked5pider",
-      "created_at": "2026-12-18T23:15:01Z",
-      "repo": "jonathanmuller/NoModem",
-      "repo_url": "https://github.com/jonathanmuller/NoModem",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/jonathanmuller/NoModem",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:24030295523",
-      "kind": "star",
-      "text": "Cracked5pider starred paulgb/emoji-encoder",
-      "actor": "Cracked5pider",
-      "actor_url": "https://github.com/Cracked5pider",
-      "created_at": "2026-12-18T23:03:52Z",
-      "repo": "paulgb/emoji-encoder",
-      "repo_url": "https://github.com/paulgb/emoji-encoder",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/paulgb/emoji-encoder",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "network:deepseek-ai/FlashMLA:2026-12-19",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/FlashMLA",
-      "repo_url": "https://github.com/deepseek-ai/FlashMLA",
-      "html_url": "https://github.com/deepseek-ai/FlashMLA",
-      "text": "deepseek-ai/FlashMLA — 圈外 2 人参与（star×2）",
-      "created_at": "2026-12-18T22:17:02Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 2,
-        "outer_actors": [
-          "BretteTerpstra",
-          "salmad3"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
+          "issue": 2,
           "star": 2
         },
         "inner_count": 0,
@@ -249,21 +333,21 @@
       }
     },
     {
-      "id": "event:24025036647",
+      "id": "event:24107715474",
       "kind": "release",
-      "text": "monneyboi released opensanctions/poliloom v0.2.8",
+      "text": "monneyboi released resolveworks/mine v0.4.0",
       "actor": "monneyboi",
       "actor_url": "https://github.com/monneyboi",
-      "created_at": "2026-12-18T21:59:05Z",
-      "repo": "opensanctions/poliloom",
-      "repo_url": "https://github.com/opensanctions/poliloom",
+      "created_at": "2026-12-19T22:35:20Z",
+      "repo": "resolveworks/mine",
+      "repo_url": "https://github.com/resolveworks/mine",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/opensanctions/poliloom/releases/tag/v0.2.8",
+      "html_url": "https://github.com/resolveworks/mine/releases/tag/v0.4.0",
       "payload": {
-        "tag": "v0.2.8",
-        "name": "PoliLoom v0.2.8",
-        "url": "https://github.com/opensanctions/poliloom/releases/tag/v0.2.8",
+        "tag": "v0.4.0",
+        "name": "v0.4.0",
+        "url": "https://github.com/resolveworks/mine/releases/tag/v0.4.0",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -274,141 +358,21 @@
       }
     },
     {
-      "id": "event:24024555695",
+      "id": "event:24107389125",
       "kind": "release",
-      "text": "helviojunior released helviojunior/shadowspray v1.0.22",
-      "actor": "helviojunior",
-      "actor_url": "https://github.com/helviojunior",
-      "created_at": "2026-12-18T21:53:27Z",
-      "repo": "helviojunior/shadowspray",
-      "repo_url": "https://github.com/helviojunior/shadowspray",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/helviojunior/shadowspray/releases/tag/v1.0.22",
-      "payload": {
-        "tag": "v1.0.22",
-        "name": "ShadowSpray v1.0.22",
-        "url": "https://github.com/helviojunior/shadowspray/releases/tag/v1.0.22",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:24021330228",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v8.79",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-18T21:16:30Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.79",
-      "payload": {
-        "tag": "android-v8.79",
-        "name": "Alma Android 8.79",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.79",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:24021018569",
-      "kind": "star",
-      "text": "g3tsyst3m starred nicejunjie/Strata-rdna3",
-      "actor": "g3tsyst3m",
-      "actor_url": "https://github.com/g3tsyst3m",
-      "created_at": "2026-12-18T21:13:07Z",
-      "repo": "nicejunjie/Strata-rdna3",
-      "repo_url": "https://github.com/nicejunjie/Strata-rdna3",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/nicejunjie/Strata-rdna3",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:24020828386",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v8.78",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-18T21:11:01Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.78",
-      "payload": {
-        "tag": "android-v8.78",
-        "name": "Alma Android 8.78",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.78",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:24019446985",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v8.77",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-18T20:55:54Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.77",
-      "payload": {
-        "tag": "android-v8.77",
-        "name": "Alma Android 8.77",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.77",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:24014415873",
-      "kind": "release",
-      "text": "monneyboi released opensanctions/poliloom v0.2.7",
+      "text": "monneyboi released opensanctions/pravda v0.14.0",
       "actor": "monneyboi",
       "actor_url": "https://github.com/monneyboi",
-      "created_at": "2026-12-18T20:00:46Z",
-      "repo": "opensanctions/poliloom",
-      "repo_url": "https://github.com/opensanctions/poliloom",
+      "created_at": "2026-12-19T22:29:19Z",
+      "repo": "opensanctions/pravda",
+      "repo_url": "https://github.com/opensanctions/pravda",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/opensanctions/poliloom/releases/tag/v0.2.7",
+      "html_url": "https://github.com/opensanctions/pravda/releases/tag/v0.14.0",
       "payload": {
-        "tag": "v0.2.7",
-        "name": "PoliLoom v0.2.7",
-        "url": "https://github.com/opensanctions/poliloom/releases/tag/v0.2.7",
+        "tag": "v0.14.0",
+        "name": "v0.14.0",
+        "url": "https://github.com/opensanctions/pravda/releases/tag/v0.14.0",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -419,61 +383,21 @@
       }
     },
     {
-      "id": "event:24011242240",
-      "kind": "star",
-      "text": "s3c4ct0r starred 0xROOTPLS/Fritter",
-      "actor": "s3c4ct0r",
-      "actor_url": "https://github.com/s3c4ct0r",
-      "created_at": "2026-12-18T19:26:59Z",
-      "repo": "0xROOTPLS/Fritter",
-      "repo_url": "https://github.com/0xROOTPLS/Fritter",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/0xROOTPLS/Fritter",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:24006237125",
-      "kind": "star",
-      "text": "realoriginal starred can1357/oh-my-pi",
-      "actor": "realoriginal",
-      "actor_url": "https://github.com/realoriginal",
-      "created_at": "2026-12-18T18:36:01Z",
-      "repo": "can1357/oh-my-pi",
-      "repo_url": "https://github.com/can1357/oh-my-pi",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/can1357/oh-my-pi",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:24004411938",
+      "id": "event:24107256735",
       "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v8.76",
+      "text": "yetone released yetone/alma-releases android-v9.03",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-18T18:17:53Z",
+      "created_at": "2026-12-19T22:26:49Z",
       "repo": "yetone/alma-releases",
       "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.76",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.03",
       "payload": {
-        "tag": "android-v8.76",
-        "name": "Alma Android 8.76",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.76",
+        "tag": "android-v9.03",
+        "name": "Alma Android 9.03",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.03",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -484,66 +408,21 @@
       }
     },
     {
-      "id": "event:24003838434",
-      "kind": "star",
-      "text": "realoriginal starred TheManticoreProject/Manticore",
-      "actor": "realoriginal",
-      "actor_url": "https://github.com/realoriginal",
-      "created_at": "2026-12-18T18:12:20Z",
-      "repo": "TheManticoreProject/Manticore",
-      "repo_url": "https://github.com/TheManticoreProject/Manticore",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/TheManticoreProject/Manticore",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:24000981611",
+      "id": "event:24106379559",
       "kind": "release",
-      "text": "monneyboi released resolveworks/website v0.2.5",
-      "actor": "monneyboi",
-      "actor_url": "https://github.com/monneyboi",
-      "created_at": "2026-12-18T17:44:23Z",
-      "repo": "resolveworks/website",
-      "repo_url": "https://github.com/resolveworks/website",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/resolveworks/website/releases/tag/v0.2.5",
-      "payload": {
-        "tag": "v0.2.5",
-        "name": "v0.2.5",
-        "url": "https://github.com/resolveworks/website/releases/tag/v0.2.5",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:24000176298",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v8.75",
+      "text": "yetone released yetone/alma-releases android-v9.02",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-18T17:36:32Z",
+      "created_at": "2026-12-19T22:10:34Z",
       "repo": "yetone/alma-releases",
       "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.75",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.02",
       "payload": {
-        "tag": "android-v8.75",
-        "name": "Alma Android 8.75",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.75",
+        "tag": "android-v9.02",
+        "name": "Alma Android 9.02",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.02",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -554,17 +433,77 @@
       }
     },
     {
-      "id": "event:23998354452",
-      "kind": "star",
-      "text": "Cracked5pider starred connormcgarr/DriverHotSwap_Example",
-      "actor": "Cracked5pider",
-      "actor_url": "https://github.com/Cracked5pider",
-      "created_at": "2026-12-18T17:19:07Z",
-      "repo": "connormcgarr/DriverHotSwap_Example",
-      "repo_url": "https://github.com/connormcgarr/DriverHotSwap_Example",
+      "id": "network:deepseek-ai/dsh-superagent-prototype:2026-12-20",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "repo_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "text": "deepseek-ai/dsh-superagent-prototype — 圈外 3 人参与（star×3）",
+      "created_at": "2026-12-19T22:09:38Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "2800mhz",
+          "CaptanLuffy",
+          "azuofine"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 3
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:24104445598",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v9.00",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-19T21:35:06Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/connormcgarr/DriverHotSwap_Example",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.00",
+      "payload": {
+        "tag": "android-v9.00",
+        "name": "Alma Android 9.00",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.00",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24103059848",
+      "kind": "star",
+      "text": "Brandon7CC starred zcutlip/cli-tool-benchmarks",
+      "actor": "Brandon7CC",
+      "actor_url": "https://github.com/Brandon7CC",
+      "created_at": "2026-12-19T21:09:36Z",
+      "repo": "zcutlip/cli-tool-benchmarks",
+      "repo_url": "https://github.com/zcutlip/cli-tool-benchmarks",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/zcutlip/cli-tool-benchmarks",
       "payload": {},
       "time_precision": "exact",
       "signals": {
@@ -574,21 +513,21 @@
       }
     },
     {
-      "id": "event:23998304087",
+      "id": "event:24102788764",
       "kind": "release",
-      "text": "helviojunior released helviojunior/secmatrix v1.3.5",
-      "actor": "helviojunior",
-      "actor_url": "https://github.com/helviojunior",
-      "created_at": "2026-12-18T17:18:39Z",
-      "repo": "helviojunior/secmatrix",
-      "repo_url": "https://github.com/helviojunior/secmatrix",
+      "text": "zodiacon released zodiacon/WinSysLive v3.1.2",
+      "actor": "zodiacon",
+      "actor_url": "https://github.com/zodiacon",
+      "created_at": "2026-12-19T21:04:39Z",
+      "repo": "zodiacon/WinSysLive",
+      "repo_url": "https://github.com/zodiacon/WinSysLive",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/helviojunior/secmatrix/releases/tag/v1.3.5",
+      "html_url": "https://github.com/zodiacon/WinSysLive/releases/tag/v3.1.2",
       "payload": {
-        "tag": "v1.3.5",
-        "name": "v1.3.5",
-        "url": "https://github.com/helviojunior/secmatrix/releases/tag/v1.3.5",
+        "tag": "v3.1.2",
+        "name": "WinSysLive 3.1.2",
+        "url": "https://github.com/zodiacon/WinSysLive/releases/tag/v3.1.2",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -599,21 +538,21 @@
       }
     },
     {
-      "id": "event:23998154802",
+      "id": "event:24102052557",
       "kind": "release",
-      "text": "monneyboi released resolveworks/pathfinder v0.19.1",
-      "actor": "monneyboi",
-      "actor_url": "https://github.com/monneyboi",
-      "created_at": "2026-12-18T17:17:18Z",
-      "repo": "resolveworks/pathfinder",
-      "repo_url": "https://github.com/resolveworks/pathfinder",
+      "text": "yetone released yetone/alma-releases android-v8.99",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-19T20:51:11Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/resolveworks/pathfinder/releases/tag/v0.19.1",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.99",
       "payload": {
-        "tag": "v0.19.1",
-        "name": "v0.19.1",
-        "url": "https://github.com/resolveworks/pathfinder/releases/tag/v0.19.1",
+        "tag": "android-v8.99",
+        "name": "Alma Android 8.99",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.99",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -624,20 +563,236 @@
       }
     },
     {
-      "id": "event:23995775380",
+      "id": "event:24092250150",
       "kind": "fork",
-      "text": "FemaleGhost forked Whitecat18/Chrome-Incognito-residue → FemaleGhost/Chrome-Incognito-residue",
+      "text": "ASkyeye forked B1a0k/pcx → ASkyeye/pcx",
+      "actor": "ASkyeye",
+      "actor_url": "https://github.com/ASkyeye",
+      "created_at": "2026-12-19T17:57:25Z",
+      "repo": "B1a0k/pcx",
+      "repo_url": "https://github.com/B1a0k/pcx",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/ASkyeye/pcx",
+      "payload": {
+        "forkee": "ASkyeye/pcx",
+        "forkee_url": "https://github.com/ASkyeye/pcx"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24092244242",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.98",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-19T17:57:22Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.98",
+      "payload": {
+        "tag": "android-v8.98",
+        "name": "Alma Android 8.98",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.98",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24092049911",
+      "kind": "release",
+      "text": "monneyboi released opensanctions/pravda v0.13.0",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-19T17:53:57Z",
+      "repo": "opensanctions/pravda",
+      "repo_url": "https://github.com/opensanctions/pravda",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/opensanctions/pravda/releases/tag/v0.13.0",
+      "payload": {
+        "tag": "v0.13.0",
+        "name": "v0.13.0",
+        "url": "https://github.com/opensanctions/pravda/releases/tag/v0.13.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24091836925",
+      "kind": "star",
+      "text": "ASkyeye starred benpturner/IISniperBOF",
+      "actor": "ASkyeye",
+      "actor_url": "https://github.com/ASkyeye",
+      "created_at": "2026-12-19T17:50:19Z",
+      "repo": "benpturner/IISniperBOF",
+      "repo_url": "https://github.com/benpturner/IISniperBOF",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/benpturner/IISniperBOF",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:24091782774",
+      "kind": "fork",
+      "text": "ASkyeye forked OffsecPierogi/HelloThief → ASkyeye/HelloThief",
+      "actor": "ASkyeye",
+      "actor_url": "https://github.com/ASkyeye",
+      "created_at": "2026-12-19T17:49:19Z",
+      "repo": "OffsecPierogi/HelloThief",
+      "repo_url": "https://github.com/OffsecPierogi/HelloThief",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/ASkyeye/HelloThief",
+      "payload": {
+        "forkee": "ASkyeye/HelloThief",
+        "forkee_url": "https://github.com/ASkyeye/HelloThief"
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24091274059",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.97",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-19T17:40:38Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.97",
+      "payload": {
+        "tag": "android-v8.97",
+        "name": "Alma Android 8.97",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.97",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24091050399",
+      "kind": "release",
+      "text": "monneyboi released opensanctions/pravda v0.12.0",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-19T17:36:50Z",
+      "repo": "opensanctions/pravda",
+      "repo_url": "https://github.com/opensanctions/pravda",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/opensanctions/pravda/releases/tag/v0.12.0",
+      "payload": {
+        "tag": "v0.12.0",
+        "name": "v0.12.0",
+        "url": "https://github.com/opensanctions/pravda/releases/tag/v0.12.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24090438806",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v8.96",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-19T17:26:40Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.96",
+      "payload": {
+        "tag": "android-v8.96",
+        "name": "Alma Android 8.96",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v8.96",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24090426646",
+      "kind": "release",
+      "text": "Lakr233 released Lakr233/vphone-cli 3.1.1",
+      "actor": "Lakr233",
+      "actor_url": "https://github.com/Lakr233",
+      "created_at": "2026-12-19T17:26:27Z",
+      "repo": "Lakr233/vphone-cli",
+      "repo_url": "https://github.com/Lakr233/vphone-cli",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.1.1",
+      "payload": {
+        "tag": "3.1.1",
+        "name": "vphone 3.1.1",
+        "url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.1.1",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:24090292624",
+      "kind": "fork",
+      "text": "FemaleGhost forked d3xm0s/Stride → FemaleGhost/Stride",
       "actor": "FemaleGhost",
       "actor_url": "https://github.com/FemaleGhost",
-      "created_at": "2026-12-18T16:55:01Z",
-      "repo": "Whitecat18/Chrome-Incognito-residue",
-      "repo_url": "https://github.com/Whitecat18/Chrome-Incognito-residue",
+      "created_at": "2026-12-19T17:24:13Z",
+      "repo": "d3xm0s/Stride",
+      "repo_url": "https://github.com/d3xm0s/Stride",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/FemaleGhost/Chrome-Incognito-residue",
+      "html_url": "https://github.com/FemaleGhost/Stride",
       "payload": {
-        "forkee": "FemaleGhost/Chrome-Incognito-residue",
-        "forkee_url": "https://github.com/FemaleGhost/Chrome-Incognito-residue"
+        "forkee": "FemaleGhost/Stride",
+        "forkee_url": "https://github.com/FemaleGhost/Stride"
       },
       "time_precision": "exact",
       "signals": {
@@ -647,17 +802,17 @@
       }
     },
     {
-      "id": "event:23995607201",
+      "id": "event:24089252326",
       "kind": "star",
-      "text": "Cerbersec starred AgusNicco/DirtyWrap",
-      "actor": "Cerbersec",
-      "actor_url": "https://github.com/Cerbersec",
-      "created_at": "2026-12-18T16:53:30Z",
-      "repo": "AgusNicco/DirtyWrap",
-      "repo_url": "https://github.com/AgusNicco/DirtyWrap",
+      "text": "monneyboi starred EmilStenstrom/justhtml",
+      "actor": "monneyboi",
+      "actor_url": "https://github.com/monneyboi",
+      "created_at": "2026-12-19T17:06:50Z",
+      "repo": "EmilStenstrom/justhtml",
+      "repo_url": "https://github.com/EmilStenstrom/justhtml",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/AgusNicco/DirtyWrap",
+      "html_url": "https://github.com/EmilStenstrom/justhtml",
       "payload": {},
       "time_precision": "exact",
       "signals": {
@@ -667,22 +822,20 @@
       }
     },
     {
-      "id": "event:23993116865",
-      "kind": "release",
-      "text": "monneyboi released resolveworks/website v0.2.4",
-      "actor": "monneyboi",
-      "actor_url": "https://github.com/monneyboi",
-      "created_at": "2026-12-18T16:30:30Z",
-      "repo": "resolveworks/website",
-      "repo_url": "https://github.com/resolveworks/website",
+      "id": "event:24087294133",
+      "kind": "fork",
+      "text": "FemaleGhost forked anomalyco/rune → FemaleGhost/rune",
+      "actor": "FemaleGhost",
+      "actor_url": "https://github.com/FemaleGhost",
+      "created_at": "2026-12-19T16:33:34Z",
+      "repo": "anomalyco/rune",
+      "repo_url": "https://github.com/anomalyco/rune",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/resolveworks/website/releases/tag/v0.2.4",
+      "html_url": "https://github.com/FemaleGhost/rune",
       "payload": {
-        "tag": "v0.2.4",
-        "name": "v0.2.4",
-        "url": "https://github.com/resolveworks/website/releases/tag/v0.2.4",
-        "prerelease": false
+        "forkee": "FemaleGhost/rune",
+        "forkee_url": "https://github.com/FemaleGhost/rune"
       },
       "time_precision": "exact",
       "signals": {
@@ -692,60 +845,36 @@
       }
     },
     {
-      "id": "event:23991055657",
+      "id": "event:24085582108",
       "kind": "star",
-      "text": "gmh5225 starred openhackai/OpenHack",
-      "actor": "gmh5225",
-      "actor_url": "https://github.com/gmh5225",
-      "created_at": "2026-12-18T16:11:37Z",
-      "repo": "openhackai/OpenHack",
-      "repo_url": "https://github.com/openhackai/OpenHack",
+      "text": "realoriginal starred munich-data-engineering/reflect-cpp",
+      "actor": "realoriginal",
+      "actor_url": "https://github.com/realoriginal",
+      "created_at": "2026-12-19T16:04:38Z",
+      "repo": "munich-data-engineering/reflect-cpp",
+      "repo_url": "https://github.com/munich-data-engineering/reflect-cpp",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/openhackai/OpenHack",
+      "html_url": "https://github.com/munich-data-engineering/reflect-cpp",
       "payload": {},
       "time_precision": "exact",
       "signals": {
         "trending": false,
         "trending_front_page": false,
         "circle_count": 1
-      }
-    },
-    {
-      "id": "event:23989819921",
-      "kind": "release",
-      "text": "monneyboi released resolveworks/memex v0.32.3",
-      "actor": "monneyboi",
-      "actor_url": "https://github.com/monneyboi",
-      "created_at": "2026-12-18T16:00:41Z",
-      "repo": "resolveworks/memex",
-      "repo_url": "https://github.com/resolveworks/memex",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/resolveworks/memex/releases/tag/v0.32.3",
-      "payload": {
-        "tag": "v0.32.3",
-        "name": "v0.32.3",
-        "url": "https://github.com/resolveworks/memex/releases/tag/v0.32.3",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
       }
     }
   ],
   "summary": {
     "by_kind": {
+      "follow": 2,
       "network_hot": 4,
+      "star": 5,
       "release": 14,
-      "star": 9,
-      "fork": 1
+      "fork": 4
     },
     "push_events_excluded": 0,
-    "events_in_window": 248,
-    "follows_in_window": 0
+    "events_in_window": 175,
+    "follows_in_window": 2
   }
 }

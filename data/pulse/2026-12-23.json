@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T01:10:26+00:00",
+  "generated_at": "2026-12-24T01:16:21+00:00",
   "followee_count": 185,
-  "events_collected": 222,
+  "events_collected": 615,
   "trending_available": true,
-  "trending_source_date": "2026-12-23",
+  "trending_source_date": "2026-12-24",
   "circle_hot": [],
   "circle_outer_hot": [
     {
@@ -156,7 +156,7 @@
       "inner_actors": [],
       "in_circle": false,
       "trending": true,
-      "trending_front_page": true,
+      "trending_front_page": false,
       "languages": [
         "c++"
       ],
@@ -479,7 +479,24 @@
       "latest_at": "2026-12-22T23:56:07Z"
     }
   ],
-  "trending_overlap": [],
+  "trending_overlap": [
+    {
+      "repo": "alibaba/open-code-review",
+      "repo_url": "https://github.com/alibaba/open-code-review",
+      "count": 1,
+      "starred_by": [
+        "Rabb1tQ"
+      ],
+      "starred_by_urls": [
+        "https://github.com/Rabb1tQ"
+      ],
+      "trending": true,
+      "trending_front_page": true,
+      "languages": [
+        "go"
+      ]
+    }
+  ],
   "releases": [
     {
       "repo": "yetone/alma-releases",
@@ -592,22 +609,119 @@
       "name": "Alma Android 9.64",
       "url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.64",
       "prerelease": false
+    },
+    {
+      "repo": "Lakr233/vphone-cli",
+      "by": "Lakr233",
+      "tag": "3.2.2",
+      "name": "vphone 3.2.2",
+      "url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.2.2",
+      "prerelease": false
+    },
+    {
+      "repo": "AppKitSupportProgram/AppKitPlus-Release",
+      "by": "Mx-Iris",
+      "tag": "0.31.0",
+      "name": "0.31.0",
+      "url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release/releases/tag/0.31.0",
+      "prerelease": false
+    },
+    {
+      "repo": "NeverSight/NeverD",
+      "by": "gmh5225",
+      "tag": "v3389.0.1",
+      "name": "NeverD v3389.0.1",
+      "url": "https://github.com/NeverSight/NeverD/releases/tag/v3389.0.1",
+      "prerelease": false
+    },
+    {
+      "repo": "opensanctions/poliloom",
+      "by": "monneyboi",
+      "tag": "v0.6.1",
+      "name": "PoliLoom v0.6.1",
+      "url": "https://github.com/opensanctions/poliloom/releases/tag/v0.6.1",
+      "prerelease": false
+    },
+    {
+      "repo": "resolveworks/key-android",
+      "by": "monneyboi",
+      "tag": "v0.7.4",
+      "name": "v0.7.4",
+      "url": "https://github.com/resolveworks/key-android/releases/tag/v0.7.4",
+      "prerelease": false
+    },
+    {
+      "repo": "Lakr233/ColorfulX",
+      "by": "Lakr233",
+      "tag": "7.1.0",
+      "name": "7.1.0",
+      "url": "https://github.com/Lakr233/ColorfulX/releases/tag/7.1.0",
+      "prerelease": false
+    },
+    {
+      "repo": "resolveworks/key-android",
+      "by": "monneyboi",
+      "tag": "v0.7.5",
+      "name": "v0.7.5",
+      "url": "https://github.com/resolveworks/key-android/releases/tag/v0.7.5",
+      "prerelease": false
+    },
+    {
+      "repo": "opensanctions/poliloom",
+      "by": "monneyboi",
+      "tag": "v0.7.0",
+      "name": "PoliLoom v0.7.0",
+      "url": "https://github.com/opensanctions/poliloom/releases/tag/v0.7.0",
+      "prerelease": false
+    },
+    {
+      "repo": "Lakr233/vphone-cli",
+      "by": "Lakr233",
+      "tag": "3.3.0",
+      "name": "vphone 3.3.0",
+      "url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.3.0",
+      "prerelease": false
+    },
+    {
+      "repo": "Lakr233/vphone-cli",
+      "by": "Lakr233",
+      "tag": "3.3.1",
+      "name": "vphone 3.3.1",
+      "url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.3.1",
+      "prerelease": false
+    },
+    {
+      "repo": "yetone/alma-releases",
+      "by": "yetone",
+      "tag": "android-v9.73",
+      "name": "Alma Android 9.73",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v9.73",
+      "prerelease": false
+    },
+    {
+      "repo": "zodiacon/CodeDiff",
+      "by": "zodiacon",
+      "tag": "v0.6.0",
+      "name": "CodeDiff 0.6",
+      "url": "https://github.com/zodiacon/CodeDiff/releases/tag/v0.6.0",
+      "prerelease": false
     }
   ],
   "new_repos": [],
-  "starred_repos_total": 7,
+  "starred_repos_total": 26,
   "raw_counts": {
-    "PushEvent": 51,
-    "ReleaseEvent": 14,
-    "PullRequestEvent": 55,
-    "IssuesEvent": 18,
-    "CreateEvent": 7,
-    "IssueCommentEvent": 53,
-    "WatchEvent": 7,
-    "DeleteEvent": 5,
-    "PullRequestReviewEvent": 6,
+    "PushEvent": 138,
+    "ReleaseEvent": 26,
+    "PullRequestEvent": 196,
+    "IssuesEvent": 46,
+    "CreateEvent": 22,
+    "IssueCommentEvent": 130,
+    "WatchEvent": 26,
+    "DeleteEvent": 9,
+    "PullRequestReviewEvent": 14,
     "PullRequestReviewCommentEvent": 3,
-    "ForkEvent": 3
+    "ForkEvent": 4,
+    "PublicEvent": 1
   },
   "follows": {
     "new_count": 7,
@@ -704,8 +818,217 @@
     "degraded": false
   },
   "stars": {
-    "total": 7,
+    "total": 26,
     "items": [
+      {
+        "repo": "Trip-com-Group/trip-deals-plugin",
+        "repo_url": "https://github.com/Trip-com-Group/trip-deals-plugin",
+        "by": "phith0n",
+        "by_url": "https://github.com/phith0n",
+        "html_url": "https://github.com/Trip-com-Group/trip-deals-plugin",
+        "text": "phith0n starred Trip-com-Group/trip-deals-plugin",
+        "created_at": "2026-12-23T10:23:28Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "decoder-it/NoModem",
+        "repo_url": "https://github.com/decoder-it/NoModem",
+        "by": "safedv",
+        "by_url": "https://github.com/safedv",
+        "html_url": "https://github.com/decoder-it/NoModem",
+        "text": "safedv starred decoder-it/NoModem",
+        "created_at": "2026-12-23T08:39:15Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "Aegrah/PANIX",
+        "repo_url": "https://github.com/Aegrah/PANIX",
+        "by": "0xflux",
+        "by_url": "https://github.com/0xflux",
+        "html_url": "https://github.com/Aegrah/PANIX",
+        "text": "0xflux starred Aegrah/PANIX",
+        "created_at": "2026-12-23T07:55:10Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "karstx/usbip-macos",
+        "repo_url": "https://github.com/karstx/usbip-macos",
+        "by": "Lakr233",
+        "by_url": "https://github.com/Lakr233",
+        "html_url": "https://github.com/karstx/usbip-macos",
+        "text": "Lakr233 starred karstx/usbip-macos",
+        "created_at": "2026-12-23T07:52:31Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "Summer110622/Engramer",
+        "repo_url": "https://github.com/Summer110622/Engramer",
+        "by": "0a777h",
+        "by_url": "https://github.com/0a777h",
+        "html_url": "https://github.com/Summer110622/Engramer",
+        "text": "0a777h starred Summer110622/Engramer",
+        "created_at": "2026-12-23T07:10:50Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "Goochbeater/Spiritual-Spell-Red-Teaming",
+        "repo_url": "https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming",
+        "by": "veo",
+        "by_url": "https://github.com/veo",
+        "html_url": "https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming",
+        "text": "veo starred Goochbeater/Spiritual-Spell-Red-Teaming",
+        "created_at": "2026-12-23T06:50:25Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "QurtiDev/Xan-RAT",
+        "repo_url": "https://github.com/QurtiDev/Xan-RAT",
+        "by": "badboycxcc",
+        "by_url": "https://github.com/badboycxcc",
+        "html_url": "https://github.com/QurtiDev/Xan-RAT",
+        "text": "badboycxcc starred QurtiDev/Xan-RAT",
+        "created_at": "2026-12-23T06:44:03Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "zhosix/ldprobe",
+        "repo_url": "https://github.com/zhosix/ldprobe",
+        "by": "Lakr233",
+        "by_url": "https://github.com/Lakr233",
+        "html_url": "https://github.com/zhosix/ldprobe",
+        "text": "Lakr233 starred zhosix/ldprobe",
+        "created_at": "2026-12-23T06:17:03Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "wgpsec/AboutSecurity",
+        "repo_url": "https://github.com/wgpsec/AboutSecurity",
+        "by": "Rabb1tQ",
+        "by_url": "https://github.com/Rabb1tQ",
+        "html_url": "https://github.com/wgpsec/AboutSecurity",
+        "text": "Rabb1tQ starred wgpsec/AboutSecurity",
+        "created_at": "2026-12-23T05:55:58Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "repo_url": "https://github.com/alibaba/open-code-review",
+        "by": "Rabb1tQ",
+        "by_url": "https://github.com/Rabb1tQ",
+        "html_url": "https://github.com/alibaba/open-code-review",
+        "text": "Rabb1tQ starred alibaba/open-code-review",
+        "created_at": "2026-12-23T05:55:40Z",
+        "trending": true,
+        "trending_front_page": true
+      },
+      {
+        "repo": "mrfearless/Console-Library",
+        "repo_url": "https://github.com/mrfearless/Console-Library",
+        "by": "mrfearless",
+        "by_url": "https://github.com/mrfearless",
+        "html_url": "https://github.com/mrfearless/Console-Library",
+        "text": "mrfearless starred mrfearless/Console-Library",
+        "created_at": "2026-12-23T05:40:28Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "clong/DetectionLab",
+        "repo_url": "https://github.com/clong/DetectionLab",
+        "by": "Rabb1tQ",
+        "by_url": "https://github.com/Rabb1tQ",
+        "html_url": "https://github.com/clong/DetectionLab",
+        "text": "Rabb1tQ starred clong/DetectionLab",
+        "created_at": "2026-12-23T03:21:37Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "0xZ0F/Z0FCourse_ReverseEngineering",
+        "repo_url": "https://github.com/0xZ0F/Z0FCourse_ReverseEngineering",
+        "by": "Rabb1tQ",
+        "by_url": "https://github.com/Rabb1tQ",
+        "html_url": "https://github.com/0xZ0F/Z0FCourse_ReverseEngineering",
+        "text": "Rabb1tQ starred 0xZ0F/Z0FCourse_ReverseEngineering",
+        "created_at": "2026-12-23T03:21:19Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "jburgess-r7/zimbra-vulnerability-tracker",
+        "repo_url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
+        "by": "aleenzz",
+        "by_url": "https://github.com/aleenzz",
+        "html_url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker",
+        "text": "aleenzz starred jburgess-r7/zimbra-vulnerability-tracker",
+        "created_at": "2026-12-23T03:20:39Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "corabellanonextant92/goodboy-framework",
+        "repo_url": "https://github.com/corabellanonextant92/goodboy-framework",
+        "by": "Rabb1tQ",
+        "by_url": "https://github.com/Rabb1tQ",
+        "html_url": "https://github.com/corabellanonextant92/goodboy-framework",
+        "text": "Rabb1tQ starred corabellanonextant92/goodboy-framework",
+        "created_at": "2026-12-23T03:19:48Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "fkie-cad/cwe_checker",
+        "repo_url": "https://github.com/fkie-cad/cwe_checker",
+        "by": "Rabb1tQ",
+        "by_url": "https://github.com/Rabb1tQ",
+        "html_url": "https://github.com/fkie-cad/cwe_checker",
+        "text": "Rabb1tQ starred fkie-cad/cwe_checker",
+        "created_at": "2026-12-23T03:15:03Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "g0ubu1i/up0x",
+        "repo_url": "https://github.com/g0ubu1i/up0x",
+        "by": "badboycxcc",
+        "by_url": "https://github.com/badboycxcc",
+        "html_url": "https://github.com/g0ubu1i/up0x",
+        "text": "badboycxcc starred g0ubu1i/up0x",
+        "created_at": "2026-12-23T02:39:50Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "rabbitstack/fibratus",
+        "repo_url": "https://github.com/rabbitstack/fibratus",
+        "by": "jm33-m0",
+        "by_url": "https://github.com/jm33-m0",
+        "html_url": "https://github.com/rabbitstack/fibratus",
+        "text": "jm33-m0 starred rabbitstack/fibratus",
+        "created_at": "2026-12-23T01:33:39Z",
+        "trending": false,
+        "trending_front_page": false
+      },
+      {
+        "repo": "fleetdm/fleet",
+        "repo_url": "https://github.com/fleetdm/fleet",
+        "by": "0xTriboulet",
+        "by_url": "https://github.com/0xTriboulet",
+        "html_url": "https://github.com/fleetdm/fleet",
+        "text": "0xTriboulet starred fleetdm/fleet",
+        "created_at": "2026-12-23T01:30:42Z",
+        "trending": false,
+        "trending_front_page": false
+      },
       {
         "repo": "sai2fast/zword",
         "repo_url": "https://github.com/sai2fast/zword",
@@ -787,6 +1110,17 @@
   },
   "forks": [
     {
+      "repo": "QurtiDev/Xan-RAT",
+      "repo_url": "https://github.com/QurtiDev/Xan-RAT",
+      "by": "badboycxcc",
+      "by_url": "https://github.com/badboycxcc",
+      "forkee": "badboycxcc/Xan-RAT",
+      "forkee_url": "https://github.com/badboycxcc/Xan-RAT",
+      "html_url": "https://github.com/badboycxcc/Xan-RAT",
+      "text": "badboycxcc forked QurtiDev/Xan-RAT → badboycxcc/Xan-RAT",
+      "created_at": "2026-12-23T06:50:18Z"
+    },
+    {
       "repo": "BlackSnufkin/LitterBox",
       "repo_url": "https://github.com/BlackSnufkin/LitterBox",
       "by": "jm33-m0",
@@ -820,5 +1154,5 @@
       "created_at": "2026-12-22T18:53:07Z"
     }
   ],
-  "feed_item_count": 40
+  "feed_item_count": 72
 }

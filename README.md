@@ -14,7 +14,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| **`bundles/index.json`** | **入口 + 就绪标记**（`latest` / `days[]` / `sha256`） |
+| **`bundles/index.json`** | **入口 + 就绪标记**（`latest` / `days[]` / `sha256` / 日状态与时间） |
 | **`bundles/YYYY-MM-DD.json`** | 该**北京日**发生的全部高信号 items |
 | `data/feed/*` | 内部 feed 投影（调试/回放） |
 | `data/pulse/*` | 聚合 digest |
@@ -90,8 +90,23 @@ curl -s "$BASE/$(curl -s "$BASE/index.json" | jq -r .latest).json" \
 因此：
 
 - **幂等**：重跑、补采、回填都不会把事件挪到别的天；同一天重建多少次内容都一样。
-- 05:00 的那次运行**同时收尾昨天、开启今天**（它覆盖昨天 05:00 ～ 今天 05:00）。所以 **`D` 在 `D+1` 凌晨跑完后才完整**；当天的 `latest` 是部分数据。下游若要「完整的一天」，取 `index.days[1]`（即 `latest` 的前一天）。
+- 05:00 的那次运行**同时收尾昨天、开启今天**（覆盖昨天 05:00 ～ 今天 05:00）。所以当天的 `latest` 是**进行中的部分包**；昨天的包也只是**暂定（provisional）**，仍可能被迟到数据修订，不保证绝对完整。
 - 每次运行只重建被新事件**触及的那几天**（通常是昨天 + 今天），其余 bundle 不动。
+
+日包与 `index.json` 的兼容元信息（旧包缺字段也能读）：
+
+| 字段 | 含义 |
+| --- | --- |
+| `timezone` / `utc_offset` | 分日时区：`Asia/Shanghai` / `+08:00` |
+| `day_start` / `day_end` | 该北京日的 UTC 半开区间 `[start, end)` |
+| `status` | `ongoing`（北京当日，未结束）/ `provisional`（历史日，可被迟到数据修订） |
+| `partial` | 当日为 `true`；历史日为 `false` 但不代表完整 |
+| `complete` / `completeness` | **永远不宣称绝对完整**：`false`；`partial` 或 `not_guaranteed` |
+| `revisable` | `true`：包内容可因补采/迟到事件重建 |
+| `collected_at` / `built_at` | 采集运行时刻 / 本次日包构建时刻（旧包无记录时为空） |
+| `collect_window_semantics` | 说明 `collect_window` 是**条目时间的最小/最大范围**，不是采集覆盖时间 |
+
+`index.json` 顶层的 `latest_status` / `latest_partial` 直接标明最新日的状态；每个 `days[]` 条目也带同样的日状态与时间字段。
 
 ### 采集
 

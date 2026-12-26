@@ -4,6 +4,8 @@ Bundles (Soundwave-compatible contract) are the downstream entry point:
   bundles/index.json + bundles/<beijing-date>.json
 """
 
+from datetime import datetime, timezone
+
 from . import state as state_mod
 from .analyzers import bundle as bundle_mod
 from .analyzers import feed as feed_mod
@@ -23,6 +25,7 @@ def _my_repos(gh: GitHub) -> set[str]:
 
 
 def main() -> None:
+    run_started_at = datetime.now(timezone.utc)
     gh = GitHub()
     st_users = state_mod.load_followees()
     st_following = state_mod.load_following()
@@ -91,7 +94,10 @@ def main() -> None:
             )
             if env_bool("BUNDLE_ENABLED", True):
                 bpath = bundle_mod.write_bundle_from_feed(
-                    feed, collect_date=day, merge=False
+                    feed,
+                    collect_date=day,
+                    collected_at=run_started_at,
+                    merge=False,
                 )
                 print(f"bundle: {bpath} items={feed['item_count']}")
 

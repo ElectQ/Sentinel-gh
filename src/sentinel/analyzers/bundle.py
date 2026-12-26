@@ -21,6 +21,8 @@ from ..state import ROOT
 
 SCHEMA_VERSION = 1
 SOURCE_ID = "github_followee_feed"
+DAY_TIMEZONE = "Asia/Shanghai"
+DAY_UTC_OFFSET = "+08:00"
 CST = timezone(timedelta(hours=8))
 BUNDLES_DIR = ROOT / "bundles"
 
@@ -30,6 +32,18 @@ def beijing_date(dt: datetime | None = None) -> str:
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
     return dt.astimezone(CST).strftime("%Y-%m-%d")
+
+
+def _to_dt(value: Any) -> datetime | None:
+    if isinstance(value, datetime):
+        return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
+    if isinstance(value, str) and value:
+        try:
+            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    return None
 
 
 def _iso(value: Any) -> str:
@@ -42,6 +56,38 @@ def _iso(value: Any) -> str:
         except ValueError:
             return value
     return ""
+
+
+def day_meta(
+    date: str,
+    *,
+    as_of: datetime | str | None = None,
+    collected_at: str | datetime | None = None,
+    built_at: str | datetime | None = None,
+) -> dict[str, Any]:
+    """Honest per-day metadata shared by bundles and index day entries.
+
+    A day is ongoing (partial) while it is the current Beijing calendar date.
+    Past days are provisional: closed on the calendar, but late-arriving events
+    can still revise them, so `complete` is never asserted.
+    """
+    now = _to_dt(as_of) or datetime.now(timezone.utc)
+    today = beijing_date(now)
+    ongoing = date >= today
+    start = datetime.strptime(date, "%Y-%m-%d").replace(tzinfo=CST)
+    return {
+        "timezone": DAY_TIMEZONE,
+        "utc_offset": DAY_UTC_OFFSET,
+        "day_start": _iso(start),
+        "day_end": _iso(start + timedelta(days=1)),
+        "status": "ongoing" if ongoing else "provisional",
+        "partial": ongoing,
+        "complete": False,
+        "revisable": True,
+        "completeness": "partial" if ongoing else "not_guaranteed",
+        "collected_at": _iso(collected_at),
+        "built_at": _iso(built_at) if built_at is not None else _iso(now),
+    }
 
 
 def _producer() -> dict[str, Any]:
@@ -173,6 +219,8 @@ class BundleStore:
         window_end: str | datetime,
         window_hours: int | None = None,
         stats_extra: dict[str, Any] | None = None,
+        collected_at: str | datetime | None = None,
+        built_at: str | datetime | None = None,
         merge: bool = True,
     ) -> Path:
         path = self.path_for(date)
@@ -223,11 +271,21 @@ class BundleStore:
         if stats_extra:
             stats.update(stats_extra)
 
+        built_dt = _to_dt(built_at) or datetime.now(timezone.utc)
+        collected_iso = _iso(collected_at) or _iso(built_dt)
+        meta = day_meta(
+            date,
+            as_of=built_dt,
+            collected_at=collected_iso,
+            built_at=built_dt,
+        )
         bundle = {
             "schema_version": SCHEMA_VERSION,
             "source_id": self.source_id,
             "collect_date": date,
+            **meta,
             "collect_window": {"start": start, "end": end, "hours": hours or 24},
+            "collect_window_semantics": "item_timestamps",
             "producer": _producer(),
             "stats": stats,
             "items": ordered,
@@ -235,22 +293,36 @@ class BundleStore:
         path.write_text(json.dumps(bundle, ensure_ascii=False, indent=2) + "\n")
         return path
 
-    def rebuild_index(self) -> Path:
-        """Rewrite index.json — entry point and readiness marker."""
+    def rebuild_index(self, *, as_of: str | datetime | None = None) -> Path:
+        """Rewrite index.json — entry point and readiness marker.
+
+        Status is evaluated as of this rebuild, never inferred from whether an
+        old bundle file exists. Old bundles without metadata stay compatible and
+        are still marked provisional/partial rather than complete.
+        """
         days = []
         watermark = ""
+        now = _to_dt(as_of) or datetime.now(timezone.utc)
 
         for path in sorted(self.dir.glob("*.json"), reverse=True):
             if path.name == "index.json":
                 continue
             data = json.loads(path.read_text())
             body = path.read_bytes()
+            date = data["collect_date"]
+            meta = day_meta(
+                date,
+                as_of=now,
+                collected_at=data.get("collected_at"),
+                built_at=data.get("built_at") or "",
+            )
             days.append(
                 {
-                    "date": data["collect_date"],
+                    "date": date,
                     "count": data["stats"]["total"],
                     "sha256": hashlib.sha256(body).hexdigest(),
                     "window_end": (data.get("collect_window") or {}).get("end") or "",
+                    **meta,
                 }
             )
             we = (data.get("collect_window") or {}).get("end") or ""
@@ -259,12 +331,18 @@ class BundleStore:
 
         # days currently reverse-alpha by filename (newest first if ISO dates)
         days_sorted = sorted(days, key=lambda d: d["date"], reverse=True)
+        latest = days_sorted[0] if days_sorted else None
         index = {
             "source_id": self.source_id,
             "schema_version": SCHEMA_VERSION,
-            "latest": days_sorted[0]["date"] if days_sorted else "",
+            "timezone": DAY_TIMEZONE,
+            "utc_offset": DAY_UTC_OFFSET,
+            "latest": latest["date"] if latest else "",
+            "latest_status": latest["status"] if latest else "",
+            "latest_partial": latest["partial"] if latest else False,
             "watermark": watermark,
-            "updated_at": _iso(datetime.now(timezone.utc)),
+            "built_at": _iso(now),
+            "updated_at": _iso(now),
             "days": days_sorted,
         }
         path = self.dir / "index.json"
@@ -276,14 +354,18 @@ class BundleStore:
         feed: dict[str, Any],
         *,
         collect_date: str | None = None,
-        collected_at: str | None = None,
+        collected_at: str | datetime | None = None,
+        built_at: str | datetime | None = None,
         merge: bool = True,
     ) -> Path:
         """Project a feed document into a day bundle + refresh index."""
         date = collect_date or feed.get("date") or beijing_date()
-        now = collected_at or datetime.now(timezone.utc).isoformat()
+        built_dt = _to_dt(built_at) or datetime.now(timezone.utc)
+        built_iso = _iso(built_dt)
+        collected_iso = _iso(collected_at) or built_iso
         items = [
-            feed_item_to_contract(it, collected_at=now) for it in feed.get("items") or []
+            feed_item_to_contract(it, collected_at=collected_iso)
+            for it in feed.get("items") or []
         ]
         # window: min/max published_at among items, fallback to day
         pubs = [it["published_at"] for it in items if it.get("published_at")]
@@ -291,7 +373,7 @@ class BundleStore:
             window_start, window_end = min(pubs), max(pubs)
         else:
             window_start = f"{date}T00:00:00+00:00"
-            window_end = now
+            window_end = collected_iso
 
         path = self.write(
             date,
@@ -302,9 +384,11 @@ class BundleStore:
                 "followee_count": feed.get("followee_count"),
                 "push_events_excluded": (feed.get("summary") or {}).get("push_events_excluded"),
             },
+            collected_at=collected_iso,
+            built_at=built_dt,
             merge=merge,
         )
-        self.rebuild_index()
+        self.rebuild_index(as_of=built_dt)
         return path
 
 

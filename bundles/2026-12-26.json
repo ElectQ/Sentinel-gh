@@ -2,30 +2,704 @@
   "schema_version": 1,
   "source_id": "github_followee_feed",
   "collect_date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "utc_offset": "+08:00",
+  "day_start": "2026-12-25T16:00:00+00:00",
+  "day_end": "2026-12-26T16:00:00+00:00",
+  "status": "provisional",
+  "partial": false,
+  "complete": false,
+  "revisable": true,
+  "completeness": "not_guaranteed",
+  "collected_at": "2026-12-27T00:26:09.001076+00:00",
+  "built_at": "2026-12-27T00:28:02.262866+00:00",
   "collect_window": {
     "start": "2026-12-25T16:07:49+00:00",
-    "end": "2026-12-26T00:53:10+00:00",
-    "hours": 8
+    "end": "2026-12-26T14:51:42+00:00",
+    "hours": 22
   },
+  "collect_window_semantics": "item_timestamps",
   "producer": {
     "name": "sentinel-gh",
     "version": "0.1.0",
-    "run_id": "51874257335",
-    "commit": "b26340a"
+    "run_id": "52031291054",
+    "commit": "475d001"
   },
   "stats": {
-    "total": 42,
+    "total": 54,
     "by_kind": {
-      "network_hot": 8,
-      "release": 17,
-      "star": 9,
-      "fork": 8
+      "star": 16,
+      "release": 19,
+      "fork": 11,
+      "network_hot": 8
     },
     "failed_lists": [],
     "followee_count": 185,
-    "push_events_excluded": 36
+    "push_events_excluded": 141
   },
   "items": [
+    {
+      "id": "event:24962235437",
+      "who": "Cracked5pider",
+      "who_url": "https://github.com/Cracked5pider",
+      "action": "star",
+      "target": "metalsharp/mast",
+      "target_url": "https://github.com/metalsharp/mast",
+      "text": "Cracked5pider starred metalsharp/mast",
+      "at": "2026-12-26T14:51:42+00:00",
+      "external_id": "event:24962235437",
+      "url": "https://github.com/metalsharp/mast",
+      "content": "Cracked5pider starred metalsharp/mast",
+      "author": "Cracked5pider",
+      "author_name": "Cracked5pider",
+      "author_url": "https://github.com/Cracked5pider",
+      "published_at": "2026-12-26T14:51:42+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Cracked5pider",
+        "https://github.com/metalsharp/mast"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Cracked5pider",
+          "url": "https://github.com/Cracked5pider"
+        },
+        "repo": {
+          "full_name": "metalsharp/mast",
+          "url": "https://github.com/metalsharp/mast"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24959653176",
+      "who": "gmh5225",
+      "who_url": "https://github.com/gmh5225",
+      "action": "release",
+      "target": "NeverSight/NeverD",
+      "target_url": "https://github.com/NeverSight/NeverD",
+      "text": "gmh5225 released NeverSight/NeverD v3389.0.1-nightly.20261226",
+      "at": "2026-12-26T14:16:29+00:00",
+      "external_id": "event:24959653176",
+      "url": "https://github.com/NeverSight/NeverD/releases/tag/v3389.0.1-nightly.20261226",
+      "content": "gmh5225 released NeverSight/NeverD v3389.0.1-nightly.20261226",
+      "author": "gmh5225",
+      "author_name": "gmh5225",
+      "author_url": "https://github.com/gmh5225",
+      "published_at": "2026-12-26T14:16:29+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gmh5225",
+        "https://github.com/NeverSight/NeverD",
+        "https://github.com/NeverSight/NeverD/releases/tag/v3389.0.1-nightly.20261226"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gmh5225",
+          "url": "https://github.com/gmh5225"
+        },
+        "repo": {
+          "full_name": "NeverSight/NeverD",
+          "url": "https://github.com/NeverSight/NeverD"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24958495539",
+      "who": "Rvn0xsy",
+      "who_url": "https://github.com/Rvn0xsy",
+      "action": "star",
+      "target": "jdx/mise",
+      "target_url": "https://github.com/jdx/mise",
+      "text": "Rvn0xsy starred jdx/mise",
+      "at": "2026-12-26T14:00:28+00:00",
+      "external_id": "event:24958495539",
+      "url": "https://github.com/jdx/mise",
+      "content": "Rvn0xsy starred jdx/mise",
+      "author": "Rvn0xsy",
+      "author_name": "Rvn0xsy",
+      "author_url": "https://github.com/Rvn0xsy",
+      "published_at": "2026-12-26T14:00:28+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Rvn0xsy",
+        "https://github.com/jdx/mise"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Rvn0xsy",
+          "url": "https://github.com/Rvn0xsy"
+        },
+        "repo": {
+          "full_name": "jdx/mise",
+          "url": "https://github.com/jdx/mise"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24953970671",
+      "who": "Mx-Iris",
+      "who_url": "https://github.com/Mx-Iris",
+      "action": "star",
+      "target": "zheltukheen/lanfi",
+      "target_url": "https://github.com/zheltukheen/lanfi",
+      "text": "Mx-Iris starred zheltukheen/lanfi",
+      "at": "2026-12-26T12:55:46+00:00",
+      "external_id": "event:24953970671",
+      "url": "https://github.com/zheltukheen/lanfi",
+      "content": "Mx-Iris starred zheltukheen/lanfi",
+      "author": "Mx-Iris",
+      "author_name": "Mx-Iris",
+      "author_url": "https://github.com/Mx-Iris",
+      "published_at": "2026-12-26T12:55:46+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Mx-Iris",
+        "https://github.com/zheltukheen/lanfi"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Mx-Iris",
+          "url": "https://github.com/Mx-Iris"
+        },
+        "repo": {
+          "full_name": "zheltukheen/lanfi",
+          "url": "https://github.com/zheltukheen/lanfi"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24952183661",
+      "who": "Mx-Iris",
+      "who_url": "https://github.com/Mx-Iris",
+      "action": "release",
+      "target": "AppKitSupportProgram/AppKitPlus-Release",
+      "target_url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release",
+      "text": "Mx-Iris released AppKitSupportProgram/AppKitPlus-Release 0.34.0",
+      "at": "2026-12-26T12:29:55+00:00",
+      "external_id": "event:24952183661",
+      "url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release/releases/tag/0.34.0",
+      "content": "Mx-Iris released AppKitSupportProgram/AppKitPlus-Release 0.34.0",
+      "author": "Mx-Iris",
+      "author_name": "Mx-Iris",
+      "author_url": "https://github.com/Mx-Iris",
+      "published_at": "2026-12-26T12:29:55+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Mx-Iris",
+        "https://github.com/AppKitSupportProgram/AppKitPlus-Release",
+        "https://github.com/AppKitSupportProgram/AppKitPlus-Release/releases/tag/0.34.0"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Mx-Iris",
+          "url": "https://github.com/Mx-Iris"
+        },
+        "repo": {
+          "full_name": "AppKitSupportProgram/AppKitPlus-Release",
+          "url": "https://github.com/AppKitSupportProgram/AppKitPlus-Release"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24946594320",
+      "who": "odzhan",
+      "who_url": "https://github.com/odzhan",
+      "action": "star",
+      "target": "x86byte/ent8",
+      "target_url": "https://github.com/x86byte/ent8",
+      "text": "odzhan starred x86byte/ent8",
+      "at": "2026-12-26T11:06:19+00:00",
+      "external_id": "event:24946594320",
+      "url": "https://github.com/x86byte/ent8",
+      "content": "odzhan starred x86byte/ent8",
+      "author": "odzhan",
+      "author_name": "odzhan",
+      "author_url": "https://github.com/odzhan",
+      "published_at": "2026-12-26T11:06:19+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/odzhan",
+        "https://github.com/x86byte/ent8"
+      ],
+      "refs": {
+        "actor": {
+          "login": "odzhan",
+          "url": "https://github.com/odzhan"
+        },
+        "repo": {
+          "full_name": "x86byte/ent8",
+          "url": "https://github.com/x86byte/ent8"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24942342884",
+      "who": "phith0n",
+      "who_url": "https://github.com/phith0n",
+      "action": "star",
+      "target": "DEEIX-AI/Winc",
+      "target_url": "https://github.com/DEEIX-AI/Winc",
+      "text": "phith0n starred DEEIX-AI/Winc",
+      "at": "2026-12-26T10:01:40+00:00",
+      "external_id": "event:24942342884",
+      "url": "https://github.com/DEEIX-AI/Winc",
+      "content": "phith0n starred DEEIX-AI/Winc",
+      "author": "phith0n",
+      "author_name": "phith0n",
+      "author_url": "https://github.com/phith0n",
+      "published_at": "2026-12-26T10:01:40+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/phith0n",
+        "https://github.com/DEEIX-AI/Winc"
+      ],
+      "refs": {
+        "actor": {
+          "login": "phith0n",
+          "url": "https://github.com/phith0n"
+        },
+        "repo": {
+          "full_name": "DEEIX-AI/Winc",
+          "url": "https://github.com/DEEIX-AI/Winc"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24941348240",
+      "who": "gentilkiwi",
+      "who_url": "https://github.com/gentilkiwi",
+      "action": "fork",
+      "target": "gentilkiwi/pico-sdk-tools",
+      "target_url": "https://github.com/gentilkiwi/pico-sdk-tools",
+      "text": "gentilkiwi forked raspberrypi/pico-sdk-tools → gentilkiwi/pico-sdk-tools",
+      "at": "2026-12-26T09:46:11+00:00",
+      "external_id": "event:24941348240",
+      "url": "https://github.com/gentilkiwi/pico-sdk-tools",
+      "content": "gentilkiwi forked raspberrypi/pico-sdk-tools → gentilkiwi/pico-sdk-tools",
+      "author": "gentilkiwi",
+      "author_name": "gentilkiwi",
+      "author_url": "https://github.com/gentilkiwi",
+      "published_at": "2026-12-26T09:46:11+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gentilkiwi",
+        "https://github.com/raspberrypi/pico-sdk-tools",
+        "https://github.com/gentilkiwi/pico-sdk-tools"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gentilkiwi",
+          "url": "https://github.com/gentilkiwi"
+        },
+        "repo": {
+          "full_name": "raspberrypi/pico-sdk-tools",
+          "url": "https://github.com/raspberrypi/pico-sdk-tools"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gentilkiwi/pico-sdk-tools",
+          "url": "https://github.com/gentilkiwi/pico-sdk-tools"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24936800137",
+      "who": "gentilkiwi",
+      "who_url": "https://github.com/gentilkiwi",
+      "action": "fork",
+      "target": "gentilkiwi/gcc",
+      "target_url": "https://github.com/gentilkiwi/gcc",
+      "text": "gentilkiwi forked Wren6991/gcc → gentilkiwi/gcc",
+      "at": "2026-12-26T08:35:28+00:00",
+      "external_id": "event:24936800137",
+      "url": "https://github.com/gentilkiwi/gcc",
+      "content": "gentilkiwi forked Wren6991/gcc → gentilkiwi/gcc",
+      "author": "gentilkiwi",
+      "author_name": "gentilkiwi",
+      "author_url": "https://github.com/gentilkiwi",
+      "published_at": "2026-12-26T08:35:28+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gentilkiwi",
+        "https://github.com/Wren6991/gcc",
+        "https://github.com/gentilkiwi/gcc"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gentilkiwi",
+          "url": "https://github.com/gentilkiwi"
+        },
+        "repo": {
+          "full_name": "Wren6991/gcc",
+          "url": "https://github.com/Wren6991/gcc"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gentilkiwi/gcc",
+          "url": "https://github.com/gentilkiwi/gcc"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24936215832",
+      "who": "Mx-Iris",
+      "who_url": "https://github.com/Mx-Iris",
+      "action": "star",
+      "target": "nfzerox/LaunchpadRevived",
+      "target_url": "https://github.com/nfzerox/LaunchpadRevived",
+      "text": "Mx-Iris starred nfzerox/LaunchpadRevived",
+      "at": "2026-12-26T08:26:16+00:00",
+      "external_id": "event:24936215832",
+      "url": "https://github.com/nfzerox/LaunchpadRevived",
+      "content": "Mx-Iris starred nfzerox/LaunchpadRevived",
+      "author": "Mx-Iris",
+      "author_name": "Mx-Iris",
+      "author_url": "https://github.com/Mx-Iris",
+      "published_at": "2026-12-26T08:26:16+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Mx-Iris",
+        "https://github.com/nfzerox/LaunchpadRevived"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Mx-Iris",
+          "url": "https://github.com/Mx-Iris"
+        },
+        "repo": {
+          "full_name": "nfzerox/LaunchpadRevived",
+          "url": "https://github.com/nfzerox/LaunchpadRevived"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24926445398",
+      "who": "FemaleGhost",
+      "who_url": "https://github.com/FemaleGhost",
+      "action": "fork",
+      "target": "FemaleGhost/ent8",
+      "target_url": "https://github.com/FemaleGhost/ent8",
+      "text": "FemaleGhost forked x86byte/ent8 → FemaleGhost/ent8",
+      "at": "2026-12-26T05:47:22+00:00",
+      "external_id": "event:24926445398",
+      "url": "https://github.com/FemaleGhost/ent8",
+      "content": "FemaleGhost forked x86byte/ent8 → FemaleGhost/ent8",
+      "author": "FemaleGhost",
+      "author_name": "FemaleGhost",
+      "author_url": "https://github.com/FemaleGhost",
+      "published_at": "2026-12-26T05:47:22+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/FemaleGhost",
+        "https://github.com/x86byte/ent8",
+        "https://github.com/FemaleGhost/ent8"
+      ],
+      "refs": {
+        "actor": {
+          "login": "FemaleGhost",
+          "url": "https://github.com/FemaleGhost"
+        },
+        "repo": {
+          "full_name": "x86byte/ent8",
+          "url": "https://github.com/x86byte/ent8"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "FemaleGhost/ent8",
+          "url": "https://github.com/FemaleGhost/ent8"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:24919413176",
+      "who": "ryan-weil",
+      "who_url": "https://github.com/ryan-weil",
+      "action": "star",
+      "target": "x86rc/unthemidator",
+      "target_url": "https://github.com/x86rc/unthemidator",
+      "text": "ryan-weil starred x86rc/unthemidator",
+      "at": "2026-12-26T03:51:35+00:00",
+      "external_id": "event:24919413176",
+      "url": "https://github.com/x86rc/unthemidator",
+      "content": "ryan-weil starred x86rc/unthemidator",
+      "author": "ryan-weil",
+      "author_name": "ryan-weil",
+      "author_url": "https://github.com/ryan-weil",
+      "published_at": "2026-12-26T03:51:35+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/ryan-weil",
+        "https://github.com/x86rc/unthemidator"
+      ],
+      "refs": {
+        "actor": {
+          "login": "ryan-weil",
+          "url": "https://github.com/ryan-weil"
+        },
+        "repo": {
+          "full_name": "x86rc/unthemidator",
+          "url": "https://github.com/x86rc/unthemidator"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
     {
       "id": "network:deepseek-ai/deepseek-harness:2026-12-26",
       "who": "",
@@ -42,7 +716,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-26T00:53:10+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -128,7 +802,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-26T00:46:12+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -151,7 +825,7 @@
       },
       "metrics": {
         "circle_count": null,
-        "trending": true,
+        "trending": false,
         "trending_front_page": false
       },
       "flags": {
@@ -183,10 +857,8 @@
         "inner_count": 0,
         "inner_actors": [],
         "in_circle": false,
-        "trending": true,
-        "languages": [
-          "c++"
-        ],
+        "trending": false,
+        "languages": [],
         "source": "received_feed"
       }
     },
@@ -206,7 +878,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-26T00:31:47+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -261,7 +933,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-26T00:19:30+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -316,7 +988,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-26T00:06:35+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -371,7 +1043,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-26T00:06:31+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -439,7 +1111,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T23:59:26+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -494,7 +1166,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-25T23:53:21+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -562,7 +1234,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-25T23:45:14+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -629,7 +1301,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T23:27:05+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -684,7 +1356,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-25T23:24:27+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -752,7 +1424,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-25T23:20:38+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -807,7 +1479,7 @@
       "author_name": "Cracked5pider",
       "author_url": "https://github.com/Cracked5pider",
       "published_at": "2026-12-25T22:51:38+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -861,7 +1533,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T22:35:59+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -916,7 +1588,7 @@
       "author_name": "Lakr233",
       "author_url": "https://github.com/Lakr233",
       "published_at": "2026-12-25T22:10:03+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -971,7 +1643,7 @@
       "author_name": "odzhan",
       "author_url": "https://github.com/odzhan",
       "published_at": "2026-12-25T22:06:48+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -1025,7 +1697,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T21:50:20+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1080,7 +1752,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-25T21:47:51+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -1150,7 +1822,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-25T21:47:27+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -1219,7 +1891,7 @@
       "author_name": "gentilkiwi",
       "author_url": "https://github.com/gentilkiwi",
       "published_at": "2026-12-25T21:44:38+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -1277,7 +1949,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T21:33:17+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1332,7 +2004,7 @@
       "author_name": "gentilkiwi",
       "author_url": "https://github.com/gentilkiwi",
       "published_at": "2026-12-25T21:24:22+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -1390,7 +2062,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T21:07:55+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1445,7 +2117,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T20:26:21+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1500,7 +2172,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T19:48:01+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1555,7 +2227,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T19:18:03+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1610,7 +2282,7 @@
       "author_name": "uknowsec",
       "author_url": "https://github.com/uknowsec",
       "published_at": "2026-12-25T18:41:32+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -1664,7 +2336,7 @@
       "author_name": "uknowsec",
       "author_url": "https://github.com/uknowsec",
       "published_at": "2026-12-25T18:27:15+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -1718,7 +2390,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T18:21:27+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1773,7 +2445,7 @@
       "author_name": "uknowsec",
       "author_url": "https://github.com/uknowsec",
       "published_at": "2026-12-25T18:08:21+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -1827,7 +2499,7 @@
       "author_name": "lsr00ter",
       "author_url": "https://github.com/lsr00ter",
       "published_at": "2026-12-25T17:52:41+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -1881,7 +2553,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-25T17:38:40+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -1939,7 +2611,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-25T17:33:46+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -1997,7 +2669,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-25T17:30:56+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -2055,7 +2727,7 @@
       "author_name": "gentilkiwi",
       "author_url": "https://github.com/gentilkiwi",
       "published_at": "2026-12-25T17:10:09+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -2113,7 +2785,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T17:05:48+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -2168,7 +2840,7 @@
       "author_name": "maxDcb",
       "author_url": "https://github.com/maxDcb",
       "published_at": "2026-12-25T16:51:24+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -2222,7 +2894,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-25T16:44:25+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:release"
       ],
@@ -2277,7 +2949,7 @@
       "author_name": "yj94",
       "author_url": "https://github.com/yj94",
       "published_at": "2026-12-25T16:42:04+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -2331,7 +3003,7 @@
       "author_name": "Cracked5pider",
       "author_url": "https://github.com/Cracked5pider",
       "published_at": "2026-12-25T16:38:37+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:star"
       ],
@@ -2385,7 +3057,7 @@
       "author_name": "FemaleGhost",
       "author_url": "https://github.com/FemaleGhost",
       "published_at": "2026-12-25T16:08:17+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -2443,7 +3115,7 @@
       "author_name": "FemaleGhost",
       "author_url": "https://github.com/FemaleGhost",
       "published_at": "2026-12-25T16:07:49+00:00",
-      "collected_at": "2026-12-26T01:00:52.138405+00:00",
+      "collected_at": "2026-12-27T00:26:09.001076+00:00",
       "tags": [
         "kind:fork"
       ],

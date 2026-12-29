@@ -6,37 +6,37 @@
   "utc_offset": "+08:00",
   "day_start": "2026-12-28T16:00:00+00:00",
   "day_end": "2026-12-29T16:00:00+00:00",
-  "status": "ongoing",
-  "partial": true,
+  "status": "provisional",
+  "partial": false,
   "complete": false,
   "revisable": true,
-  "completeness": "partial",
-  "collected_at": "2026-12-29T03:31:14.057557+00:00",
-  "built_at": "2026-12-29T03:32:55.730189+00:00",
+  "completeness": "not_guaranteed",
+  "collected_at": "2026-12-29T23:30:21.602087+00:00",
+  "built_at": "2026-12-29T23:31:59.882807+00:00",
   "collect_window": {
     "start": "2026-12-28T16:31:25+00:00",
-    "end": "2026-12-29T03:30:32+00:00",
-    "hours": 10
+    "end": "2026-12-29T15:58:23+00:00",
+    "hours": 23
   },
   "collect_window_semantics": "item_timestamps",
   "producer": {
     "name": "sentinel-gh",
     "version": "0.1.0",
-    "run_id": "52441544661",
-    "commit": "3137185"
+    "run_id": "52637171197",
+    "commit": "b63217a"
   },
   "stats": {
-    "total": 22,
+    "total": 46,
     "by_kind": {
       "network_hot": 9,
-      "follow": 1,
-      "star": 2,
-      "fork": 5,
-      "release": 5
+      "star": 12,
+      "fork": 12,
+      "release": 12,
+      "follow": 1
     },
     "failed_lists": [],
     "followee_count": 185,
-    "push_events_excluded": 58
+    "push_events_excluded": 165
   },
   "items": [
     {
@@ -46,16 +46,16 @@
       "action": "network_hot",
       "target": "deepseek-ai/deepseek-harness",
       "target_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "text": "deepseek-ai/deepseek-harness — 圈外 109 人参与（fork×24, star×85）",
-      "at": "2026-12-29T03:30:32+00:00",
+      "text": "deepseek-ai/deepseek-harness — 圈外 122 人参与（fork×37, star×85）",
+      "at": "2026-12-29T15:58:23+00:00",
       "external_id": "network:deepseek-ai/deepseek-harness:2026-12-29",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "content": "deepseek-ai/deepseek-harness — 圈外 109 人参与（fork×24, star×85）",
+      "content": "deepseek-ai/deepseek-harness — 圈外 122 人参与（fork×37, star×85）",
       "author": "",
       "author_name": "",
       "author_url": "",
-      "published_at": "2026-12-29T03:30:32+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "published_at": "2026-12-29T15:58:23+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -89,12 +89,13 @@
         "is_aggregate": true
       },
       "network": {
-        "outer_count": 109,
+        "outer_count": 122,
         "outer_actors": [
           "876086405Git",
           "Andy-M75",
           "AssassinLin",
           "Autumn-leaves-myn",
+          "CottonDev1",
           "DataPlayerBy",
           "David8Idira",
           "Dpalbar1",
@@ -109,12 +110,11 @@
           "Jsecoding",
           "Kennethguerra3",
           "Luya1002",
-          "M-JYuan",
-          "MASON-SEA"
+          "M-JYuan"
         ],
         "outer_actors_truncated": true,
         "by_kind": {
-          "fork": 24,
+          "fork": 37,
           "star": 85
         },
         "inner_count": 0,
@@ -123,6 +123,1560 @@
         "trending": false,
         "languages": [],
         "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepEP:2026-12-29",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepEP",
+      "target_url": "https://github.com/deepseek-ai/DeepEP",
+      "text": "deepseek-ai/DeepEP — 圈外 3 人参与（fork×2, pr×1, star×1）",
+      "at": "2026-12-29T15:27:38+00:00",
+      "external_id": "network:deepseek-ai/DeepEP:2026-12-29",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "content": "deepseek-ai/DeepEP — 圈外 3 人参与（fork×2, pr×1, star×1）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-29T15:27:38+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepEP"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepEP",
+          "url": "https://github.com/deepseek-ai/DeepEP"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "daxiazhou",
+          "prefersung",
+          "zhanglinchen96"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 2,
+          "star": 1,
+          "pr": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25318586436",
+      "who": "MG1937",
+      "who_url": "https://github.com/MG1937",
+      "action": "star",
+      "target": "cirosantilli/linux-kernel-module-cheat",
+      "target_url": "https://github.com/cirosantilli/linux-kernel-module-cheat",
+      "text": "MG1937 starred cirosantilli/linux-kernel-module-cheat",
+      "at": "2026-12-29T14:51:24+00:00",
+      "external_id": "event:25318586436",
+      "url": "https://github.com/cirosantilli/linux-kernel-module-cheat",
+      "content": "MG1937 starred cirosantilli/linux-kernel-module-cheat",
+      "author": "MG1937",
+      "author_name": "MG1937",
+      "author_url": "https://github.com/MG1937",
+      "published_at": "2026-12-29T14:51:24+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/MG1937",
+        "https://github.com/cirosantilli/linux-kernel-module-cheat"
+      ],
+      "refs": {
+        "actor": {
+          "login": "MG1937",
+          "url": "https://github.com/MG1937"
+        },
+        "repo": {
+          "full_name": "cirosantilli/linux-kernel-module-cheat",
+          "url": "https://github.com/cirosantilli/linux-kernel-module-cheat"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25318258931",
+      "who": "gmh5225",
+      "who_url": "https://github.com/gmh5225",
+      "action": "fork",
+      "target": "gmh5225/NemoFlash",
+      "target_url": "https://github.com/gmh5225/NemoFlash",
+      "text": "gmh5225 forked Lucid-Computing/NemoFlash → gmh5225/NemoFlash",
+      "at": "2026-12-29T14:48:29+00:00",
+      "external_id": "event:25318258931",
+      "url": "https://github.com/gmh5225/NemoFlash",
+      "content": "gmh5225 forked Lucid-Computing/NemoFlash → gmh5225/NemoFlash",
+      "author": "gmh5225",
+      "author_name": "gmh5225",
+      "author_url": "https://github.com/gmh5225",
+      "published_at": "2026-12-29T14:48:29+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gmh5225",
+        "https://github.com/Lucid-Computing/NemoFlash",
+        "https://github.com/gmh5225/NemoFlash"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gmh5225",
+          "url": "https://github.com/gmh5225"
+        },
+        "repo": {
+          "full_name": "Lucid-Computing/NemoFlash",
+          "url": "https://github.com/Lucid-Computing/NemoFlash"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gmh5225/NemoFlash",
+          "url": "https://github.com/gmh5225/NemoFlash"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepInfer:2026-12-29",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepInfer",
+      "target_url": "https://github.com/deepseek-ai/DeepInfer",
+      "text": "deepseek-ai/DeepInfer — 圈外 4 人参与（pr×2, star×2）",
+      "at": "2026-12-29T14:38:15+00:00",
+      "external_id": "network:deepseek-ai/DeepInfer:2026-12-29",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "content": "deepseek-ai/DeepInfer — 圈外 4 人参与（pr×2, star×2）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-29T14:38:15+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepInfer"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepInfer",
+          "url": "https://github.com/deepseek-ai/DeepInfer"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 4,
+        "outer_actors": [
+          "jackgogo360",
+          "lddlww",
+          "nuskey8",
+          "zabr1314"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "pr": 2,
+          "star": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25316897675",
+      "who": "Lakr233",
+      "who_url": "https://github.com/Lakr233",
+      "action": "star",
+      "target": "NarYuki/Droidmony",
+      "target_url": "https://github.com/NarYuki/Droidmony",
+      "text": "Lakr233 starred NarYuki/Droidmony",
+      "at": "2026-12-29T14:36:56+00:00",
+      "external_id": "event:25316897675",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "content": "Lakr233 starred NarYuki/Droidmony",
+      "author": "Lakr233",
+      "author_name": "Lakr233",
+      "author_url": "https://github.com/Lakr233",
+      "published_at": "2026-12-29T14:36:56+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Lakr233",
+        "https://github.com/NarYuki/Droidmony"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Lakr233",
+          "url": "https://github.com/Lakr233"
+        },
+        "repo": {
+          "full_name": "NarYuki/Droidmony",
+          "url": "https://github.com/NarYuki/Droidmony"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25314395608",
+      "who": "gentilkiwi",
+      "who_url": "https://github.com/gentilkiwi",
+      "action": "fork",
+      "target": "gentilkiwi/libusb",
+      "target_url": "https://github.com/gentilkiwi/libusb",
+      "text": "gentilkiwi forked libusb/libusb → gentilkiwi/libusb",
+      "at": "2026-12-29T14:15:28+00:00",
+      "external_id": "event:25314395608",
+      "url": "https://github.com/gentilkiwi/libusb",
+      "content": "gentilkiwi forked libusb/libusb → gentilkiwi/libusb",
+      "author": "gentilkiwi",
+      "author_name": "gentilkiwi",
+      "author_url": "https://github.com/gentilkiwi",
+      "published_at": "2026-12-29T14:15:28+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gentilkiwi",
+        "https://github.com/libusb/libusb",
+        "https://github.com/gentilkiwi/libusb"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gentilkiwi",
+          "url": "https://github.com/gentilkiwi"
+        },
+        "repo": {
+          "full_name": "libusb/libusb",
+          "url": "https://github.com/libusb/libusb"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gentilkiwi/libusb",
+          "url": "https://github.com/gentilkiwi/libusb"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "network:deepseek-ai/3FS:2026-12-29",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/3FS",
+      "target_url": "https://github.com/deepseek-ai/3FS",
+      "text": "deepseek-ai/3FS — 圈外 15 人参与（fork×2, issue×2, pr×9, star×11）",
+      "at": "2026-12-29T14:13:49+00:00",
+      "external_id": "network:deepseek-ai/3FS:2026-12-29",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "content": "deepseek-ai/3FS — 圈外 15 人参与（fork×2, issue×2, pr×9, star×11）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-29T14:13:49+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/3FS"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 15,
+        "outer_actors": [
+          "0mar1tani-sys",
+          "Corb-SR",
+          "Gality369",
+          "KevinSu27",
+          "cschanhniem",
+          "eliird",
+          "lcentauri",
+          "misaka-0x0d",
+          "mr-codastic",
+          "qq523188109",
+          "rock824",
+          "silenceper",
+          "suryastef",
+          "tobeler",
+          "zhuxiang"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 2,
+          "pr": 9,
+          "star": 11,
+          "issue": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25312883475",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v11.22",
+      "at": "2026-12-29T14:02:29+00:00",
+      "external_id": "event:25312883475",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.22",
+      "content": "yetone released yetone/alma-releases android-v11.22",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-29T14:02:29+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v11.22"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": true,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25304868585",
+      "who": "Cracked5pider",
+      "who_url": "https://github.com/Cracked5pider",
+      "action": "star",
+      "target": "joedzado/sceptre",
+      "target_url": "https://github.com/joedzado/sceptre",
+      "text": "Cracked5pider starred joedzado/sceptre",
+      "at": "2026-12-29T12:49:52+00:00",
+      "external_id": "event:25304868585",
+      "url": "https://github.com/joedzado/sceptre",
+      "content": "Cracked5pider starred joedzado/sceptre",
+      "author": "Cracked5pider",
+      "author_name": "Cracked5pider",
+      "author_url": "https://github.com/Cracked5pider",
+      "published_at": "2026-12-29T12:49:52+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Cracked5pider",
+        "https://github.com/joedzado/sceptre"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Cracked5pider",
+          "url": "https://github.com/Cracked5pider"
+        },
+        "repo": {
+          "full_name": "joedzado/sceptre",
+          "url": "https://github.com/joedzado/sceptre"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25303777433",
+      "who": "Lakr233",
+      "who_url": "https://github.com/Lakr233",
+      "action": "release",
+      "target": "Lakr233/FlowDown",
+      "target_url": "https://github.com/Lakr233/FlowDown",
+      "text": "Lakr233 released Lakr233/FlowDown 6.0.7",
+      "at": "2026-12-29T12:39:32+00:00",
+      "external_id": "event:25303777433",
+      "url": "https://github.com/Lakr233/FlowDown/releases/tag/6.0.7",
+      "content": "Lakr233 released Lakr233/FlowDown 6.0.7",
+      "author": "Lakr233",
+      "author_name": "Lakr233",
+      "author_url": "https://github.com/Lakr233",
+      "published_at": "2026-12-29T12:39:32+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Lakr233",
+        "https://github.com/Lakr233/FlowDown",
+        "https://github.com/Lakr233/FlowDown/releases/tag/6.0.7"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Lakr233",
+          "url": "https://github.com/Lakr233"
+        },
+        "repo": {
+          "full_name": "Lakr233/FlowDown",
+          "url": "https://github.com/Lakr233/FlowDown"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25301336741",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v11.21",
+      "at": "2026-12-29T12:16:08+00:00",
+      "external_id": "event:25301336741",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.21",
+      "content": "yetone released yetone/alma-releases android-v11.21",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-29T12:16:08+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v11.21"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": true,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25298800377",
+      "who": "Cracked5pider",
+      "who_url": "https://github.com/Cracked5pider",
+      "action": "star",
+      "target": "dstadulis/morris_worm_source_code_release",
+      "target_url": "https://github.com/dstadulis/morris_worm_source_code_release",
+      "text": "Cracked5pider starred dstadulis/morris_worm_source_code_release",
+      "at": "2026-12-29T11:51:26+00:00",
+      "external_id": "event:25298800377",
+      "url": "https://github.com/dstadulis/morris_worm_source_code_release",
+      "content": "Cracked5pider starred dstadulis/morris_worm_source_code_release",
+      "author": "Cracked5pider",
+      "author_name": "Cracked5pider",
+      "author_url": "https://github.com/Cracked5pider",
+      "published_at": "2026-12-29T11:51:26+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Cracked5pider",
+        "https://github.com/dstadulis/morris_worm_source_code_release"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Cracked5pider",
+          "url": "https://github.com/Cracked5pider"
+        },
+        "repo": {
+          "full_name": "dstadulis/morris_worm_source_code_release",
+          "url": "https://github.com/dstadulis/morris_worm_source_code_release"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25291877580",
+      "who": "gmh5225",
+      "who_url": "https://github.com/gmh5225",
+      "action": "fork",
+      "target": "gmh5225/msgboard",
+      "target_url": "https://github.com/gmh5225/msgboard",
+      "text": "gmh5225 forked huggingface/msgboard → gmh5225/msgboard",
+      "at": "2026-12-29T10:42:44+00:00",
+      "external_id": "event:25291877580",
+      "url": "https://github.com/gmh5225/msgboard",
+      "content": "gmh5225 forked huggingface/msgboard → gmh5225/msgboard",
+      "author": "gmh5225",
+      "author_name": "gmh5225",
+      "author_url": "https://github.com/gmh5225",
+      "published_at": "2026-12-29T10:42:44+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gmh5225",
+        "https://github.com/huggingface/msgboard",
+        "https://github.com/gmh5225/msgboard"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gmh5225",
+          "url": "https://github.com/gmh5225"
+        },
+        "repo": {
+          "full_name": "huggingface/msgboard",
+          "url": "https://github.com/huggingface/msgboard"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gmh5225/msgboard",
+          "url": "https://github.com/gmh5225/msgboard"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25291860187",
+      "who": "gmh5225",
+      "who_url": "https://github.com/gmh5225",
+      "action": "star",
+      "target": "huggingface/msgboard",
+      "target_url": "https://github.com/huggingface/msgboard",
+      "text": "gmh5225 starred huggingface/msgboard",
+      "at": "2026-12-29T10:42:36+00:00",
+      "external_id": "event:25291860187",
+      "url": "https://github.com/huggingface/msgboard",
+      "content": "gmh5225 starred huggingface/msgboard",
+      "author": "gmh5225",
+      "author_name": "gmh5225",
+      "author_url": "https://github.com/gmh5225",
+      "published_at": "2026-12-29T10:42:36+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gmh5225",
+        "https://github.com/huggingface/msgboard"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gmh5225",
+          "url": "https://github.com/gmh5225"
+        },
+        "repo": {
+          "full_name": "huggingface/msgboard",
+          "url": "https://github.com/huggingface/msgboard"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25289162667",
+      "who": "gmh5225",
+      "who_url": "https://github.com/gmh5225",
+      "action": "fork",
+      "target": "gmh5225/tailguard",
+      "target_url": "https://github.com/gmh5225/tailguard",
+      "text": "gmh5225 forked JosTheDude/tailguard → gmh5225/tailguard",
+      "at": "2026-12-29T10:16:07+00:00",
+      "external_id": "event:25289162667",
+      "url": "https://github.com/gmh5225/tailguard",
+      "content": "gmh5225 forked JosTheDude/tailguard → gmh5225/tailguard",
+      "author": "gmh5225",
+      "author_name": "gmh5225",
+      "author_url": "https://github.com/gmh5225",
+      "published_at": "2026-12-29T10:16:07+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gmh5225",
+        "https://github.com/JosTheDude/tailguard",
+        "https://github.com/gmh5225/tailguard"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gmh5225",
+          "url": "https://github.com/gmh5225"
+        },
+        "repo": {
+          "full_name": "JosTheDude/tailguard",
+          "url": "https://github.com/JosTheDude/tailguard"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gmh5225/tailguard",
+          "url": "https://github.com/gmh5225/tailguard"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25289045381",
+      "who": "gentilkiwi",
+      "who_url": "https://github.com/gentilkiwi",
+      "action": "fork",
+      "target": "gentilkiwi/proxmark3",
+      "target_url": "https://github.com/gentilkiwi/proxmark3",
+      "text": "gentilkiwi forked RfidResearchGroup/proxmark3 → gentilkiwi/proxmark3",
+      "at": "2026-12-29T10:14:59+00:00",
+      "external_id": "event:25289045381",
+      "url": "https://github.com/gentilkiwi/proxmark3",
+      "content": "gentilkiwi forked RfidResearchGroup/proxmark3 → gentilkiwi/proxmark3",
+      "author": "gentilkiwi",
+      "author_name": "gentilkiwi",
+      "author_url": "https://github.com/gentilkiwi",
+      "published_at": "2026-12-29T10:14:59+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/gentilkiwi",
+        "https://github.com/RfidResearchGroup/proxmark3",
+        "https://github.com/gentilkiwi/proxmark3"
+      ],
+      "refs": {
+        "actor": {
+          "login": "gentilkiwi",
+          "url": "https://github.com/gentilkiwi"
+        },
+        "repo": {
+          "full_name": "RfidResearchGroup/proxmark3",
+          "url": "https://github.com/RfidResearchGroup/proxmark3"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "gentilkiwi/proxmark3",
+          "url": "https://github.com/gentilkiwi/proxmark3"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25283242554",
+      "who": "Lakr233",
+      "who_url": "https://github.com/Lakr233",
+      "action": "release",
+      "target": "Lakr233/vphone-cli",
+      "target_url": "https://github.com/Lakr233/vphone-cli",
+      "text": "Lakr233 released Lakr233/vphone-cli 3.5.1",
+      "at": "2026-12-29T09:17:54+00:00",
+      "external_id": "event:25283242554",
+      "url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.5.1",
+      "content": "Lakr233 released Lakr233/vphone-cli 3.5.1",
+      "author": "Lakr233",
+      "author_name": "Lakr233",
+      "author_url": "https://github.com/Lakr233",
+      "published_at": "2026-12-29T09:17:54+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Lakr233",
+        "https://github.com/Lakr233/vphone-cli",
+        "https://github.com/Lakr233/vphone-cli/releases/tag/3.5.1"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Lakr233",
+          "url": "https://github.com/Lakr233"
+        },
+        "repo": {
+          "full_name": "Lakr233/vphone-cli",
+          "url": "https://github.com/Lakr233/vphone-cli"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25276684475",
+      "who": "Rvn0xsy",
+      "who_url": "https://github.com/Rvn0xsy",
+      "action": "star",
+      "target": "abedelez/assemblium",
+      "target_url": "https://github.com/abedelez/assemblium",
+      "text": "Rvn0xsy starred abedelez/assemblium",
+      "at": "2026-12-29T08:10:34+00:00",
+      "external_id": "event:25276684475",
+      "url": "https://github.com/abedelez/assemblium",
+      "content": "Rvn0xsy starred abedelez/assemblium",
+      "author": "Rvn0xsy",
+      "author_name": "Rvn0xsy",
+      "author_url": "https://github.com/Rvn0xsy",
+      "published_at": "2026-12-29T08:10:34+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Rvn0xsy",
+        "https://github.com/abedelez/assemblium"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Rvn0xsy",
+          "url": "https://github.com/Rvn0xsy"
+        },
+        "repo": {
+          "full_name": "abedelez/assemblium",
+          "url": "https://github.com/abedelez/assemblium"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25273795746",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v11.20",
+      "at": "2026-12-29T07:39:13+00:00",
+      "external_id": "event:25273795746",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.20",
+      "content": "yetone released yetone/alma-releases android-v11.20",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-29T07:39:13+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v11.20"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": true,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25273357572",
+      "who": "badboycxcc",
+      "who_url": "https://github.com/badboycxcc",
+      "action": "fork",
+      "target": "badboycxcc/vshell1",
+      "target_url": "https://github.com/badboycxcc/vshell1",
+      "text": "badboycxcc forked xiaoliuhua2/vshell → badboycxcc/vshell1",
+      "at": "2026-12-29T07:34:19+00:00",
+      "external_id": "event:25273357572",
+      "url": "https://github.com/badboycxcc/vshell1",
+      "content": "badboycxcc forked xiaoliuhua2/vshell → badboycxcc/vshell1",
+      "author": "badboycxcc",
+      "author_name": "badboycxcc",
+      "author_url": "https://github.com/badboycxcc",
+      "published_at": "2026-12-29T07:34:19+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/badboycxcc",
+        "https://github.com/xiaoliuhua2/vshell",
+        "https://github.com/badboycxcc/vshell1"
+      ],
+      "refs": {
+        "actor": {
+          "login": "badboycxcc",
+          "url": "https://github.com/badboycxcc"
+        },
+        "repo": {
+          "full_name": "xiaoliuhua2/vshell",
+          "url": "https://github.com/xiaoliuhua2/vshell"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "badboycxcc/vshell1",
+          "url": "https://github.com/badboycxcc/vshell1"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25273338930",
+      "who": "badboycxcc",
+      "who_url": "https://github.com/badboycxcc",
+      "action": "star",
+      "target": "xiaoliuhua2/vshell",
+      "target_url": "https://github.com/xiaoliuhua2/vshell",
+      "text": "badboycxcc starred xiaoliuhua2/vshell",
+      "at": "2026-12-29T07:34:09+00:00",
+      "external_id": "event:25273338930",
+      "url": "https://github.com/xiaoliuhua2/vshell",
+      "content": "badboycxcc starred xiaoliuhua2/vshell",
+      "author": "badboycxcc",
+      "author_name": "badboycxcc",
+      "author_url": "https://github.com/badboycxcc",
+      "published_at": "2026-12-29T07:34:09+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/badboycxcc",
+        "https://github.com/xiaoliuhua2/vshell"
+      ],
+      "refs": {
+        "actor": {
+          "login": "badboycxcc",
+          "url": "https://github.com/badboycxcc"
+        },
+        "repo": {
+          "full_name": "xiaoliuhua2/vshell",
+          "url": "https://github.com/xiaoliuhua2/vshell"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25270694497",
+      "who": "shmilylty",
+      "who_url": "https://github.com/shmilylty",
+      "action": "star",
+      "target": "AntiFox-AI/antifox",
+      "target_url": "https://github.com/AntiFox-AI/antifox",
+      "text": "shmilylty starred AntiFox-AI/antifox",
+      "at": "2026-12-29T07:04:44+00:00",
+      "external_id": "event:25270694497",
+      "url": "https://github.com/AntiFox-AI/antifox",
+      "content": "shmilylty starred AntiFox-AI/antifox",
+      "author": "shmilylty",
+      "author_name": "shmilylty",
+      "author_url": "https://github.com/shmilylty",
+      "published_at": "2026-12-29T07:04:44+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/shmilylty",
+        "https://github.com/AntiFox-AI/antifox"
+      ],
+      "refs": {
+        "actor": {
+          "login": "shmilylty",
+          "url": "https://github.com/shmilylty"
+        },
+        "repo": {
+          "full_name": "AntiFox-AI/antifox",
+          "url": "https://github.com/AntiFox-AI/antifox"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25268712852",
+      "who": "Y4er",
+      "who_url": "https://github.com/Y4er",
+      "action": "fork",
+      "target": "Y4er/nodewarden",
+      "target_url": "https://github.com/Y4er/nodewarden",
+      "text": "Y4er forked shuaiplus/nodewarden → Y4er/nodewarden",
+      "at": "2026-12-29T06:41:26+00:00",
+      "external_id": "event:25268712852",
+      "url": "https://github.com/Y4er/nodewarden",
+      "content": "Y4er forked shuaiplus/nodewarden → Y4er/nodewarden",
+      "author": "Y4er",
+      "author_name": "Y4er",
+      "author_url": "https://github.com/Y4er",
+      "published_at": "2026-12-29T06:41:26+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:fork"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Y4er",
+        "https://github.com/shuaiplus/nodewarden",
+        "https://github.com/Y4er/nodewarden"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Y4er",
+          "url": "https://github.com/Y4er"
+        },
+        "repo": {
+          "full_name": "shuaiplus/nodewarden",
+          "url": "https://github.com/shuaiplus/nodewarden"
+        },
+        "target_user": null,
+        "forkee": {
+          "full_name": "Y4er/nodewarden",
+          "url": "https://github.com/Y4er/nodewarden"
+        }
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "fork",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25268154320",
+      "who": "shmilylty",
+      "who_url": "https://github.com/shmilylty",
+      "action": "star",
+      "target": "Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
+      "target_url": "https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
+      "text": "shmilylty starred Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
+      "at": "2026-12-29T06:34:47+00:00",
+      "external_id": "event:25268154320",
+      "url": "https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
+      "content": "shmilylty starred Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
+      "author": "shmilylty",
+      "author_name": "shmilylty",
+      "author_url": "https://github.com/shmilylty",
+      "published_at": "2026-12-29T06:34:47+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/shmilylty",
+        "https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape"
+      ],
+      "refs": {
+        "actor": {
+          "login": "shmilylty",
+          "url": "https://github.com/shmilylty"
+        },
+        "repo": {
+          "full_name": "Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
+          "url": "https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25266947382",
+      "who": "niudaii",
+      "who_url": "https://github.com/niudaii",
+      "action": "star",
+      "target": "storytold/craft-anything",
+      "target_url": "https://github.com/storytold/craft-anything",
+      "text": "niudaii starred storytold/craft-anything",
+      "at": "2026-12-29T06:20:22+00:00",
+      "external_id": "event:25266947382",
+      "url": "https://github.com/storytold/craft-anything",
+      "content": "niudaii starred storytold/craft-anything",
+      "author": "niudaii",
+      "author_name": "niudaii",
+      "author_url": "https://github.com/niudaii",
+      "published_at": "2026-12-29T06:20:22+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/niudaii",
+        "https://github.com/storytold/craft-anything"
+      ],
+      "refs": {
+        "actor": {
+          "login": "niudaii",
+          "url": "https://github.com/niudaii"
+        },
+        "repo": {
+          "full_name": "storytold/craft-anything",
+          "url": "https://github.com/storytold/craft-anything"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25265302880",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v11.19",
+      "at": "2026-12-29T06:00:36+00:00",
+      "external_id": "event:25265302880",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.19",
+      "content": "yetone released yetone/alma-releases android-v11.19",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-29T06:00:36+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v11.19"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": true,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25258453280",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v11.18",
+      "at": "2026-12-29T04:32:54+00:00",
+      "external_id": "event:25258453280",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.18",
+      "content": "yetone released yetone/alma-releases android-v11.18",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-29T04:32:54+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v11.18"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": true,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
       }
     },
     {
@@ -141,7 +1695,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-29T03:27:36+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -211,7 +1765,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-29T03:27:26+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -285,7 +1839,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-29T03:24:57+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -341,88 +1895,6 @@
       }
     },
     {
-      "id": "network:deepseek-ai/3FS:2026-12-29",
-      "who": "",
-      "who_url": "",
-      "action": "network_hot",
-      "target": "deepseek-ai/3FS",
-      "target_url": "https://github.com/deepseek-ai/3FS",
-      "text": "deepseek-ai/3FS — 圈外 14 人参与（fork×2, issue×1, pr×9, star×11）",
-      "at": "2026-12-29T03:23:34+00:00",
-      "external_id": "network:deepseek-ai/3FS:2026-12-29",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "content": "deepseek-ai/3FS — 圈外 14 人参与（fork×2, issue×1, pr×9, star×11）",
-      "author": "",
-      "author_name": "",
-      "author_url": "",
-      "published_at": "2026-12-29T03:23:34+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
-      "tags": [
-        "kind:network_hot"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://github.com/deepseek-ai/3FS"
-      ],
-      "refs": {
-        "actor": null,
-        "repo": {
-          "full_name": "deepseek-ai/3FS",
-          "url": "https://github.com/deepseek-ai/3FS"
-        },
-        "target_user": null,
-        "forkee": null
-      },
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "circle_count": null,
-        "trending": false,
-        "trending_front_page": false
-      },
-      "flags": {
-        "kind": "network_hot",
-        "time_precision": "exact",
-        "is_follow": false,
-        "is_repo_event": false,
-        "is_aggregate": true
-      },
-      "network": {
-        "outer_count": 14,
-        "outer_actors": [
-          "0mar1tani-sys",
-          "Corb-SR",
-          "Gality369",
-          "KevinSu27",
-          "cschanhniem",
-          "lcentauri",
-          "misaka-0x0d",
-          "mr-codastic",
-          "qq523188109",
-          "rock824",
-          "silenceper",
-          "suryastef",
-          "tobeler",
-          "zhuxiang"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "fork": 2,
-          "pr": 9,
-          "star": 11,
-          "issue": 1
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
       "id": "follow:ryan-weil:dawwinci:2026-12-29:followed",
       "who": "ryan-weil",
       "who_url": "https://github.com/ryan-weil",
@@ -438,7 +1910,7 @@
       "author_name": "ryan-weil",
       "author_url": "https://github.com/ryan-weil",
       "published_at": "2026-12-29T03:17:14+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:follow"
       ],
@@ -543,7 +2015,7 @@
       "author_name": "shmilylty",
       "author_url": "https://github.com/shmilylty",
       "published_at": "2026-12-29T03:12:58+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:star"
       ],
@@ -597,7 +2069,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-29T03:04:46+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -669,7 +2141,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-29T03:01:53+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -712,74 +2184,6 @@
       }
     },
     {
-      "id": "network:deepseek-ai/DeepEP:2026-12-29",
-      "who": "",
-      "who_url": "",
-      "action": "network_hot",
-      "target": "deepseek-ai/DeepEP",
-      "target_url": "https://github.com/deepseek-ai/DeepEP",
-      "text": "deepseek-ai/DeepEP — 圈外 2 人参与（fork×1, star×1）",
-      "at": "2026-12-29T02:58:45+00:00",
-      "external_id": "network:deepseek-ai/DeepEP:2026-12-29",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "content": "deepseek-ai/DeepEP — 圈外 2 人参与（fork×1, star×1）",
-      "author": "",
-      "author_name": "",
-      "author_url": "",
-      "published_at": "2026-12-29T02:58:45+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
-      "tags": [
-        "kind:network_hot"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://github.com/deepseek-ai/DeepEP"
-      ],
-      "refs": {
-        "actor": null,
-        "repo": {
-          "full_name": "deepseek-ai/DeepEP",
-          "url": "https://github.com/deepseek-ai/DeepEP"
-        },
-        "target_user": null,
-        "forkee": null
-      },
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "circle_count": null,
-        "trending": false,
-        "trending_front_page": false
-      },
-      "flags": {
-        "kind": "network_hot",
-        "time_precision": "exact",
-        "is_follow": false,
-        "is_repo_event": false,
-        "is_aggregate": true
-      },
-      "network": {
-        "outer_count": 2,
-        "outer_actors": [
-          "daxiazhou",
-          "zhanglinchen96"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "fork": 1,
-          "star": 1
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
       "id": "event:25250930179",
       "who": "gmh5225",
       "who_url": "https://github.com/gmh5225",
@@ -795,7 +2199,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-29T02:55:59+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -853,7 +2257,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-29T02:54:50+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -896,75 +2300,6 @@
       }
     },
     {
-      "id": "network:deepseek-ai/DeepInfer:2026-12-29",
-      "who": "",
-      "who_url": "",
-      "action": "network_hot",
-      "target": "deepseek-ai/DeepInfer",
-      "target_url": "https://github.com/deepseek-ai/DeepInfer",
-      "text": "deepseek-ai/DeepInfer — 圈外 3 人参与（pr×1, star×2）",
-      "at": "2026-12-29T02:31:18+00:00",
-      "external_id": "network:deepseek-ai/DeepInfer:2026-12-29",
-      "url": "https://github.com/deepseek-ai/DeepInfer",
-      "content": "deepseek-ai/DeepInfer — 圈外 3 人参与（pr×1, star×2）",
-      "author": "",
-      "author_name": "",
-      "author_url": "",
-      "published_at": "2026-12-29T02:31:18+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
-      "tags": [
-        "kind:network_hot"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://github.com/deepseek-ai/DeepInfer"
-      ],
-      "refs": {
-        "actor": null,
-        "repo": {
-          "full_name": "deepseek-ai/DeepInfer",
-          "url": "https://github.com/deepseek-ai/DeepInfer"
-        },
-        "target_user": null,
-        "forkee": null
-      },
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "circle_count": null,
-        "trending": false,
-        "trending_front_page": false
-      },
-      "flags": {
-        "kind": "network_hot",
-        "time_precision": "exact",
-        "is_follow": false,
-        "is_repo_event": false,
-        "is_aggregate": true
-      },
-      "network": {
-        "outer_count": 3,
-        "outer_actors": [
-          "jackgogo360",
-          "lddlww",
-          "nuskey8"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "pr": 1,
-          "star": 2
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
       "id": "event:25246600321",
       "who": "gmh5225",
       "who_url": "https://github.com/gmh5225",
@@ -980,7 +2315,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-29T02:01:30+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -1038,7 +2373,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-29T01:20:39+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -1105,7 +2440,7 @@
       "author_name": "mrfearless",
       "author_url": "https://github.com/mrfearless",
       "published_at": "2026-12-29T01:12:41+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:star"
       ],
@@ -1159,7 +2494,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-29T01:08:57+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1214,7 +2549,7 @@
       "author_name": "helviojunior",
       "author_url": "https://github.com/helviojunior",
       "published_at": "2026-12-29T00:23:19+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1269,7 +2604,7 @@
       "author_name": "zodiacon",
       "author_url": "https://github.com/zodiacon",
       "published_at": "2026-12-29T00:08:51+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1324,7 +2659,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-28T18:40:19+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:release"
       ],
@@ -1379,7 +2714,7 @@
       "author_name": "gmh5225",
       "author_url": "https://github.com/gmh5225",
       "published_at": "2026-12-28T16:48:45+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -1437,7 +2772,7 @@
       "author_name": "Lakr233",
       "author_url": "https://github.com/Lakr233",
       "published_at": "2026-12-28T16:31:25+00:00",
-      "collected_at": "2026-12-29T03:31:14.057557+00:00",
+      "collected_at": "2026-12-29T23:30:21.602087+00:00",
       "tags": [
         "kind:release"
       ],

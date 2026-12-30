@@ -11,34 +11,630 @@
   "complete": false,
   "revisable": true,
   "completeness": "partial",
-  "collected_at": "2026-12-29T23:30:21.602087+00:00",
-  "built_at": "2026-12-29T23:32:00.605925+00:00",
+  "collected_at": "2026-12-30T01:48:07.455994+00:00",
+  "built_at": "2026-12-30T01:49:55.380322+00:00",
   "collect_window": {
-    "start": "2026-12-29T18:07:32+00:00",
-    "end": "2026-12-29T23:31:25+00:00",
-    "hours": 5
+    "start": "2026-12-29T18:33:36+00:00",
+    "end": "2026-12-30T01:48:27+00:00",
+    "hours": 7
   },
   "collect_window_semantics": "item_timestamps",
   "producer": {
     "name": "sentinel-gh",
     "version": "0.1.0",
-    "run_id": "52637171197",
-    "commit": "b63217a"
+    "run_id": "52657451218",
+    "commit": "7f5256b"
   },
   "stats": {
-    "total": 14,
+    "total": 20,
     "by_kind": {
+      "network_hot": 7,
+      "release": 5,
+      "star": 6,
       "follow": 1,
-      "network_hot": 4,
-      "fork": 1,
-      "star": 4,
-      "release": 4
+      "fork": 1
     },
     "failed_lists": [],
     "followee_count": 185,
-    "push_events_excluded": 18
+    "push_events_excluded": 23
   },
   "items": [
+    {
+      "id": "network:deepseek-ai/deepseek-harness:2026-12-30",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/deepseek-harness",
+      "target_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "text": "deepseek-ai/deepseek-harness — 圈外 193 人参与（fork×37, star×163）",
+      "at": "2026-12-30T01:48:27+00:00",
+      "external_id": "network:deepseek-ai/deepseek-harness:2026-12-30",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "content": "deepseek-ai/deepseek-harness — 圈外 193 人参与（fork×37, star×163）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-30T01:48:27+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/deepseek-harness"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 193,
+        "outer_actors": [
+          "335589054",
+          "46423236",
+          "ARCH0001-AI",
+          "Alexander3456R",
+          "AlpenEnte",
+          "Alvin070911",
+          "Bennyyunz",
+          "BlackGobbly",
+          "ChrisTu117",
+          "DRYCZ",
+          "DrSense",
+          "Duyfrom",
+          "EV-fly",
+          "FerninL515",
+          "Franisz",
+          "GZ6439",
+          "H-xudong",
+          "HBM0",
+          "Himanshu0523",
+          "Hlher"
+        ],
+        "outer_actors_truncated": true,
+        "by_kind": {
+          "fork": 37,
+          "star": 163
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepInfer:2026-12-30",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepInfer",
+      "target_url": "https://github.com/deepseek-ai/DeepInfer",
+      "text": "deepseek-ai/DeepInfer — 圈外 5 人参与（star×5）",
+      "at": "2026-12-30T01:45:47+00:00",
+      "external_id": "network:deepseek-ai/DeepInfer:2026-12-30",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "content": "deepseek-ai/DeepInfer — 圈外 5 人参与（star×5）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-30T01:45:47+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepInfer"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepInfer",
+          "url": "https://github.com/deepseek-ai/DeepInfer"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 5,
+        "outer_actors": [
+          "Reidmfli",
+          "Yimao0714",
+          "YuanyuanMa03",
+          "hitesharma",
+          "qyqscoks-dotcom"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 5
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/3FS:2026-12-30",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/3FS",
+      "target_url": "https://github.com/deepseek-ai/3FS",
+      "text": "deepseek-ai/3FS — 圈外 2 人参与（star×2）",
+      "at": "2026-12-30T01:43:06+00:00",
+      "external_id": "network:deepseek-ai/3FS:2026-12-30",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "content": "deepseek-ai/3FS — 圈外 2 人参与（star×2）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-30T01:43:06+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/3FS"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "emphasis10",
+          "yyyshi"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/dsh-superagent-prototype:2026-12-30",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/dsh-superagent-prototype",
+      "target_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "text": "deepseek-ai/dsh-superagent-prototype — 圈外 4 人参与（star×4）",
+      "at": "2026-12-30T01:18:44+00:00",
+      "external_id": "network:deepseek-ai/dsh-superagent-prototype:2026-12-30",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "content": "deepseek-ai/dsh-superagent-prototype — 圈外 4 人参与（star×4）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-30T01:18:44+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/dsh-superagent-prototype"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/dsh-superagent-prototype",
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 4,
+        "outer_actors": [
+          "amorfati254",
+          "rihengzhu",
+          "synapse-dev0",
+          "ujjalcal"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 4
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25379689345",
+      "who": "yetone",
+      "who_url": "https://github.com/yetone",
+      "action": "release",
+      "target": "yetone/alma-releases",
+      "target_url": "https://github.com/yetone/alma-releases",
+      "text": "yetone released yetone/alma-releases android-v11.26",
+      "at": "2026-12-30T00:29:07+00:00",
+      "external_id": "event:25379689345",
+      "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.26",
+      "content": "yetone released yetone/alma-releases android-v11.26",
+      "author": "yetone",
+      "author_name": "yetone",
+      "author_url": "https://github.com/yetone",
+      "published_at": "2026-12-30T00:29:07+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:release"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/yetone",
+        "https://github.com/yetone/alma-releases",
+        "https://github.com/yetone/alma-releases/releases/tag/android-v11.26"
+      ],
+      "refs": {
+        "actor": {
+          "login": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        "repo": {
+          "full_name": "yetone/alma-releases",
+          "url": "https://github.com/yetone/alma-releases"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": true,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "release",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "event:25378541245",
+      "who": "Cracked5pider",
+      "who_url": "https://github.com/Cracked5pider",
+      "action": "star",
+      "target": "LongSoft/UEFITool",
+      "target_url": "https://github.com/LongSoft/UEFITool",
+      "text": "Cracked5pider starred LongSoft/UEFITool",
+      "at": "2026-12-30T00:16:09+00:00",
+      "external_id": "event:25378541245",
+      "url": "https://github.com/LongSoft/UEFITool",
+      "content": "Cracked5pider starred LongSoft/UEFITool",
+      "author": "Cracked5pider",
+      "author_name": "Cracked5pider",
+      "author_url": "https://github.com/Cracked5pider",
+      "published_at": "2026-12-30T00:16:09+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Cracked5pider",
+        "https://github.com/LongSoft/UEFITool"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Cracked5pider",
+          "url": "https://github.com/Cracked5pider"
+        },
+        "repo": {
+          "full_name": "LongSoft/UEFITool",
+          "url": "https://github.com/LongSoft/UEFITool"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 1,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
+    {
+      "id": "network:BishopFox/sliver:2026-12-30",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "BishopFox/sliver",
+      "target_url": "https://github.com/BishopFox/sliver",
+      "text": "BishopFox/sliver — 圈外 2 人参与（fork×1, star×1）",
+      "at": "2026-12-30T00:15:51+00:00",
+      "external_id": "network:BishopFox/sliver:2026-12-30",
+      "url": "https://github.com/BishopFox/sliver",
+      "content": "BishopFox/sliver — 圈外 2 人参与（fork×1, star×1）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-30T00:15:51+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/BishopFox/sliver"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "BishopFox/sliver",
+          "url": "https://github.com/BishopFox/sliver"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "5t4r",
+          "Morakha336"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "fork": 1,
+          "star": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-30",
+      "who": "",
+      "who_url": "",
+      "action": "network_hot",
+      "target": "deepseek-ai/DeepSeek-V3",
+      "target_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "text": "deepseek-ai/DeepSeek-V3 — 圈外 6 人参与（fork×1, issue×9, star×1）",
+      "at": "2026-12-30T00:08:48+00:00",
+      "external_id": "network:deepseek-ai/DeepSeek-V3:2026-12-30",
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "content": "deepseek-ai/DeepSeek-V3 — 圈外 6 人参与（fork×1, issue×9, star×1）",
+      "author": "",
+      "author_name": "",
+      "author_url": "",
+      "published_at": "2026-12-30T00:08:48+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:network_hot"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/deepseek-ai/DeepSeek-V3"
+      ],
+      "refs": {
+        "actor": null,
+        "repo": {
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": null,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "network_hot",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": false,
+        "is_aggregate": true
+      },
+      "network": {
+        "outer_count": 6,
+        "outer_actors": [
+          "5t4r",
+          "Cenester-Hunter",
+          "fm2dnw8hkb-png",
+          "huangshou1",
+          "qingkong66",
+          "rashedhasan090"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "issue": 9,
+          "fork": 1,
+          "star": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25374821581",
+      "who": "Cracked5pider",
+      "who_url": "https://github.com/Cracked5pider",
+      "action": "star",
+      "target": "kklemon/gpucc",
+      "target_url": "https://github.com/kklemon/gpucc",
+      "text": "Cracked5pider starred kklemon/gpucc",
+      "at": "2026-12-29T23:34:02+00:00",
+      "external_id": "event:25374821581",
+      "url": "https://github.com/kklemon/gpucc",
+      "content": "Cracked5pider starred kklemon/gpucc",
+      "author": "Cracked5pider",
+      "author_name": "Cracked5pider",
+      "author_url": "https://github.com/Cracked5pider",
+      "published_at": "2026-12-29T23:34:02+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
+      "tags": [
+        "kind:star"
+      ],
+      "hashtags": [],
+      "links": [
+        "https://github.com/Cracked5pider",
+        "https://github.com/kklemon/gpucc"
+      ],
+      "refs": {
+        "actor": {
+          "login": "Cracked5pider",
+          "url": "https://github.com/Cracked5pider"
+        },
+        "repo": {
+          "full_name": "kklemon/gpucc",
+          "url": "https://github.com/kklemon/gpucc"
+        },
+        "target_user": null,
+        "forkee": null
+      },
+      "media": {
+        "photos": [],
+        "videos": []
+      },
+      "metrics": {
+        "circle_count": 2,
+        "trending": false,
+        "trending_front_page": false
+      },
+      "flags": {
+        "kind": "star",
+        "time_precision": "exact",
+        "is_follow": false,
+        "is_repo_event": true,
+        "is_aggregate": false
+      }
+    },
     {
       "id": "follow:h3zh1:Trinkle23897:2026-12-29:followed",
       "who": "h3zh1",
@@ -55,7 +651,7 @@
       "author_name": "h3zh1",
       "author_url": "https://github.com/h3zh1",
       "published_at": "2026-12-29T23:31:25+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:follow"
       ],
@@ -96,7 +692,7 @@
         "login": "Trinkle23897",
         "name": "Jiayi Weng",
         "bio": "Busy working on ChatGPT training infra",
-        "followers": 9068,
+        "followers": 9082,
         "public_repos": 32,
         "html_url": "https://github.com/Trinkle23897",
         "languages": [
@@ -132,7 +728,7 @@
             "name": "Trinkle23897/learning-beyond-gradients",
             "description": "Heuristic Learning Blog Post",
             "language": "Python",
-            "stars": 663,
+            "stars": 664,
             "pushed_at": "2026-12-28T08:43:43Z"
           },
           {
@@ -143,92 +739,6 @@
             "pushed_at": "2020-08-31T13:43:54Z"
           }
         ]
-      }
-    },
-    {
-      "id": "network:deepseek-ai/deepseek-harness:2026-12-30",
-      "who": "",
-      "who_url": "",
-      "action": "network_hot",
-      "target": "deepseek-ai/deepseek-harness",
-      "target_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "text": "deepseek-ai/deepseek-harness — 圈外 108 人参与（fork×26, star×84）",
-      "at": "2026-12-29T23:31:05+00:00",
-      "external_id": "network:deepseek-ai/deepseek-harness:2026-12-30",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "content": "deepseek-ai/deepseek-harness — 圈外 108 人参与（fork×26, star×84）",
-      "author": "",
-      "author_name": "",
-      "author_url": "",
-      "published_at": "2026-12-29T23:31:05+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
-      "tags": [
-        "kind:network_hot"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://github.com/deepseek-ai/deepseek-harness"
-      ],
-      "refs": {
-        "actor": null,
-        "repo": {
-          "full_name": "deepseek-ai/deepseek-harness",
-          "url": "https://github.com/deepseek-ai/deepseek-harness"
-        },
-        "target_user": null,
-        "forkee": null
-      },
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "circle_count": null,
-        "trending": false,
-        "trending_front_page": false
-      },
-      "flags": {
-        "kind": "network_hot",
-        "time_precision": "exact",
-        "is_follow": false,
-        "is_repo_event": false,
-        "is_aggregate": true
-      },
-      "network": {
-        "outer_count": 108,
-        "outer_actors": [
-          "46423236",
-          "ARCH0001-AI",
-          "Alexander3456R",
-          "DRYCZ",
-          "DrSense",
-          "Duyfrom",
-          "FerninL515",
-          "Franisz",
-          "GZ6439",
-          "HBM0",
-          "Himanshu0523",
-          "Irsyadmr354",
-          "Ivanknmk",
-          "Jonathon",
-          "Kevinso4",
-          "KhurramJaved1141",
-          "LAVESX5X4",
-          "LWEcomEmpire",
-          "Likyliang",
-          "ManuelValdivia03"
-        ],
-        "outer_actors_truncated": true,
-        "by_kind": {
-          "fork": 26,
-          "star": 84
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
       }
     },
     {
@@ -247,7 +757,7 @@
       "author_name": "cfregly",
       "author_url": "https://github.com/cfregly",
       "published_at": "2026-12-29T23:07:09+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:fork"
       ],
@@ -290,74 +800,6 @@
       }
     },
     {
-      "id": "network:deepseek-ai/DeepInfer:2026-12-30",
-      "who": "",
-      "who_url": "",
-      "action": "network_hot",
-      "target": "deepseek-ai/DeepInfer",
-      "target_url": "https://github.com/deepseek-ai/DeepInfer",
-      "text": "deepseek-ai/DeepInfer — 圈外 3 人参与（star×3）",
-      "at": "2026-12-29T22:27:02+00:00",
-      "external_id": "network:deepseek-ai/DeepInfer:2026-12-30",
-      "url": "https://github.com/deepseek-ai/DeepInfer",
-      "content": "deepseek-ai/DeepInfer — 圈外 3 人参与（star×3）",
-      "author": "",
-      "author_name": "",
-      "author_url": "",
-      "published_at": "2026-12-29T22:27:02+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
-      "tags": [
-        "kind:network_hot"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://github.com/deepseek-ai/DeepInfer"
-      ],
-      "refs": {
-        "actor": null,
-        "repo": {
-          "full_name": "deepseek-ai/DeepInfer",
-          "url": "https://github.com/deepseek-ai/DeepInfer"
-        },
-        "target_user": null,
-        "forkee": null
-      },
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "circle_count": null,
-        "trending": false,
-        "trending_front_page": false
-      },
-      "flags": {
-        "kind": "network_hot",
-        "time_precision": "exact",
-        "is_follow": false,
-        "is_repo_event": false,
-        "is_aggregate": true
-      },
-      "network": {
-        "outer_count": 3,
-        "outer_actors": [
-          "Yimao0714",
-          "hitesharma",
-          "qyqscoks-dotcom"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "star": 3
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
       "id": "event:25367151809",
       "who": "odzhan",
       "who_url": "https://github.com/odzhan",
@@ -373,7 +815,7 @@
       "author_name": "odzhan",
       "author_url": "https://github.com/odzhan",
       "published_at": "2026-12-29T22:10:39+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:star"
       ],
@@ -427,7 +869,7 @@
       "author_name": "odzhan",
       "author_url": "https://github.com/odzhan",
       "published_at": "2026-12-29T22:09:44+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:star"
       ],
@@ -481,7 +923,7 @@
       "author_name": "odzhan",
       "author_url": "https://github.com/odzhan",
       "published_at": "2026-12-29T22:05:26+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:star"
       ],
@@ -507,7 +949,7 @@
         "videos": []
       },
       "metrics": {
-        "circle_count": 1,
+        "circle_count": 2,
         "trending": false,
         "trending_front_page": false
       },
@@ -535,7 +977,7 @@
       "author_name": "",
       "author_url": "",
       "published_at": "2026-12-29T21:55:58+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:network_hot"
       ],
@@ -603,7 +1045,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-29T20:07:07+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:release"
       ],
@@ -658,7 +1100,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-29T19:24:59+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:release"
       ],
@@ -713,7 +1155,7 @@
       "author_name": "ryan-weil",
       "author_url": "https://github.com/ryan-weil",
       "published_at": "2026-12-29T19:07:48+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:star"
       ],
@@ -767,7 +1209,7 @@
       "author_name": "helviojunior",
       "author_url": "https://github.com/helviojunior",
       "published_at": "2026-12-29T18:50:21+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:release"
       ],
@@ -822,7 +1264,7 @@
       "author_name": "yetone",
       "author_url": "https://github.com/yetone",
       "published_at": "2026-12-29T18:33:36+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
+      "collected_at": "2026-12-30T01:48:07.455994+00:00",
       "tags": [
         "kind:release"
       ],
@@ -859,77 +1301,6 @@
         "is_follow": false,
         "is_repo_event": true,
         "is_aggregate": false
-      }
-    },
-    {
-      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-30",
-      "who": "",
-      "who_url": "",
-      "action": "network_hot",
-      "target": "deepseek-ai/DeepSeek-V3",
-      "target_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "text": "deepseek-ai/DeepSeek-V3 — 圈外 5 人参与（fork×1, issue×9）",
-      "at": "2026-12-29T18:07:32+00:00",
-      "external_id": "network:deepseek-ai/DeepSeek-V3:2026-12-30",
-      "url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "content": "deepseek-ai/DeepSeek-V3 — 圈外 5 人参与（fork×1, issue×9）",
-      "author": "",
-      "author_name": "",
-      "author_url": "",
-      "published_at": "2026-12-29T18:07:32+00:00",
-      "collected_at": "2026-12-29T23:30:21.602087+00:00",
-      "tags": [
-        "kind:network_hot"
-      ],
-      "hashtags": [],
-      "links": [
-        "https://github.com/deepseek-ai/DeepSeek-V3"
-      ],
-      "refs": {
-        "actor": null,
-        "repo": {
-          "full_name": "deepseek-ai/DeepSeek-V3",
-          "url": "https://github.com/deepseek-ai/DeepSeek-V3"
-        },
-        "target_user": null,
-        "forkee": null
-      },
-      "media": {
-        "photos": [],
-        "videos": []
-      },
-      "metrics": {
-        "circle_count": null,
-        "trending": false,
-        "trending_front_page": false
-      },
-      "flags": {
-        "kind": "network_hot",
-        "time_precision": "exact",
-        "is_follow": false,
-        "is_repo_event": false,
-        "is_aggregate": true
-      },
-      "network": {
-        "outer_count": 5,
-        "outer_actors": [
-          "Cenester-Hunter",
-          "fm2dnw8hkb-png",
-          "huangshou1",
-          "qingkong66",
-          "rashedhasan090"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "issue": 9,
-          "fork": 1
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
       }
     }
   ]

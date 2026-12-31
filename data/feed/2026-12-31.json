@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-30T23:32:28+00:00",
+  "generated_at": "2026-12-31T01:34:10+00:00",
   "followee_count": 185,
-  "item_count": 46,
+  "item_count": 51,
   "kinds_included": [
     "star",
     "fork",
@@ -13,8 +13,84 @@
     "network_hot"
   ],
   "trending_available": true,
-  "trending_source_date": "2026-12-30",
+  "trending_source_date": "2026-12-31",
   "items": [
+    {
+      "id": "network:deepseek-ai/awesome-deepseek-integration:2026-12-31",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/awesome-deepseek-integration",
+      "repo_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
+      "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
+      "text": "deepseek-ai/awesome-deepseek-integration — 圈外 3 人参与（fork×1, pr×1, star×2）",
+      "created_at": "2026-12-31T01:32:16Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "cruzeirocabuloso151-cell",
+          "jerelvelarde",
+          "sto666"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 2,
+          "fork": 1,
+          "pr": 1
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-31",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepSeek-V3",
+      "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "html_url": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "text": "deepseek-ai/DeepSeek-V3 — 圈外 5 人参与（fork×2, issue×1, star×3）",
+      "created_at": "2026-12-31T01:30:05Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 5,
+        "outer_actors": [
+          "Devshakya19",
+          "Tssrzianiali-lang",
+          "Wabby-Wabbo",
+          "lzd-sudo",
+          "sbanidoyisa-bit"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 3,
+          "issue": 1,
+          "fork": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
     {
       "id": "network:deepseek-ai/deepseek-harness:2026-12-31",
       "kind": "network_hot",
@@ -23,8 +99,8 @@
       "repo": "deepseek-ai/deepseek-harness",
       "repo_url": "https://github.com/deepseek-ai/deepseek-harness",
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "text": "deepseek-ai/deepseek-harness — 圈外 92 人参与（fork×11, star×86）",
-      "created_at": "2026-12-30T23:31:54Z",
+      "text": "deepseek-ai/deepseek-harness — 圈外 127 人参与（fork×14, star×119）",
+      "created_at": "2026-12-31T01:29:05Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -32,7 +108,7 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 92,
+        "outer_count": 127,
         "outer_actors": [
           "11ash99",
           "19tylermalone94",
@@ -44,21 +120,21 @@
           "Ashraf8ila",
           "Caballo-loko",
           "Celesnoid",
+          "Cesaremprende",
           "Derk18",
           "ElGordoEnter",
           "Gioxxy",
+          "HuiJiang-git",
+          "Jinming6",
           "KUSOLOVEWD",
           "KlausParanko",
           "KonnectSuite",
-          "KornilovIvan",
-          "LegzRwheelz",
-          "LifeofCommerce",
-          "MURBASLMS"
+          "KornilovIvan"
         ],
         "outer_actors_truncated": true,
         "by_kind": {
-          "fork": 11,
-          "star": 86
+          "fork": 14,
+          "star": 119
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -66,6 +142,170 @@
         "trending": false,
         "languages": [],
         "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25517950229",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.12.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T00:51:08Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.12.0",
+      "payload": {
+        "tag": "v0.12.0",
+        "name": "Ichor v0.12.0 — Dual-ISA Zero-LLVM Overhaul (31/34 Wins vs Grace, 0% LLVM)",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.12.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25515642266",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.8.4",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T00:22:23Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.8.4",
+      "payload": {
+        "tag": "v0.8.4",
+        "name": "Ichor Browser v0.8.4 — Pure-Ichor CJK CFF/WOFF, JPEG/WebP/SVG, Audio/Video & Chrome WPT",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.8.4",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25513496296",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.11.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-30T23:56:43Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.11.0",
+      "payload": {
+        "tag": "v0.11.0",
+        "name": "Ichor v0.11.0 — Full-Featured Cross-Platform Raycast App (100% Pure Ichor Native + Wasm32)",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.11.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25513143885",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.10.2",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-30T23:52:34Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.10.2",
+      "payload": {
+        "tag": "v0.10.2",
+        "name": "Ichor v0.10.2 — MIR LICM Preheader & Loop-Inversion CFG Fix (Issue #10)",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.10.2",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepInfer:2026-12-31",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepInfer",
+      "repo_url": "https://github.com/deepseek-ai/DeepInfer",
+      "html_url": "https://github.com/deepseek-ai/DeepInfer",
+      "text": "deepseek-ai/DeepInfer — 圈外 5 人参与（fork×2, pr×2, star×2）",
+      "created_at": "2026-12-30T23:47:53Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 5,
+        "outer_actors": [
+          "LifeJiggy",
+          "Linxiushen",
+          "Olamide-Oni",
+          "m67sdphsjj-source",
+          "nadir-intelegenceCE1"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "pr": 2,
+          "fork": 2,
+          "star": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25512404532",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.10.1",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-30T23:44:03Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.10.1",
+      "payload": {
+        "tag": "v0.10.1",
+        "name": "Ichor v0.10.1 — Soundness Overhaul (Issues #7 & #8)",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.10.1",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
       }
     },
     {
@@ -208,44 +448,6 @@
             "pushed_at": "2025-10-14T09:59:06Z"
           }
         ]
-      }
-    },
-    {
-      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-31",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/DeepSeek-V3",
-      "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "html_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "text": "deepseek-ai/DeepSeek-V3 — 圈外 4 人参与（fork×1, issue×1, star×3）",
-      "created_at": "2026-12-30T23:31:13Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 4,
-        "outer_actors": [
-          "Devshakya19",
-          "Tssrzianiali-lang",
-          "Wabby-Wabbo",
-          "sbanidoyisa-bit"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "star": 3,
-          "issue": 1,
-          "fork": 1
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
       }
     },
     {
@@ -509,42 +711,6 @@
       }
     },
     {
-      "id": "network:deepseek-ai/awesome-deepseek-integration:2026-12-31",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/awesome-deepseek-integration",
-      "repo_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-      "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-      "text": "deepseek-ai/awesome-deepseek-integration — 圈外 2 人参与（fork×1, pr×1, star×1）",
-      "created_at": "2026-12-30T21:28:08Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 2,
-        "outer_actors": [
-          "cruzeirocabuloso151-cell",
-          "jerelvelarde"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "star": 1,
-          "fork": 1,
-          "pr": 1
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
       "id": "event:25499447110",
       "kind": "release",
       "text": "yetone released yetone/alma-releases android-v11.38",
@@ -567,44 +733,6 @@
         "trending": false,
         "trending_front_page": false,
         "circle_count": null
-      }
-    },
-    {
-      "id": "network:deepseek-ai/DeepInfer:2026-12-31",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/DeepInfer",
-      "repo_url": "https://github.com/deepseek-ai/DeepInfer",
-      "html_url": "https://github.com/deepseek-ai/DeepInfer",
-      "text": "deepseek-ai/DeepInfer — 圈外 4 人参与（fork×1, pr×2, star×2）",
-      "created_at": "2026-12-30T21:00:18Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 4,
-        "outer_actors": [
-          "LifeJiggy",
-          "Linxiushen",
-          "m67sdphsjj-source",
-          "nadir-intelegenceCE1"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "pr": 2,
-          "fork": 1,
-          "star": 2
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
       }
     },
     {
@@ -790,7 +918,7 @@
       "payload": {},
       "time_precision": "exact",
       "signals": {
-        "trending": true,
+        "trending": false,
         "trending_front_page": false,
         "circle_count": 1
       }
@@ -1306,13 +1434,13 @@
   "summary": {
     "by_kind": {
       "network_hot": 5,
+      "release": 35,
       "follow": 2,
-      "release": 30,
       "fork": 5,
       "star": 4
     },
-    "push_events_excluded": 11,
-    "events_in_window": 214,
+    "push_events_excluded": 14,
+    "events_in_window": 297,
     "follows_in_window": 9
   }
 }

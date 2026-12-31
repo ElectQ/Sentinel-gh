@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T01:34:10+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T23:31:51+00:00",
   "followee_count": 185,
-  "item_count": 51,
+  "item_count": 35,
   "kinds_included": [
     "star",
     "fork",
@@ -16,15 +16,89 @@
   "trending_source_date": "2026-12-31",
   "items": [
     {
-      "id": "network:deepseek-ai/awesome-deepseek-integration:2026-12-31",
+      "id": "follow:Rvn0xsy:poteto:2026-12-31:followed",
+      "kind": "follow",
+      "text": "Rvn0xsy followed poteto",
+      "actor": "Rvn0xsy",
+      "actor_url": "https://github.com/Rvn0xsy",
+      "created_at": "2026-12-31T23:31:16+00:00",
+      "repo": null,
+      "repo_url": null,
+      "target_user": "poteto",
+      "target_user_url": "https://github.com/poteto",
+      "html_url": "https://github.com/poteto",
+      "payload": {
+        "action": "followed"
+      },
+      "time_precision": "daily_window",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "persona": {
+        "login": "poteto",
+        "name": "lauren",
+        "bio": "▼・ᴥ・▼ Software Engineer @xai-org & @react compiler core team",
+        "followers": 35039,
+        "public_repos": 86,
+        "html_url": "https://github.com/poteto",
+        "languages": [
+          "JavaScript",
+          "TypeScript",
+          "Elixir",
+          "Rust",
+          "Go"
+        ],
+        "top_repos": [
+          {
+            "name": "poteto/hiring-without-whiteboards",
+            "description": "⭐️  Companies that don't have a broken hiring process",
+            "language": "JavaScript",
+            "stars": 55037,
+            "pushed_at": "2026-12-31T17:25:16Z"
+          },
+          {
+            "name": "poteto/noodle",
+            "description": "Orchestrate agents using skills",
+            "language": "Go",
+            "stars": 4188,
+            "pushed_at": "2026-03-19T07:46:39Z"
+          },
+          {
+            "name": "poteto/brainmaxxing",
+            "description": "stupid simple persistent memory and skill improvement",
+            "language": "Python",
+            "stars": 1893,
+            "pushed_at": "2026-02-27T19:47:29Z"
+          },
+          {
+            "name": "poteto/how",
+            "description": "skill for explaining architecture",
+            "language": null,
+            "stars": 1604,
+            "pushed_at": "2026-04-14T22:14:28Z"
+          },
+          {
+            "name": "poteto/elixirconf-2016",
+            "description": "ElixirConf 2016 summary",
+            "language": null,
+            "stars": 568,
+            "pushed_at": "2017-04-05T20:58:33Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "network:deepseek-ai/3FS:2027-01-01",
       "kind": "network_hot",
       "actor": null,
       "actor_url": null,
-      "repo": "deepseek-ai/awesome-deepseek-integration",
-      "repo_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-      "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
-      "text": "deepseek-ai/awesome-deepseek-integration — 圈外 3 人参与（fork×1, pr×1, star×2）",
-      "created_at": "2026-12-31T01:32:16Z",
+      "repo": "deepseek-ai/3FS",
+      "repo_url": "https://github.com/deepseek-ai/3FS",
+      "html_url": "https://github.com/deepseek-ai/3FS",
+      "text": "deepseek-ai/3FS — 圈外 5 人参与（fork×1, pr×2, star×3）",
+      "created_at": "2026-12-31T23:30:24Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -32,15 +106,260 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 3,
+        "outer_count": 5,
         "outer_actors": [
-          "cruzeirocabuloso151-cell",
-          "jerelvelarde",
-          "sto666"
+          "andreypostal",
+          "jabran47",
+          "mhdbaal",
+          "quatermeow",
+          "yjlhhh"
         ],
         "outer_actors_truncated": false,
         "by_kind": {
-          "star": 2,
+          "star": 3,
+          "fork": 1,
+          "pr": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/deepseek-harness:2027-01-01",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/deepseek-harness",
+      "repo_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "html_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "text": "deepseek-ai/deepseek-harness — 圈外 78 人参与（fork×14, star×70）",
+      "created_at": "2026-12-31T23:27:46Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 78,
+        "outer_actors": [
+          "ABDALLA123121",
+          "Al-maistro",
+          "Alessandro-Salerno",
+          "Amanur786",
+          "Apple-TWININGS",
+          "Ars5y",
+          "Artofficial-star",
+          "Bonymation",
+          "Clemente-Developer-2026",
+          "DrAbd-allah",
+          "Ec37",
+          "J3rryB0nd",
+          "Meruem117",
+          "Mowen-M",
+          "NulledExceptions",
+          "PAULINO100",
+          "PatrickTangwen",
+          "Reimull",
+          "Rosherh",
+          "SagorWeb"
+        ],
+        "outer_actors_truncated": true,
+        "by_kind": {
+          "star": 70,
+          "fork": 14
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25624029519",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.25.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T23:09:08Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.25.0",
+      "payload": {
+        "tag": "v0.25.0",
+        "name": "ivim v0.25.0 — 220/492 Neovim v0.13.0 Functional Specs PASS (+25, 0 Regressions)",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.25.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25623499499",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.24.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T23:01:00Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.24.0",
+      "payload": {
+        "tag": "v0.24.0",
+        "name": "Ichor & IchorCast v0.24.0 — Zero-Leak Native Heap & 1:1 Raycast v2.18 UI/UX Alignment",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.24.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25622876723",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v11.55",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T22:51:10Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.55",
+      "payload": {
+        "tag": "android-v11.55",
+        "name": "Alma Android 11.55",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.55",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25622681780",
+      "kind": "star",
+      "text": "odzhan starred meta/openzl",
+      "actor": "odzhan",
+      "actor_url": "https://github.com/odzhan",
+      "created_at": "2026-12-31T22:48:08Z",
+      "repo": "meta/openzl",
+      "repo_url": "https://github.com/meta/openzl",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/meta/openzl",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:25622483211",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v11.54",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T22:45:02Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.54",
+      "payload": {
+        "tag": "android-v11.54",
+        "name": "Alma Android 11.54",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.54",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "network:BishopFox/unredacter:2027-01-01",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "BishopFox/unredacter",
+      "repo_url": "https://github.com/BishopFox/unredacter",
+      "html_url": "https://github.com/BishopFox/unredacter",
+      "text": "BishopFox/unredacter — 圈外 2 人参与（star×2）",
+      "created_at": "2026-12-31T22:06:58Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "Daz007X",
+          "comradexbt"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSpec:2027-01-01",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/DeepSpec",
+      "repo_url": "https://github.com/deepseek-ai/DeepSpec",
+      "html_url": "https://github.com/deepseek-ai/DeepSpec",
+      "text": "deepseek-ai/DeepSpec — 圈外 2 人参与（fork×1, pr×1, star×1）",
+      "created_at": "2026-12-31T22:00:43Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 2,
+        "outer_actors": [
+          "chonggs",
+          "thantiklermcirony"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 1,
           "fork": 1,
           "pr": 1
         },
@@ -53,15 +372,125 @@
       }
     },
     {
-      "id": "network:deepseek-ai/DeepSeek-V3:2026-12-31",
+      "id": "event:25619479342",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.23.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T22:00:06Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.23.0",
+      "payload": {
+        "tag": "v0.23.0",
+        "name": "IchorCast & std.nui v0.23.0 — 59× Faster Search, 36× Lower Active Memory, Viewport Virtualization & Zero ObjC Leaks",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.23.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25619373791",
+      "kind": "release",
+      "text": "yetone released yetone/alma-releases android-v11.53",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T21:58:33Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.53",
+      "payload": {
+        "tag": "android-v11.53",
+        "name": "Alma Android 11.53",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.53",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25618954935",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.22.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T21:52:29Z",
+      "repo": "yetone/ichor",
+      "repo_url": "https://github.com/yetone/ichor",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.22.0",
+      "payload": {
+        "tag": "v0.22.0",
+        "name": "ivim v0.22.0 — 195/492 Neovim Functional Specs 100% PASS (+39 Net New, 0 Regressions)",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.22.0",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "network:BishopFox/snowpick:2027-01-01",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "BishopFox/snowpick",
+      "repo_url": "https://github.com/BishopFox/snowpick",
+      "html_url": "https://github.com/BishopFox/snowpick",
+      "text": "BishopFox/snowpick — 圈外 3 人参与（pr×8）",
+      "created_at": "2026-12-31T21:28:51Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "aringo-bf",
+          "brad-ak",
+          "egal-bf"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "pr": 8
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/DeepSeek-V3:2027-01-01",
       "kind": "network_hot",
       "actor": null,
       "actor_url": null,
       "repo": "deepseek-ai/DeepSeek-V3",
       "repo_url": "https://github.com/deepseek-ai/DeepSeek-V3",
       "html_url": "https://github.com/deepseek-ai/DeepSeek-V3",
-      "text": "deepseek-ai/DeepSeek-V3 — 圈外 5 人参与（fork×2, issue×1, star×3）",
-      "created_at": "2026-12-31T01:30:05Z",
+      "text": "deepseek-ai/DeepSeek-V3 — 圈外 3 人参与（issue×1, star×2）",
+      "created_at": "2026-12-31T21:17:25Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -69,19 +498,16 @@
         "circle_count": null
       },
       "network": {
-        "outer_count": 5,
+        "outer_count": 3,
         "outer_actors": [
-          "Devshakya19",
-          "Tssrzianiali-lang",
-          "Wabby-Wabbo",
-          "lzd-sudo",
-          "sbanidoyisa-bit"
+          "Daniel-1600",
+          "fm2dnw8hkb-png",
+          "mohammadfarhanhossain"
         ],
         "outer_actors_truncated": false,
         "by_kind": {
-          "star": 3,
-          "issue": 1,
-          "fork": 2
+          "star": 2,
+          "issue": 1
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -92,74 +518,21 @@
       }
     },
     {
-      "id": "network:deepseek-ai/deepseek-harness:2026-12-31",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "deepseek-ai/deepseek-harness",
-      "repo_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "text": "deepseek-ai/deepseek-harness — 圈外 127 人参与（fork×14, star×119）",
-      "created_at": "2026-12-31T01:29:05Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 127,
-        "outer_actors": [
-          "11ash99",
-          "19tylermalone94",
-          "5aur0",
-          "734513457-arch",
-          "8cix",
-          "AftabSheikh92",
-          "AnkyXCoder",
-          "Ashraf8ila",
-          "Caballo-loko",
-          "Celesnoid",
-          "Cesaremprende",
-          "Derk18",
-          "ElGordoEnter",
-          "Gioxxy",
-          "HuiJiang-git",
-          "Jinming6",
-          "KUSOLOVEWD",
-          "KlausParanko",
-          "KonnectSuite",
-          "KornilovIvan"
-        ],
-        "outer_actors_truncated": true,
-        "by_kind": {
-          "fork": 14,
-          "star": 119
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
-      "id": "event:25517950229",
+      "id": "event:25615951787",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.12.0",
+      "text": "yetone released yetone/alma-releases android-v11.52",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-31T00:51:08Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
+      "created_at": "2026-12-31T21:09:48Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.12.0",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.52",
       "payload": {
-        "tag": "v0.12.0",
-        "name": "Ichor v0.12.0 — Dual-ISA Zero-LLVM Overhaul (31/34 Wins vs Grace, 0% LLVM)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.12.0",
+        "tag": "android-v11.52",
+        "name": "Alma Android 11.52",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.52",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -170,21 +543,21 @@
       }
     },
     {
-      "id": "event:25515642266",
+      "id": "event:25614609713",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.8.4",
+      "text": "yetone released yetone/alma-releases android-v11.51",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-31T00:22:23Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
+      "created_at": "2026-12-31T20:51:16Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.8.4",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.51",
       "payload": {
-        "tag": "v0.8.4",
-        "name": "Ichor Browser v0.8.4 — Pure-Ichor CJK CFF/WOFF, JPEG/WebP/SVG, Audio/Video & Chrome WPT",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.8.4",
+        "tag": "android-v11.51",
+        "name": "Alma Android 11.51",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.51",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -195,21 +568,41 @@
       }
     },
     {
-      "id": "event:25513496296",
+      "id": "event:25611199397",
+      "kind": "star",
+      "text": "mrfearless starred simdutf/simdutf",
+      "actor": "mrfearless",
+      "actor_url": "https://github.com/mrfearless",
+      "created_at": "2026-12-31T20:05:08Z",
+      "repo": "simdutf/simdutf",
+      "repo_url": "https://github.com/simdutf/simdutf",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/simdutf/simdutf",
+      "payload": {},
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": 1
+      }
+    },
+    {
+      "id": "event:25610655875",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.11.0",
+      "text": "yetone released yetone/ichor v0.21.1",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T23:56:43Z",
+      "created_at": "2026-12-31T19:57:53Z",
       "repo": "yetone/ichor",
       "repo_url": "https://github.com/yetone/ichor",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.11.0",
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.21.1",
       "payload": {
-        "tag": "v0.11.0",
-        "name": "Ichor v0.11.0 — Full-Featured Cross-Platform Raycast App (100% Pure Ichor Native + Wasm32)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.11.0",
+        "tag": "v0.21.1",
+        "name": "ivim v0.21.1 — Fix nvim-tree Split & Dashboard GIF Overlap + --embed Stdin-EOF Spin/OOM",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.21.1",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -220,396 +613,15 @@
       }
     },
     {
-      "id": "event:25513143885",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.10.2",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T23:52:34Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.10.2",
-      "payload": {
-        "tag": "v0.10.2",
-        "name": "Ichor v0.10.2 — MIR LICM Preheader & Loop-Inversion CFG Fix (Issue #10)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.10.2",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "network:deepseek-ai/DeepInfer:2026-12-31",
+      "id": "network:deepseek-ai/DeepInfer:2027-01-01",
       "kind": "network_hot",
       "actor": null,
       "actor_url": null,
       "repo": "deepseek-ai/DeepInfer",
       "repo_url": "https://github.com/deepseek-ai/DeepInfer",
       "html_url": "https://github.com/deepseek-ai/DeepInfer",
-      "text": "deepseek-ai/DeepInfer — 圈外 5 人参与（fork×2, pr×2, star×2）",
-      "created_at": "2026-12-30T23:47:53Z",
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "network": {
-        "outer_count": 5,
-        "outer_actors": [
-          "LifeJiggy",
-          "Linxiushen",
-          "Olamide-Oni",
-          "m67sdphsjj-source",
-          "nadir-intelegenceCE1"
-        ],
-        "outer_actors_truncated": false,
-        "by_kind": {
-          "pr": 2,
-          "fork": 2,
-          "star": 2
-        },
-        "inner_count": 0,
-        "inner_actors": [],
-        "in_circle": false,
-        "trending": false,
-        "languages": [],
-        "source": "received_feed"
-      }
-    },
-    {
-      "id": "event:25512404532",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.10.1",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T23:44:03Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.10.1",
-      "payload": {
-        "tag": "v0.10.1",
-        "name": "Ichor v0.10.1 — Soundness Overhaul (Issues #7 & #8)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.10.1",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "follow:Teach2Breach:cozenlab:2026-12-30:followed",
-      "kind": "follow",
-      "text": "Teach2Breach followed cozenlab",
-      "actor": "Teach2Breach",
-      "actor_url": "https://github.com/Teach2Breach",
-      "created_at": "2026-12-30T23:31:47+00:00",
-      "repo": null,
-      "repo_url": null,
-      "target_user": "cozenlab",
-      "target_user_url": "https://github.com/cozenlab",
-      "html_url": "https://github.com/cozenlab",
-      "payload": {
-        "action": "followed"
-      },
-      "time_precision": "daily_window",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "persona": {
-        "login": "cozenlab",
-        "name": "Raul",
-        "bio": "RedTeamer",
-        "followers": 75,
-        "public_repos": 28,
-        "html_url": "https://github.com/cozenlab",
-        "languages": [],
-        "top_repos": [
-          {
-            "name": "cozenlab/SharpBundle",
-            "description": "SharpAttack & SharpSploit (executable)",
-            "language": null,
-            "stars": 6,
-            "pushed_at": "2020-01-13T17:23:13Z"
-          },
-          {
-            "name": "cozenlab/b33f00d.github.io",
-            "description": "",
-            "language": null,
-            "stars": 0,
-            "pushed_at": "2025-09-25T13:17:20Z"
-          },
-          {
-            "name": "cozenlab/windbg-theme",
-            "description": "",
-            "language": null,
-            "stars": 0,
-            "pushed_at": "2022-06-29T12:39:15Z"
-          },
-          {
-            "name": "cozenlab/HTB_writeups",
-            "description": "",
-            "language": null,
-            "stars": 0,
-            "pushed_at": "2019-10-29T22:34:20Z"
-          },
-          {
-            "name": "cozenlab/CTF",
-            "description": "All my writeups of the ctfs I have participated in",
-            "language": null,
-            "stars": 0,
-            "pushed_at": "2019-04-17T15:53:45Z"
-          }
-        ]
-      }
-    },
-    {
-      "id": "follow:Cracked5pider:cod3nym:2026-12-30:followed",
-      "kind": "follow",
-      "text": "Cracked5pider followed cod3nym",
-      "actor": "Cracked5pider",
-      "actor_url": "https://github.com/Cracked5pider",
-      "created_at": "2026-12-30T23:31:47+00:00",
-      "repo": null,
-      "repo_url": null,
-      "target_user": "cod3nym",
-      "target_user_url": "https://github.com/cod3nym",
-      "html_url": "https://github.com/cod3nym",
-      "payload": {
-        "action": "followed"
-      },
-      "time_precision": "daily_window",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      },
-      "persona": {
-        "login": "cod3nym",
-        "name": "Jonathan Peters",
-        "bio": "Malware Analyst & Detection Engineer",
-        "followers": 71,
-        "public_repos": 21,
-        "html_url": "https://github.com/cod3nym",
-        "languages": [
-          "Python",
-          "C#",
-          "YARA",
-          "HTML",
-          "SCSS"
-        ],
-        "top_repos": [
-          {
-            "name": "cod3nym/Deobfuscar",
-            "description": "A simple commandline application to automatically decrypt strings from Obfuscator protected binaries",
-            "language": "C#",
-            "stars": 49,
-            "pushed_at": "2024-06-15T14:04:23Z"
-          },
-          {
-            "name": "cod3nym/detection-rules",
-            "description": "Collection of my own detection rules",
-            "language": "YARA",
-            "stars": 21,
-            "pushed_at": "2026-10-21T08:46:54Z"
-          },
-          {
-            "name": "cod3nym/github-backdoor-scanner",
-            "description": "Scan GitHub repositories for potentially infected MSBuild project files",
-            "language": "HTML",
-            "stars": 17,
-            "pushed_at": "2025-05-27T15:47:09Z"
-          },
-          {
-            "name": "cod3nym/threatray-binja",
-            "description": "Plugin that integrates Threatray functionalities directly into Binary Ninja.",
-            "language": "Python",
-            "stars": 1,
-            "pushed_at": "2026-11-18T21:25:44Z"
-          },
-          {
-            "name": "cod3nym/VodooDecrypt",
-            "description": "Simple string decryption for Vodoo string encryption",
-            "language": "C#",
-            "stars": 1,
-            "pushed_at": "2025-10-14T09:59:06Z"
-          }
-        ]
-      }
-    },
-    {
-      "id": "event:25510950742",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.10.0",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T23:27:20Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.10.0",
-      "payload": {
-        "tag": "v0.10.0",
-        "name": "Ichor v0.10.0 — std.nui 100% Pure-Ichor Cross-Platform Pure System-Native UI Framework (AppKit / GTK3 / Win32 + Wasm32 DOM)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.10.0",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25509453991",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.9.0",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T23:09:55Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.9.0",
-      "payload": {
-        "tag": "v0.9.0",
-        "name": "ivim v0.9.0 — Streaming I/O & TCP/Watchers, 4.6x Register Bytecode Lua VM, ShaDa/Undofile/Clipboard/Session/Checktime",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.9.0",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25509163322",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.8.3",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T23:06:30Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.8.3",
-      "payload": {
-        "tag": "v0.8.3",
-        "name": "Ichor Browser v0.8.3 — 11×–580× Engine Speedup (Font/CSS/Layout, AES-GCM, PNG, Wasm32 IR, JS VM)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.8.3",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25507224344",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.40",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T22:44:19Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.40",
-      "payload": {
-        "tag": "android-v11.40",
-        "name": "Alma Android 11.40",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.40",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25506778828",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.8.2",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T22:39:21Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.8.2",
-      "payload": {
-        "tag": "v0.8.2",
-        "name": "ivim v0.8.2 — undercurl + TrueColor sp, Per-Window winbar & conceal/conceal_lines",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.8.2",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25506701447",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.39",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T22:38:28Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.39",
-      "payload": {
-        "tag": "android-v11.39",
-        "name": "Alma Android 11.39",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.39",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "network:BishopFox/sliver:2026-12-31",
-      "kind": "network_hot",
-      "actor": null,
-      "actor_url": null,
-      "repo": "BishopFox/sliver",
-      "repo_url": "https://github.com/BishopFox/sliver",
-      "html_url": "https://github.com/BishopFox/sliver",
-      "text": "BishopFox/sliver — 圈外 2 人参与（issue×1, star×1）",
-      "created_at": "2026-12-30T22:20:30Z",
+      "text": "deepseek-ai/DeepInfer — 圈外 2 人参与（fork×1, star×1）",
+      "created_at": "2026-12-31T19:54:13Z",
       "time_precision": "exact",
       "signals": {
         "trending": false,
@@ -619,13 +631,13 @@
       "network": {
         "outer_count": 2,
         "outer_actors": [
-          "hackpatato",
-          "nabeeleo"
+          "senopaul",
+          "ytingone"
         ],
         "outer_actors_truncated": false,
         "by_kind": {
-          "issue": 1,
-          "star": 1
+          "star": 1,
+          "fork": 1
         },
         "inner_count": 0,
         "inner_actors": [],
@@ -636,21 +648,21 @@
       }
     },
     {
-      "id": "event:25504145281",
+      "id": "event:25609825091",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.8.1",
+      "text": "yetone released yetone/ichor v0.21.0",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T22:10:28Z",
+      "created_at": "2026-12-31T19:46:50Z",
       "repo": "yetone/ichor",
       "repo_url": "https://github.com/yetone/ichor",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.8.1",
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.21.0",
       "payload": {
-        "tag": "v0.8.1",
-        "name": "ivim v0.8.1 — True 2D Split Container Tree (row/col/leaf), laststatus=3 & Box Junctions",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.8.1",
+        "tag": "v0.21.0",
+        "name": "ivim v0.21.0 — Dashboard <CR> / Telescope E2E Fix & 156/492 Neovim v0.13.0 Specs 100% PASS",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.21.0",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -661,22 +673,120 @@
       }
     },
     {
-      "id": "event:25502854172",
+      "id": "event:25609703029",
       "kind": "release",
-      "text": "Lakr233 released Lakr233/Irisin storage.5.3.1",
+      "text": "yetone released yetone/alma-releases android-v11.50",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T19:45:15Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.50",
+      "payload": {
+        "tag": "android-v11.50",
+        "name": "Alma Android 11.50",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.50",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "network:deepseek-ai/dsh-superagent-prototype:2027-01-01",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/dsh-superagent-prototype",
+      "repo_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "text": "deepseek-ai/dsh-superagent-prototype — 圈外 4 人参与（star×4）",
+      "created_at": "2026-12-31T19:28:51Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 4,
+        "outer_actors": [
+          "guows520",
+          "sparkletit",
+          "wimxxx",
+          "youweit"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 4
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "network:deepseek-ai/awesome-deepseek-integration:2027-01-01",
+      "kind": "network_hot",
+      "actor": null,
+      "actor_url": null,
+      "repo": "deepseek-ai/awesome-deepseek-integration",
+      "repo_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
+      "html_url": "https://github.com/deepseek-ai/awesome-deepseek-integration",
+      "text": "deepseek-ai/awesome-deepseek-integration — 圈外 3 人参与（fork×2, pr×2, star×1）",
+      "created_at": "2026-12-31T19:22:30Z",
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      },
+      "network": {
+        "outer_count": 3,
+        "outer_actors": [
+          "WestWorldTurkey",
+          "linyize",
+          "ralphvw"
+        ],
+        "outer_actors_truncated": false,
+        "by_kind": {
+          "star": 1,
+          "fork": 2,
+          "pr": 2
+        },
+        "inner_count": 0,
+        "inner_actors": [],
+        "in_circle": false,
+        "trending": false,
+        "languages": [],
+        "source": "received_feed"
+      }
+    },
+    {
+      "id": "event:25607169842",
+      "kind": "release",
+      "text": "Lakr233 released owngoal-dev/preferenceloader v2.4.2",
       "actor": "Lakr233",
       "actor_url": "https://github.com/Lakr233",
-      "created_at": "2026-12-30T21:56:29Z",
-      "repo": "Lakr233/Irisin",
-      "repo_url": "https://github.com/Lakr233/Irisin",
+      "created_at": "2026-12-31T19:12:43Z",
+      "repo": "owngoal-dev/preferenceloader",
+      "repo_url": "https://github.com/owngoal-dev/preferenceloader",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/Lakr233/Irisin/releases/tag/storage.5.3.1",
+      "html_url": "https://github.com/owngoal-dev/preferenceloader/releases/tag/v2.4.2",
       "payload": {
-        "tag": "storage.5.3.1",
-        "name": "IrisinKit 5.3.1 (file for Package.swift)",
-        "url": "https://github.com/Lakr233/Irisin/releases/tag/storage.5.3.1",
-        "prerelease": true
+        "tag": "v2.4.2",
+        "name": "PreferenceLoader 2.4.2",
+        "url": "https://github.com/owngoal-dev/preferenceloader/releases/tag/v2.4.2",
+        "prerelease": false
       },
       "time_precision": "exact",
       "signals": {
@@ -686,21 +796,46 @@
       }
     },
     {
-      "id": "event:25500219678",
+      "id": "event:25606570516",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.8.0",
+      "text": "yetone released yetone/alma-releases android-v11.49",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T21:28:11Z",
+      "created_at": "2026-12-31T19:05:14Z",
+      "repo": "yetone/alma-releases",
+      "repo_url": "https://github.com/yetone/alma-releases",
+      "target_user": null,
+      "target_user_url": null,
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.49",
+      "payload": {
+        "tag": "android-v11.49",
+        "name": "Alma Android 11.49",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.49",
+        "prerelease": false
+      },
+      "time_precision": "exact",
+      "signals": {
+        "trending": false,
+        "trending_front_page": false,
+        "circle_count": null
+      }
+    },
+    {
+      "id": "event:25606266426",
+      "kind": "release",
+      "text": "yetone released yetone/ichor v0.20.0",
+      "actor": "yetone",
+      "actor_url": "https://github.com/yetone",
+      "created_at": "2026-12-31T19:01:23Z",
       "repo": "yetone/ichor",
       "repo_url": "https://github.com/yetone/ichor",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.8.0",
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.20.0",
       "payload": {
-        "tag": "v0.8.0",
-        "name": "Ichor v0.8.0 — Dual-ISA Zero-LLVM Dominance (6/6 Tracks vs Grace v0.3.8, 240 B Static ELF64)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.8.0",
+        "tag": "v0.20.0",
+        "name": "IchorCast v0.20.0 — Real-Time Exchange Rates, Timestamped Cache & Natural Currency Input",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.20.0",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -711,21 +846,21 @@
       }
     },
     {
-      "id": "event:25499447110",
+      "id": "event:25604599722",
       "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.38",
+      "text": "yetone released yetone/alma-releases android-v11.48",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T21:20:07Z",
+      "created_at": "2026-12-31T18:40:37Z",
       "repo": "yetone/alma-releases",
       "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.38",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.48",
       "payload": {
-        "tag": "android-v11.38",
-        "name": "Alma Android 11.38",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.38",
+        "tag": "android-v11.48",
+        "name": "Alma Android 11.48",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.48",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -736,115 +871,17 @@
       }
     },
     {
-      "id": "event:25495149116",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.36",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T20:36:24Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.36",
-      "payload": {
-        "tag": "android-v11.36",
-        "name": "Alma Android 11.36",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.36",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25492597282",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.35",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T20:10:48Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.35",
-      "payload": {
-        "tag": "android-v11.35",
-        "name": "Alma Android 11.35",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.35",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25491810773",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.7.0",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T20:02:59Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.7.0",
-      "payload": {
-        "tag": "v0.7.0",
-        "name": "ivim v0.7.0 — Deep IDE & Native Plugin Runtime Closure (dlopen/libffi, libtree-sitter, Async LSP + nvim-cmp + lspsaga, Interactive PTY)",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.7.0",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25489788855",
-      "kind": "fork",
-      "text": "dmcxblue forked schwartz1375/genai-security-training → dmcxblue/genai-security-training",
-      "actor": "dmcxblue",
-      "actor_url": "https://github.com/dmcxblue",
-      "created_at": "2026-12-30T19:42:43Z",
-      "repo": "schwartz1375/genai-security-training",
-      "repo_url": "https://github.com/schwartz1375/genai-security-training",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/dmcxblue/genai-security-training",
-      "payload": {
-        "forkee": "dmcxblue/genai-security-training",
-        "forkee_url": "https://github.com/dmcxblue/genai-security-training"
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:25489777400",
+      "id": "event:25602592262",
       "kind": "star",
-      "text": "dmcxblue starred schwartz1375/genai-security-training",
-      "actor": "dmcxblue",
-      "actor_url": "https://github.com/dmcxblue",
-      "created_at": "2026-12-30T19:42:38Z",
-      "repo": "schwartz1375/genai-security-training",
-      "repo_url": "https://github.com/schwartz1375/genai-security-training",
+      "text": "Cracked5pider starred LewisOrton/tailremote",
+      "actor": "Cracked5pider",
+      "actor_url": "https://github.com/Cracked5pider",
+      "created_at": "2026-12-31T18:15:55Z",
+      "repo": "LewisOrton/tailremote",
+      "repo_url": "https://github.com/LewisOrton/tailremote",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/schwartz1375/genai-security-training",
+      "html_url": "https://github.com/LewisOrton/tailremote",
       "payload": {},
       "time_precision": "exact",
       "signals": {
@@ -854,191 +891,21 @@
       }
     },
     {
-      "id": "event:25487378353",
+      "id": "event:25600287863",
       "kind": "release",
-      "text": "Brandon7CC released Brandon7CC/mac-monitor v3.4.1",
-      "actor": "Brandon7CC",
-      "actor_url": "https://github.com/Brandon7CC",
-      "created_at": "2026-12-30T19:18:52Z",
-      "repo": "Brandon7CC/mac-monitor",
-      "repo_url": "https://github.com/Brandon7CC/mac-monitor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/Brandon7CC/mac-monitor/releases/tag/v3.4.1",
-      "payload": {
-        "tag": "v3.4.1",
-        "name": "v3.4.1",
-        "url": "https://github.com/Brandon7CC/mac-monitor/releases/tag/v3.4.1",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25485279965",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.6.3",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T18:58:28Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.6.3",
-      "payload": {
-        "tag": "v0.6.3",
-        "name": "ivim v0.6.3 — Real POSIX PTY Infinite GIF Loop, Stackful Lua Coroutines & Full <Space><Space> Parity",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.6.3",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25484985374",
-      "kind": "star",
-      "text": "maxDcb starred JustVugg/colibri",
-      "actor": "maxDcb",
-      "actor_url": "https://github.com/maxDcb",
-      "created_at": "2026-12-30T18:55:38Z",
-      "repo": "JustVugg/colibri",
-      "repo_url": "https://github.com/JustVugg/colibri",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/JustVugg/colibri",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:25482881232",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.34",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T18:35:17Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.34",
-      "payload": {
-        "tag": "android-v11.34",
-        "name": "Alma Android 11.34",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.34",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25482774725",
-      "kind": "release",
-      "text": "zodiacon released zodiacon/ETWStudio v0.6",
-      "actor": "zodiacon",
-      "actor_url": "https://github.com/zodiacon",
-      "created_at": "2026-12-30T18:34:15Z",
-      "repo": "zodiacon/ETWStudio",
-      "repo_url": "https://github.com/zodiacon/ETWStudio",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/zodiacon/ETWStudio/releases/tag/v0.6",
-      "payload": {
-        "tag": "v0.6",
-        "name": "ETW Studio v0.6",
-        "url": "https://github.com/zodiacon/ETWStudio/releases/tag/v0.6",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25481801224",
-      "kind": "release",
-      "text": "Lakr233 released Lakr233/Irisin storage.5.3.0",
-      "actor": "Lakr233",
-      "actor_url": "https://github.com/Lakr233",
-      "created_at": "2026-12-30T18:24:59Z",
-      "repo": "Lakr233/Irisin",
-      "repo_url": "https://github.com/Lakr233/Irisin",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/Lakr233/Irisin/releases/tag/storage.5.3.0",
-      "payload": {
-        "tag": "storage.5.3.0",
-        "name": "IrisinKit 5.3.0 (file for Package.swift)",
-        "url": "https://github.com/Lakr233/Irisin/releases/tag/storage.5.3.0",
-        "prerelease": true
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25481589925",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.33",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T18:23:00Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.33",
-      "payload": {
-        "tag": "android-v11.33",
-        "name": "Alma Android 11.33",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.33",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25481038901",
-      "kind": "release",
-      "text": "helviojunior released helviojunior/shadowindex v2.0.16",
+      "text": "helviojunior released helviojunior/shadowspray v1.0.32",
       "actor": "helviojunior",
       "actor_url": "https://github.com/helviojunior",
-      "created_at": "2026-12-30T18:17:45Z",
-      "repo": "helviojunior/shadowindex",
-      "repo_url": "https://github.com/helviojunior/shadowindex",
+      "created_at": "2026-12-31T17:48:22Z",
+      "repo": "helviojunior/shadowspray",
+      "repo_url": "https://github.com/helviojunior/shadowspray",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/helviojunior/shadowindex/releases/tag/v2.0.16",
+      "html_url": "https://github.com/helviojunior/shadowspray/releases/tag/v1.0.32",
       "payload": {
-        "tag": "v2.0.16",
-        "name": "v2.0.16",
-        "url": "https://github.com/helviojunior/shadowindex/releases/tag/v2.0.16",
+        "tag": "v1.0.32",
+        "name": "ShadowSpray v1.0.32",
+        "url": "https://github.com/helviojunior/shadowspray/releases/tag/v1.0.32",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -1049,21 +916,21 @@
       }
     },
     {
-      "id": "event:25480350241",
+      "id": "event:25599660330",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.6.2",
+      "text": "yetone released yetone/ichor v0.19.1",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T18:11:16Z",
+      "created_at": "2026-12-31T17:40:58Z",
       "repo": "yetone/ichor",
       "repo_url": "https://github.com/yetone/ichor",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.6.2",
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.19.1",
       "payload": {
-        "tag": "v0.6.2",
-        "name": "Ichor Browser v0.6.2 — Acid2 99.81% vs Chrome, 100% Non-Scripted HTML5 Tree, 83.2% TC39 Test262",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.6.2",
+        "tag": "v0.19.1",
+        "name": "IchorCast & std.nui v0.19.1 — One Layout Pass per Event",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.19.1",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -1074,136 +941,21 @@
       }
     },
     {
-      "id": "event:25479687733",
+      "id": "event:25597503096",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.6.1",
+      "text": "yetone released yetone/alma-releases android-v11.47",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T18:05:05Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.6.1",
-      "payload": {
-        "tag": "v0.6.1",
-        "name": "v0.6.1 — ivim: 5×–15× Faster Startup, Zero-Lag TUI, Live termopen & 1:1 Zero-Error Neovim Parity",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.6.1",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25478486612",
-      "kind": "star",
-      "text": "mrfearless starred nihilus/HexCraft",
-      "actor": "mrfearless",
-      "actor_url": "https://github.com/mrfearless",
-      "created_at": "2026-12-30T17:53:44Z",
-      "repo": "nihilus/HexCraft",
-      "repo_url": "https://github.com/nihilus/HexCraft",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/nihilus/HexCraft",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:25478005258",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.6.0",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T17:49:12Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.6.0",
-      "payload": {
-        "tag": "v0.6.0",
-        "name": "Ichor v0.6.0 — Dual-ISA Auto-Vectorization, SIMD/Crypto & 8.4 KiB Linux ELF64",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.6.0",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25477816863",
-      "kind": "star",
-      "text": "yetone starred stablyai/orca",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T17:47:26Z",
-      "repo": "stablyai/orca",
-      "repo_url": "https://github.com/stablyai/orca",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/stablyai/orca",
-      "payload": {},
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": 1
-      }
-    },
-    {
-      "id": "event:25477086336",
-      "kind": "release",
-      "text": "Lakr233 released Lakr233/vphone-cli 3.6.0",
-      "actor": "Lakr233",
-      "actor_url": "https://github.com/Lakr233",
-      "created_at": "2026-12-30T17:40:39Z",
-      "repo": "Lakr233/vphone-cli",
-      "repo_url": "https://github.com/Lakr233/vphone-cli",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.6.0",
-      "payload": {
-        "tag": "3.6.0",
-        "name": "vphone 3.6.0",
-        "url": "https://github.com/Lakr233/vphone-cli/releases/tag/3.6.0",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25476321753",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.32",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T17:33:33Z",
+      "created_at": "2026-12-31T17:15:54Z",
       "repo": "yetone/alma-releases",
       "repo_url": "https://github.com/yetone/alma-releases",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.32",
+      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.47",
       "payload": {
-        "tag": "android-v11.32",
-        "name": "Alma Android 11.32",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.32",
+        "tag": "android-v11.47",
+        "name": "Alma Android 11.47",
+        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.47",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -1214,21 +966,21 @@
       }
     },
     {
-      "id": "event:25475628922",
+      "id": "event:25596238264",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.5.3",
+      "text": "yetone released yetone/ichor v0.19.0",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T17:27:01Z",
+      "created_at": "2026-12-31T17:01:46Z",
       "repo": "yetone/ichor",
       "repo_url": "https://github.com/yetone/ichor",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.5.3",
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.19.0",
       "payload": {
-        "tag": "v0.5.3",
-        "name": "v0.5.3 — ivim: Ghostty/Kitty Ctrl+[ & Full Real-World Lua Config Runtime",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.5.3",
+        "tag": "v0.19.0",
+        "name": "ivim v0.19.0 — 127/492 Neovim v0.13.0 Specs 100% PASS",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.19.0",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -1239,67 +991,21 @@
       }
     },
     {
-      "id": "event:25474845497",
-      "kind": "fork",
-      "text": "gmh5225 forked rxm7706/local-recipes → gmh5225/local-recipes",
-      "actor": "gmh5225",
-      "actor_url": "https://github.com/gmh5225",
-      "created_at": "2026-12-30T17:19:51Z",
-      "repo": "rxm7706/local-recipes",
-      "repo_url": "https://github.com/rxm7706/local-recipes",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/gmh5225/local-recipes",
-      "payload": {
-        "forkee": "gmh5225/local-recipes",
-        "forkee_url": "https://github.com/gmh5225/local-recipes"
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25474599410",
-      "kind": "fork",
-      "text": "gmh5225 forked iabdullah215/apple-security-harness → gmh5225/apple-security-harness",
-      "actor": "gmh5225",
-      "actor_url": "https://github.com/gmh5225",
-      "created_at": "2026-12-30T17:17:34Z",
-      "repo": "iabdullah215/apple-security-harness",
-      "repo_url": "https://github.com/iabdullah215/apple-security-harness",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/gmh5225/apple-security-harness",
-      "payload": {
-        "forkee": "gmh5225/apple-security-harness",
-        "forkee_url": "https://github.com/gmh5225/apple-security-harness"
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25474559586",
+      "id": "event:25591909037",
       "kind": "release",
-      "text": "yetone released yetone/ichor v0.5.2",
+      "text": "yetone released yetone/ichor v0.18.1",
       "actor": "yetone",
       "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T17:17:14Z",
+      "created_at": "2026-12-31T16:13:32Z",
       "repo": "yetone/ichor",
       "repo_url": "https://github.com/yetone/ichor",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.5.2",
+      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.18.1",
       "payload": {
-        "tag": "v0.5.2",
-        "name": "Ichor v0.5.2 — Linux ARM64 HW SHA-256 (23.62×), Native ubuntu-24.04-arm CI & Full Browser Conformance",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.5.2",
+        "tag": "v0.18.1",
+        "name": "Ichor Browser v0.18.1 — Browser Build Fix",
+        "url": "https://github.com/yetone/ichor/releases/tag/v0.18.1",
         "prerelease": false
       },
       "time_precision": "exact",
@@ -1310,118 +1016,20 @@
       }
     },
     {
-      "id": "event:25473670193",
+      "id": "event:25590694272",
       "kind": "fork",
-      "text": "gmh5225 forked cmu-sei/cert-uefi-parser → gmh5225/cert-uefi-parser",
-      "actor": "gmh5225",
-      "actor_url": "https://github.com/gmh5225",
-      "created_at": "2026-12-30T17:09:12Z",
-      "repo": "cmu-sei/cert-uefi-parser",
-      "repo_url": "https://github.com/cmu-sei/cert-uefi-parser",
+      "text": "lsr00ter forked failsafe-security/artex → lsr00ter/failsafe-artex",
+      "actor": "lsr00ter",
+      "actor_url": "https://github.com/lsr00ter",
+      "created_at": "2026-12-31T16:00:21Z",
+      "repo": "failsafe-security/artex",
+      "repo_url": "https://github.com/failsafe-security/artex",
       "target_user": null,
       "target_user_url": null,
-      "html_url": "https://github.com/gmh5225/cert-uefi-parser",
+      "html_url": "https://github.com/lsr00ter/failsafe-artex",
       "payload": {
-        "forkee": "gmh5225/cert-uefi-parser",
-        "forkee_url": "https://github.com/gmh5225/cert-uefi-parser"
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25473052309",
-      "kind": "release",
-      "text": "yetone released yetone/ichor v0.5.1",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T17:03:45Z",
-      "repo": "yetone/ichor",
-      "repo_url": "https://github.com/yetone/ichor",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/ichor/releases/tag/v0.5.1",
-      "payload": {
-        "tag": "v0.5.1",
-        "name": "v0.5.1 — ivim: 100% Pure-Ichor Modal Editor + LuaJIT/FFI Layer & Live lazy.nvim",
-        "url": "https://github.com/yetone/ichor/releases/tag/v0.5.1",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25470370601",
-      "kind": "fork",
-      "text": "gmh5225 forked ethereum/evm-pq-verifiers → gmh5225/evm-pq-verifiers",
-      "actor": "gmh5225",
-      "actor_url": "https://github.com/gmh5225",
-      "created_at": "2026-12-30T16:39:36Z",
-      "repo": "ethereum/evm-pq-verifiers",
-      "repo_url": "https://github.com/ethereum/evm-pq-verifiers",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/gmh5225/evm-pq-verifiers",
-      "payload": {
-        "forkee": "gmh5225/evm-pq-verifiers",
-        "forkee_url": "https://github.com/gmh5225/evm-pq-verifiers"
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25469785878",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.31",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T16:34:31Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.31",
-      "payload": {
-        "tag": "android-v11.31",
-        "name": "Alma Android 11.31",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.31",
-        "prerelease": false
-      },
-      "time_precision": "exact",
-      "signals": {
-        "trending": false,
-        "trending_front_page": false,
-        "circle_count": null
-      }
-    },
-    {
-      "id": "event:25468464889",
-      "kind": "release",
-      "text": "yetone released yetone/alma-releases android-v11.30",
-      "actor": "yetone",
-      "actor_url": "https://github.com/yetone",
-      "created_at": "2026-12-30T16:22:46Z",
-      "repo": "yetone/alma-releases",
-      "repo_url": "https://github.com/yetone/alma-releases",
-      "target_user": null,
-      "target_user_url": null,
-      "html_url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.30",
-      "payload": {
-        "tag": "android-v11.30",
-        "name": "Alma Android 11.30",
-        "url": "https://github.com/yetone/alma-releases/releases/tag/android-v11.30",
-        "prerelease": false
+        "forkee": "lsr00ter/failsafe-artex",
+        "forkee_url": "https://github.com/lsr00ter/failsafe-artex"
       },
       "time_precision": "exact",
       "signals": {
@@ -1433,14 +1041,14 @@
   ],
   "summary": {
     "by_kind": {
-      "network_hot": 5,
-      "release": 35,
-      "follow": 2,
-      "fork": 5,
-      "star": 4
+      "follow": 1,
+      "network_hot": 9,
+      "release": 21,
+      "star": 3,
+      "fork": 1
     },
-    "push_events_excluded": 14,
-    "events_in_window": 297,
-    "follows_in_window": 9
+    "push_events_excluded": 11,
+    "events_in_window": 180,
+    "follows_in_window": 1
   }
 }
